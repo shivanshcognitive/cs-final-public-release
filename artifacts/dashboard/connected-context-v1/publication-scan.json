@@ -1,0 +1,8 @@
+{
+  "files_selected": 13,
+  "unique_text_contents_scanned": 13,
+  "credential_pattern_findings": [],
+  "binary_or_image_only_not_text_scanned": [],
+  "embedded_binary_images_not_OCR_scanned": [],
+  "scope": "Pattern scan, not complete secret/PII detection. PDF/DOCX text extracted; validated image data URIs treated as binary, no OCR."
+}

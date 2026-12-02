@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "status": "proposed_sources_not_live_verified",
+  "acquisition": {
+    "automatic_download": false,
+    "require_explicit_approval": true,
+    "raw_root": "data/raw",
+    "manifest_root": "data/manifests",
+    "checksum": "sha256",
+    "preserve_original_files": true
+  },
+  "datasets": [
+    {
+      "id": "dataco",
+      "name": "DataCo Smart Supply Chain",
+      "url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+      "proposed_version": "5",
+      "destination": "data/raw/dataco",
+      "required_inputs": [
+        "Structured order-item CSV",
+        "Field descriptions",
+        "Source and license metadata"
+      ],
+      "target": "Late_delivery_risk",
+      "unit_of_analysis": "order",
+      "prediction_cutoff": "order_creation_provisional",
+      "split_policy": "Chronological order-level train/validation/test; fit preprocessing on train only",
+      "audit_requirements": [
+        "Order-ID consistency",
+        "Conflicting targets within an order",
+        "Post-outcome leakage",
+        "Shipping-mode-only baseline"
+      ],
+      "license_status": "verify_before_acquisition"
+    },
+    {
+      "id": "india_nepal",
+      "name": "India-Nepal Disaster Tweet Corpus",
+      "url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+      "proposed_version": "1",
+      "destination": "data/raw/india_nepal",
+      "required_inputs": [
+        "Corpus files",
+        "Actual label hierarchy and annotation definitions",
+        "Source and license metadata"
+      ],
+      "proposed_tasks": [
+        "disaster_relevance_subject_to_label_audit",
+        "flood_vs_earthquake_subject_to_label_audit"
+      ],
+      "split_policy": "Preserve source splits where valid; audit exact and near duplicates and event overlap",
+      "license_status": "verify_before_acquisition"
+    },
+    {
+      "id": "crisismmd",
+      "name": "CrisisMMD text only",
+      "url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+      "requested_revision": "main",
+      "resolved_revision": null,
+      "destination": "data/raw/crisismmd",
+      "required_inputs": [
+        "informative/{train,dev,test}.json",
+        "humanitarian/{train,dev,test}.json",
+        "files_individual_events/*.tsv",
+        "README and license metadata"
+      ],
+      "exclude": [
+        "Images",
+        "Image-grounded damage-severity training targets"
+      ],
+      "proposed_tasks": [
+        "text_informativeness",
+        "text_humanitarian_information"
+      ],
+      "split_policy": "Preserve task provenance; export task-specific and shared splits; quarantine cross-split duplicate text and unresolved labels",
+      "license_status": "notebook_reports_CC_BY_NC_SA_4_0_verify_at_pinned_revision",
+      "revision_policy": "Resolve immutable commit before transfer and record file checksums"
+    }
+  ],
+  "reference_collection": {
+    "supervised_dataset": false,
+    "planned_document_count": [
+      15,
+      25
+    ],
+    "destination": "knowledge/sources",
+    "requirements": [
+      "Source and usage permissions",
+      "Version and document ID",
+      "Project-authored policies labeled as hypothetical",
+      "Stable chunks and page/section provenance"
+    ]
+  }
+}

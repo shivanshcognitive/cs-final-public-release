@@ -1,0 +1,14 @@
+{
+  "bind_address": "127.0.0.1",
+  "port": 62175,
+  "statuses": {
+    "health": 200,
+    "home": 200
+  },
+  "startup_check_seconds": 1.586,
+  "test_process_stopped": true,
+  "external_requests": 0,
+  "live_provider_calls": 0,
+  "browser_visual_review_completed": false,
+  "public_hosting_verified": false
+}

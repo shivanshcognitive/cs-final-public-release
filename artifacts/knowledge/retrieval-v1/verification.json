@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "status": "retrieval_prototype_locally_verified_research_only",
+  "verified_at_utc": "2026-11-19T21:33:28.995745+00:00",
+  "unit_tests": {
+    "command": "python -B -X utf8 -m unittest discover -s project-2/tests -p test_knowledge_retrieval.py -v",
+    "tests_run": 24,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 8.681,
+    "includes": [
+      "Dense FAISS/NumPy score parity",
+      "Safe TF-IDF serialization",
+      "Filter-before-selection behavior",
+      "Cached and corrupt/missing index handling",
+      "No query-time rebuilding/fallback",
+      "Query-scoped structural citation checks",
+      "Sync/async LangChain reuse",
+      "Concurrent lexical cache use",
+      "Runtime independent of draft benchmark and original preparation files"
+    ],
+    "observation_source": "Actual final console summary; a full raw console log is not a separate artifact"
+  },
+  "variants": {
+    "160": {
+      "chunks": 156,
+      "candidate_blocks": 249,
+      "dimensions": 384,
+      "index_type": "IndexFlatIP",
+      "metric": "normalized_inner_product",
+      "tfidf_vocabulary_features": 9765,
+      "embedding_seconds": 1.8143629000005603,
+      "indexed_document_ids": [
+        "CS-P01",
+        "CS-P02",
+        "CS-P03",
+        "CS-P04",
+        "CS-P05",
+        "CS-P06",
+        "CS-P07",
+        "LOG-01",
+        "LOG-02",
+        "LOG-03",
+        "LOG-04",
+        "LOG-05",
+        "LOG-06",
+        "LOG-07",
+        "LOG-08",
+        "LOG-09"
+      ]
+    },
+    "220": {
+      "chunks": 127,
+      "candidate_blocks": 249,
+      "dimensions": 384,
+      "index_type": "IndexFlatIP",
+      "metric": "normalized_inner_product",
+      "tfidf_vocabulary_features": 9729,
+      "embedding_seconds": 1.478268200000457,
+      "indexed_document_ids": [
+        "CS-P01",
+        "CS-P02",
+        "CS-P03",
+        "CS-P04",
+        "CS-P05",
+        "CS-P06",
+        "CS-P07",
+        "LOG-01",
+        "LOG-02",
+        "LOG-03",
+        "LOG-04",
+        "LOG-05",
+        "LOG-06",
+        "LOG-07",
+        "LOG-08",
+        "LOG-09"
+      ]
+    }
+  },
+  "model": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimension": 384,
+    "max_tokens_including_special_tokens": 256,
+    "device": "cpu",
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "safetensors": true,
+    "versions": {
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "torch": "2.15.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "release_sha256": "58ee0e558b16dd48b3bb94a4bafc3808632290e44e0a3f8893e584617be3c47c",
+  "source_code_sha256": {
+    "src/chainshield/knowledge/indexing.py": "928d52983e1f72bf47646e961b541d19b7629469dd35120de4c16fe1d97cd3b0",
+    "src/chainshield/knowledge/retrieval.py": "d4bbadcbce8c367019ed40c993e7cee5605ddb7ebd6df32a160f040a1d726c9d",
+    "src/chainshield/knowledge/service.py": "6ab16f148a1b74036511b4f05719542d9bd8412832590ae99b85dd0d9934b99a",
+    "src/chainshield/knowledge/langchain_adapter.py": "ab62a6bb9014543f703f4cecbbf453d7ae8370f63bce2a8ad09d3559434af9ed",
+    "scripts/build_knowledge_indexes.py": "0eae29c7ba2f31a2eeadf390a6bb241819583cb04595ae818cce5d4b4cb5594c",
+    "scripts/run_knowledge_examples.py": "b7e664a612ba9b51bfdc7d20491a9a279f96e0e775af85ad6730c15edd071d71",
+    "tests/test_knowledge_retrieval.py": "5d6f5dad8ec789f26b950e644637f3cf796d1719a4302dea10c1b0c4759b13f7",
+    "docs/knowledge/retrieval-service.md": "a2f0ec2c70eeeb9b307895e70d62ad65d982404346ba39c0098860300f81531c"
+  },
+  "build_input_hashes_verified": true,
+  "variant_output_hashes_verified": true,
+  "prior_ingestion_and_chunk_bindings_verified": true,
+  "protected_research_files_unchanged": {
+    "artifacts/research-v2/closeout/freeze.json": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+    "artifacts/research-v2/closeout/final-test-summary.json": "5622daebe3ed12b6fd3bca5066abdd6acc709816889a73a8cbf447cdf9d14af7"
+  },
+  "example_review": {
+    "cases": 19,
+    "health": {
+      "status": "ready_research_only",
+      "variants": [
+        160,
+        220
+      ],
+      "cached_variants": [
+        160,
+        220
+      ],
+      "encoder_loaded": true,
+      "generation_enabled": false
+    },
+    "direct_langchain_citations_match": true,
+    "json": "artifacts/knowledge/retrieval-v1/review-final/examples.json",
+    "html": "artifacts/knowledge/retrieval-v1/review-final/index.html",
+    "examples_sha256": "6073d6eaa577e8da4d5ab5d62497755e4bd2425332de6b640ff876f037408ba2",
+    "html_sha256": "1cf24f21da116111fd276aebd8d5967f50d4b0f09bdbfe2c85b7aa5c42bac824",
+    "all_queries_synthetic": true,
+    "network_blocked": true
+  },
+  "benchmark": {
+    "coverage_record": "knowledge/evaluation/coverage.v1.json",
+    "coverage_sha256": "df74fc1484f8bb2cebb9c44a01c7fe4009070497b282239f01cc810f04dd528b",
+    "draft_cases": 40,
+    "proposed_partitions": {
+      "development": 28,
+      "heldout": 12
+    },
+    "coverage_counts": {
+      "candidate_content_available_not_gold": 20,
+      "not_covered_by_initial_subset": 8,
+      "negative_or_tool_case_not_positive_gold": 8,
+      "needs_conflict_fixture_or_policy_gold": 4
+    },
+    "expert_gold_reviewed": false,
+    "retrieval_metrics_scored": false,
+    "chunk_size_selected": false,
+    "original_draft_unchanged": true
+  },
+  "resource_evidence": {
+    "process_cpu_seconds": 36.375,
+    "scope": "Current builder process including imports/model loading",
+    "peak_working_set_bytes": 648286208
+  },
+  "build_wall_seconds_excluding_model_load": 3.6643378999997367,
+  "implementation_corrections": [
+    "The initial score-parity test used a callable mock that resembled an encoder factory; corrected the fixture without changing ranking/index code",
+    "Removed build-time audit inputs from runtime initialization; added two deployment-isolation checks"
+  ],
+  "known_software_warnings": [
+    "Pinned Sentence Transformers dimension helper emits a rename/deprecation warning; local CPU checks pass",
+    "Deliberate oversized-query rejection test emits a tokenizer-length warning; query is rejected before encoding"
+  ],
+  "production_acceptance": false,
+  "corpus_vectors_computed": true,
+  "FAISS_indexes_built": true,
+  "generation_enabled": false,
+  "LLM_calls": false,
+  "network_requests_in_this_batch": false,
+  "new_dependencies_installed": false,
+  "classifier_training": false,
+  "supervised_datasets_modified": false,
+  "remaining_work": [
+    "Accept/expand operational corpus and resolve PDF/table/glyph/rights and current India/Nepal scope gaps",
+    "Review gold source/block relevance and negative/conflict rubrics; retain all coverage gaps",
+    "Compare variants on development evidence and evaluate separately held-out cases",
+    "Implement separately authorized provider-backed generation and semantic/numeric validation",
+    "LangGraph agents, deterministic scenarios, Streamlit and end-to-end evaluation",
+    "Independent Colab application replication and hosted validation"
+  ]
+}

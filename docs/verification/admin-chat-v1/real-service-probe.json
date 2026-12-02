@@ -1,0 +1,64 @@
+{
+  "external_network_blocked": true,
+  "live_provider_calls": 0,
+  "main_investigation_unchanged": true,
+  "synthetic_orders": 24,
+  "checks": [
+    {
+      "prompt": "Analyze all orders",
+      "response_text": "Scored 24 demo orders, highest estimate first. Exposure to any disaster is unverified.",
+      "rows": 24,
+      "quotes": 0,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "Why is order 1006 risky?",
+      "response_text": "The model uses two inputs for this order: Second Class shipping and 2 days planned. An estimate that needs a person to review.",
+      "rows": 0,
+      "quotes": 0,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "Compare shipping profiles for order 1006",
+      "response_text": "Order 1006 ships Second Class (2 days): 76.8% estimated chance of arriving late. Below are standard reference profiles, each with its own typical planned days; a what-if, not a recommendation.",
+      "rows": 4,
+      "quotes": 0,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "Classify the flood messages",
+      "response_text": "Classified 3 demo message(s). Messages are unverified reports.",
+      "rows": 3,
+      "quotes": 0,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "How good are the models?",
+      "response_text": "Frozen final-test results for the deployed models:",
+      "rows": 6,
+      "quotes": 0,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "How should a warehouse prepare for a flood?",
+      "response_text": "Closest passages in the guidance library (exact quotes). They may not answer your question.",
+      "rows": 0,
+      "quotes": 5,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "add order 1006 and SIG-01",
+      "response_text": "Your case now has: CS-DEMO-1006, SIG-01.",
+      "rows": 0,
+      "quotes": 0,
+      "trace_steps": 0
+    },
+    {
+      "prompt": "investigate my case",
+      "response_text": "The model uses two inputs for this order: Second Class shipping and 2 days planned. An estimate that needs a person to review. Included from your case: SIG-01. Nothing shows they affect this order.",
+      "rows": 0,
+      "quotes": 5,
+      "trace_steps": 6
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "tests_run": 360,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 39.914,
+  "network_blocked": true,
+  "live_calls": 0,
+  "cost_usd": 0,
+  "initial_fixture_issue": "Nonfinite budget could not be encoded by httpx json=; fixture corrected to raw JSON to exercise strict parser. No production logic changed for this fixture correction.",
+  "modules": [
+    "test_luna_service",
+    "test_quote_resolution",
+    "test_luna_acceptance",
+    "test_luna_evaluation_v2",
+    "test_luna_evaluation",
+    "test_ling_evaluation",
+    "test_super_vl_evaluation",
+    "test_liquid_compatibility",
+    "test_gpt4omini_liquid_evaluation",
+    "test_provider_diagnostics",
+    "test_free_generation_evaluation",
+    "test_grounded_synthesis",
+    "test_grounded_reporting",
+    "test_application_services",
+    "test_scenario_service",
+    "test_knowledge_retrieval",
+    "test_knowledge_expanded_retrieval",
+    "test_hybrid_retrieval",
+    "test_reserved_retrieval"
+  ],
+  "sha256": {
+    "src/chainshield/knowledge/luna_provider.py": "316d99def31e969c3549c33f0ae9793c13b3292981243640d5bbd5f2ada82d63",
+    "src/chainshield/services/guidance.py": "25695747fa26ca2b8eb60dfdf68beedd0f81aeb19e0594e9b64629943eefcdec",
+    "configs/knowledge/luna-service.v1.json": "88bcc30bd8f223f8b1eb3edcc92135355752c67c46188a57e088861553cb49c6",
+    "tests/test_luna_service.py": "aa5e54f734c1ce41666847ace59a55023a9adebc076fcf49f7ce811a4b341b81",
+    "src/chainshield/knowledge/providers.py": "eac10df82dfa8633fe3f8d1504a169e32a28e8957e86f6dd40d55b96409b17df",
+    "src/chainshield/knowledge/synthesis.py": "04b979ad6a4450e939f2ed41fee5977f15e5eba14969061cc432be10573832da",
+    "src/chainshield/knowledge/generation.py": "87cf53f75ff2be983ee78b4e76270ea69338684a53d41d11fbd50e2fe9a0ac6a",
+    "src/chainshield/services/reporting.py": "0b2b6a0de55a9a1f8b6fe92d9b01d29ca50befe3023de87696496e2d06ebd70a"
+  },
+  "actual_local_retrieval_integration": {
+    "evidence": "local-retrieval-integration.json",
+    "sha256": "51e72643d9d35c8e5b3f98f531b6ab8036bb1cb38a376c3e3d8a6b1cd18b3828",
+    "retrieved_excerpts": 5,
+    "generation_transport": "mock",
+    "state": "draft_requires_review",
+    "network_calls": 0
+  }
+}

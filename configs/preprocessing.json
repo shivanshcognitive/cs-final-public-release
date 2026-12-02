@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "pipeline_version": "chainshield-preparation-v1",
+  "seed": 42,
+  "splits": {
+    "train": 0.7,
+    "dev": 0.15,
+    "test": 0.15
+  },
+  "normalization": "HTML unescape, Unicode NFC, whitespace collapse; casefold only for exact-text keys",
+  "dataco": {
+    "encoding": "cp1252",
+    "prediction_cutoff": "order_creation",
+    "target": "Late_delivery_risk",
+    "categorical_fields": {
+      "Shipping Mode": "shipping_mode",
+      "Type": "payment_type",
+      "Customer Segment": "customer_segment",
+      "Market": "market",
+      "Order Country": "order_country",
+      "Order Region": "order_region",
+      "Order State": "order_state"
+    },
+    "scheduled_field": "Days for shipment (scheduled)",
+    "sum_fields": {
+      "Order Item Quantity": "total_quantity",
+      "Order Item Total": "order_total",
+      "Order Item Discount": "total_discount",
+      "Sales": "gross_sales"
+    },
+    "distinct_fields": {
+      "Category Id": "category_count",
+      "Department Id": "department_count",
+      "Order Item Cardprod Id": "product_count"
+    },
+    "excluded_predictors": [
+      "Days for shipping (real)",
+      "Delivery Status",
+      "Order Status",
+      "shipping date (DateOrders)",
+      "Late_delivery_risk",
+      "Benefit per order",
+      "Order Profit Per Order",
+      "Order Item Profit Ratio",
+      "Sales per customer",
+      "Customer Email",
+      "Customer Password",
+      "Customer Fname",
+      "Customer Lname",
+      "Customer Street",
+      "Customer Id",
+      "Order Customer Id",
+      "Latitude",
+      "Longitude"
+    ],
+    "split_policy": "Chronological blocks of unique order calendar dates; no calendar date spans partitions; conflicting orders quarantined"
+  },
+  "india_nepal": {
+    "encoding": "utf-8-sig",
+    "split_policy": "Seeded hash on connected exact-text/reliable-ID groups shared across tasks; not claimed stratified",
+    "reliable_id_policy": "Only 15-22 ASCII digits; namespace India vs original collections; scientific notation and decimal IDs retained only as provenance",
+    "files": [
+      {
+        "path": "dataset/TweetMasterData.csv",
+        "task": "disaster_relevance",
+        "collection": "original",
+        "labels": {
+          "0": "non_disaster",
+          "1": "disaster"
+        }
+      },
+      {
+        "path": "dataset/INDIANTWEETMASTER.csv",
+        "task": "disaster_relevance",
+        "collection": "india",
+        "labels": {
+          "0": "non_disaster",
+          "1": "disaster"
+        }
+      },
+      {
+        "path": "dataset/TWEETDATASET( CLASS 0,1 AND 2).csv",
+        "task": "disaster_type",
+        "collection": "original",
+        "labels": {
+          "1": "flood",
+          "2": "earthquake"
+        }
+      },
+      {
+        "path": "dataset/INDIANTWEETDATASET.csv",
+        "task": "disaster_type",
+        "collection": "india",
+        "labels": {
+          "1": "flood",
+          "2": "earthquake"
+        }
+      },
+      {
+        "path": "dataset/NEPALEARTHQUAKE.csv",
+        "task": "humanitarian_information",
+        "collection": "original",
+        "label_field": "Help"
+      },
+      {
+        "path": "dataset/INDIANEARTHQUAKE.csv",
+        "task": "humanitarian_information",
+        "collection": "india",
+        "label_field": "Help"
+      },
+      {
+        "path": "dataset/INDIANFLOOD.csv",
+        "task": "humanitarian_information",
+        "collection": "india",
+        "label_field": "Help"
+      }
+    ],
+    "help_labels": {
+      "Other useful information": "other_useful_information",
+      "Donations and volunteering": "donations_and_volunteering",
+      "Sympathy and support": "sympathy_and_support",
+      "Food and Medicine": "food_and_medicine",
+      "Infrastructure and utilities": "infrastructure_and_utilities"
+    },
+    "out_of_scope_disaster_type_values": [
+      "0"
+    ]
+  },
+  "crisismmd": {
+    "label_policy": "Unanimous nonempty text-specific TSV votes; retain JSON votes for audit; conflicts/missing/invalid labels quarantined per task",
+    "split_policy": "Preserve original per-task views; shared view assigns latest held-out partition across tasks; quarantine exact text spanning partitions",
+    "labels": {
+      "informative": [
+        "informative",
+        "not_informative"
+      ],
+      "humanitarian": [
+        "affected_individuals",
+        "infrastructure_and_utility_damage",
+        "injured_or_dead_people",
+        "missing_or_found_people",
+        "not_humanitarian",
+        "other_relevant_information",
+        "rescue_volunteering_or_donation_effort",
+        "vehicle_damage"
+      ]
+    },
+    "annotation_fields": {
+      "informative": "text_info",
+      "humanitarian": "text_human"
+    },
+    "views": [
+      "original_task",
+      "shared"
+    ],
+    "exclude": [
+      "images",
+      "image_damage",
+      "image_info",
+      "image_human"
+    ]
+  }
+}

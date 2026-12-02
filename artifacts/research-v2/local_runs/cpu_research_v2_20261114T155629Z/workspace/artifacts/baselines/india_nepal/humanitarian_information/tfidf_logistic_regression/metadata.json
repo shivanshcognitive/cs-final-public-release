@@ -1,0 +1,76 @@
+{
+  "dataset": "india_nepal",
+  "task": "humanitarian_information",
+  "view": "connected_group",
+  "model_name": "tfidf_logistic_regression",
+  "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+  "classes": [
+    "donations_and_volunteering",
+    "food_and_medicine",
+    "infrastructure_and_utilities",
+    "other_useful_information",
+    "sympathy_and_support"
+  ],
+  "seed": 42,
+  "config_sha256": "657bcfd9d2363507c0d155cfdb4a6b74e7e1f287d33e5d4874c02484e15702b9",
+  "source_quality_sha256": "c750b2c8efd25e1a2f663f3b1054be4d97bd97b82ff721df78ad6db1ff52dd45",
+  "test_evaluated": false,
+  "training_config": {
+    "tasks": [
+      {
+        "dataset": "india_nepal",
+        "task": "disaster_relevance",
+        "positive_label": "disaster"
+      },
+      {
+        "dataset": "india_nepal",
+        "task": "disaster_type",
+        "positive_label": "earthquake"
+      },
+      {
+        "dataset": "india_nepal",
+        "task": "humanitarian_information"
+      },
+      {
+        "dataset": "crisismmd",
+        "task": "informative",
+        "view": "shared",
+        "positive_label": "informative"
+      },
+      {
+        "dataset": "crisismmd",
+        "task": "humanitarian",
+        "view": "shared"
+      }
+    ],
+    "tfidf": {
+      "max_features": 30000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true,
+      "strip_accents": "unicode"
+    },
+    "logistic": {
+      "C": 1,
+      "max_iter": 1000,
+      "class_weight": "balanced"
+    }
+  },
+  "vocabulary_size": 13089,
+  "probability_calibrated": false,
+  "artifact_sha256": "7c180e51c1be9432f1dce7fc1769c3cab8ca3919fd5db716001833ab21ca523e",
+  "libraries": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  },
+  "prediction_files": {
+    "dev_predictions.csv": "89f0c6bd3e1dd597086ea9b4062994d9cfe7f55b232221f0ba2d572297919217"
+  },
+  "trusted_artifact_policy": "Load only these locally trained files after hash verification."
+}

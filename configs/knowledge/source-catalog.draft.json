@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "status": "draft_source_governance_not_production_corpus",
+  "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+  "actual_document_target": [
+    15,
+    25
+  ],
+  "target_note": "Count actual distinct relevant documents, not source slots, chunks or artificial subdivisions. Seven project references do not replace the public-operational guidance requirement.",
+  "project_sources": [
+    {
+      "document_id": "CS-P01",
+      "title": "Shipment-risk interpretation",
+      "source_kind": "project_record",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "dataco"
+      ],
+      "path": "knowledge/sources/project/shipment-risk-reference.md",
+      "sha256": "4649b529d4f90cb1da653319f2c4bb2b39c34ae572aecfb37eecb19ac0ffc180",
+      "version": "project-note-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "New project-authored summary of recorded project evidence/design; no public redistribution claim"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project facts or design boundaries; not independent public operational guidance",
+      "evidence": [
+        {
+          "path": "artifacts/research-v2/closeout/freeze.json",
+          "sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606"
+        },
+        {
+          "path": "artifacts/research-v2/closeout/final-test-summary.json",
+          "sha256": "5622daebe3ed12b6fd3bca5066abdd6acc709816889a73a8cbf447cdf9d14af7"
+        },
+        {
+          "path": "docs/application-services.md",
+          "sha256": "34b57ca8d6cc2e2a3626585ac8f549427ea4cb6d4eba2dbcf0f570e7f839d1d9"
+        }
+      ]
+    },
+    {
+      "document_id": "CS-P02",
+      "title": "Incident task routing and supported scope",
+      "source_kind": "project_record",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "india_nepal",
+        "crisismmd"
+      ],
+      "path": "knowledge/sources/project/incident-routing-reference.md",
+      "sha256": "8ddc17d224ec6751bee646d3d491e8f3c0f21dfe9ee4d725fbaea73c68213d3c",
+      "version": "project-note-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "New project-authored summary of recorded project evidence/design; no public redistribution claim"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project facts or design boundaries; not independent public operational guidance",
+      "evidence": [
+        {
+          "path": "docs/application-services.md",
+          "sha256": "34b57ca8d6cc2e2a3626585ac8f549427ea4cb6d4eba2dbcf0f570e7f839d1d9"
+        },
+        {
+          "path": "artifacts/research-v2/closeout/audit.json",
+          "sha256": "281b921c5bbfd363ac56dd168c18f4cf59b075cb3e25f73582f25d41c52448f1"
+        },
+        {
+          "path": "artifacts/research-v2/closeout/cascade-final-policy.json",
+          "sha256": "fae0865bf458f3840c35b8a2bd9c467264d006fc25abd4a8ab91ae28f9a34a21"
+        }
+      ]
+    },
+    {
+      "document_id": "CS-P03",
+      "title": "Confidence, calibration and review",
+      "source_kind": "project_record",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "all"
+      ],
+      "path": "knowledge/sources/project/confidence-review-reference.md",
+      "sha256": "bf6b32426172cd644073a2224122f4b918b0611e38eaacb80b6636cd1fe4c9fe",
+      "version": "project-note-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "New project-authored summary of recorded project evidence/design; no public redistribution claim"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project facts or design boundaries; not independent public operational guidance",
+      "evidence": [
+        {
+          "path": "artifacts/research-v2/closeout/protocol.json",
+          "sha256": "d75c402e8e7f75dec0ce0a828b081a9e63958c2dec5e9070310555409258dd9a"
+        },
+        {
+          "path": "artifacts/research-v2/closeout/freeze.json",
+          "sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606"
+        },
+        {
+          "path": "docs/application-services.md",
+          "sha256": "34b57ca8d6cc2e2a3626585ac8f549427ea4cb6d4eba2dbcf0f570e7f839d1d9"
+        }
+      ]
+    },
+    {
+      "document_id": "CS-P04",
+      "title": "Sources, citations and evidence boundaries",
+      "source_kind": "project_design",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "all"
+      ],
+      "path": "knowledge/sources/project/evidence-provenance-reference.md",
+      "sha256": "468ea9b1968ec72bfadb12ceb217bdb155475448e5b663f62e4c49836d0a9bfb",
+      "version": "project-note-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "New project-authored summary of recorded project evidence/design; no public redistribution claim"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project facts or design boundaries; not independent public operational guidance",
+      "evidence": [
+        {
+          "path": "docs/design-flows/04-knowledge-and-rag.md",
+          "sha256": "339a92b37f203120217813251a79285177bb3023850302adf0ae7c155f6dbfd7"
+        },
+        {
+          "path": "docs/design-flows/07-validation-and-reporting.md",
+          "sha256": "3ff9cf2d57ccef50e1d6fd440c59681dade5dcc789c24e89a0c174b12986079f"
+        },
+        {
+          "path": "docs/application-services.md",
+          "sha256": "34b57ca8d6cc2e2a3626585ac8f549427ea4cb6d4eba2dbcf0f570e7f839d1d9"
+        }
+      ]
+    },
+    {
+      "document_id": "CS-P05",
+      "title": "Hypothetical scenarios and action boundaries",
+      "source_kind": "project_design",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "all"
+      ],
+      "path": "knowledge/sources/project/scenario-boundaries-reference.md",
+      "sha256": "2eb96045f6059ff79ec34bfff67a6caf2dcfd9b46fcf5998b5a917bc64f99d98",
+      "version": "project-note-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "New project-authored summary of recorded project evidence/design; no public redistribution claim"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project facts or design boundaries; not independent public operational guidance",
+      "evidence": [
+        {
+          "path": "docs/design-flows/06-scenario-planning.md",
+          "sha256": "0dad6c5e0f30051113b0d343a20e0cbe8f7ec2bfd9c7f54cf56c687f2d37e874"
+        },
+        {
+          "path": "docs/design-flows/07-validation-and-reporting.md",
+          "sha256": "3ff9cf2d57ccef50e1d6fd440c59681dade5dcc789c24e89a0c174b12986079f"
+        }
+      ]
+    },
+    {
+      "document_id": "CS-P06",
+      "title": "Knowledge-service scope and evaluation",
+      "source_kind": "project_design",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "all"
+      ],
+      "path": "knowledge/sources/project/knowledge-scope-reference.md",
+      "sha256": "2f4a24aa91e9243dc1c5e241915503febf6403ec7275ddbd8588cc2fb90239a1",
+      "version": "project-note-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "New project-authored summary of recorded project evidence/design; no public redistribution claim"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project facts or design boundaries; not independent public operational guidance",
+      "evidence": [
+        {
+          "path": "docs/design-flows/04-knowledge-and-rag.md",
+          "sha256": "339a92b37f203120217813251a79285177bb3023850302adf0ae7c155f6dbfd7"
+        },
+        {
+          "path": "docs/implementation-plan.md",
+          "sha256": "b6ad891e08d9bb9d6f8e23a50db728f8751ab09655f7b4bdd4297e8bb4a5f4dd"
+        }
+      ]
+    },
+    {
+      "document_id": "CS-P07",
+      "title": "Shared application service contracts and execution guide",
+      "source_kind": "project_record",
+      "authority": "project_internal",
+      "dataset_scope": [
+        "all"
+      ],
+      "path": "docs/application-services.md",
+      "sha256": "34b57ca8d6cc2e2a3626585ac8f549427ea4cb6d4eba2dbcf0f570e7f839d1d9",
+      "version": "service-batch-v1",
+      "created_at_utc": "2026-11-16T16:30:15.732657+00:00",
+      "rights": {
+        "status": "project_authored_internal_use",
+        "basis": "Existing project-authored service documentation"
+      },
+      "review_status": "draft_needs_owner_review",
+      "production_ingestion_approved": false,
+      "scope_note": "Project API documentation, not a disaster-response SOP"
+    }
+  ],
+  "public_candidates": [
+    {
+      "candidate_id": "EXT-01",
+      "title": "White Paper - A Systems Approach for Disaster Risk Reduction",
+      "publisher": "UNDRR",
+      "url": "https://www.undrr.org/media/93132/download",
+      "relevance": "Multi-hazard and systemic-risk framing; not a route-specific operating instruction",
+      "permission_status": "CC_BY_NC_3_0_IGO_notice_seen; verify exact document and third-party exclusions before acquisition",
+      "verification_url": "https://www.undrr.org/media/93132/download?startDownload=20260415",
+      "status": "candidate_not_acquired",
+      "production_ingestion_approved": false,
+      "reviewed_at_utc": "2026-11-16T16:30:15.732657+00:00"
+    },
+    {
+      "candidate_id": "EXT-02",
+      "title": "Pathways to Resilience: Stories from MCR2030 Cities",
+      "publisher": "UNDRR / MCR2030",
+      "url": "https://mcr2030.undrr.org/publication/pathways-to-resilience-stories-from-mcr2030-cities",
+      "relevance": "Resilience examples; source relevance must be assessed independently of license availability",
+      "permission_status": "Noncommercial Creative Commons notice seen; exact source acquisition pending",
+      "verification_url": "https://mcr2030.undrr.org/media/114238/download?startDownload=20260415",
+      "status": "candidate_not_acquired",
+      "production_ingestion_approved": false,
+      "reviewed_at_utc": "2026-11-16T16:30:15.732657+00:00"
+    },
+    {
+      "candidate_id": "EXT-03",
+      "title": "Logistics Assessment (guide page)",
+      "publisher": "Logistics Cluster / WFP",
+      "url": "https://log.logcluster.org/en/logistics-assessment",
+      "relevance": "Humanitarian logistics assessment",
+      "permission_status": "Unclear for local reproduction/indexing; do not ingest",
+      "verification_url": "https://log.logcluster.org/en",
+      "status": "candidate_not_acquired",
+      "production_ingestion_approved": false,
+      "reviewed_at_utc": "2026-11-16T16:30:15.732657+00:00"
+    },
+    {
+      "candidate_id": "EXT-04",
+      "title": "Road Transport Arrangements",
+      "publisher": "Logistics Cluster / WFP",
+      "url": "https://log.logcluster.org/en/road-transport-arrangements",
+      "relevance": "Transport planning context; not project-specific prices or authorizations",
+      "permission_status": "Unclear for local reproduction/indexing; do not ingest",
+      "verification_url": "https://log.logcluster.org/en/road-transport-arrangements",
+      "status": "candidate_not_acquired",
+      "production_ingestion_approved": false,
+      "reviewed_at_utc": "2026-11-16T16:30:15.732657+00:00"
+    },
+    {
+      "candidate_id": "EXT-05",
+      "title": "Warehousing strategies / warehouse management sourcing requirement",
+      "publisher": "Logistics Cluster / WFP",
+      "url": "https://log.logcluster.org/en",
+      "relevance": "Select actual distinct source documents after relevance/rights review",
+      "permission_status": "Discovery requirement; not an acquired document",
+      "verification_url": "https://log.logcluster.org/en",
+      "status": "candidate_not_acquired",
+      "production_ingestion_approved": false,
+      "reviewed_at_utc": "2026-11-16T16:30:15.732657+00:00"
+    },
+    {
+      "candidate_id": "EXT-06",
+      "title": "SACHET source/access policy",
+      "publisher": "NDMA SACHET",
+      "url": "https://sachet.ndma.gov.in/WebsitePolicy",
+      "relevance": "Permission review only; live-alert data is not part of current static KB",
+      "permission_status": "Permission required by published portal policy; blocked pending permission",
+      "verification_url": "https://sachet.ndma.gov.in/WebsitePolicy",
+      "status": "candidate_not_acquired",
+      "production_ingestion_approved": false,
+      "reviewed_at_utc": "2026-11-16T16:30:15.732657+00:00"
+    }
+  ],
+  "discovery_requirements": [
+    {
+      "category": "flood and earthquake preparedness",
+      "candidate_publishers": [
+        "NDMA",
+        "NDRRMA Nepal",
+        "IFRC"
+      ],
+      "rule": "Identify actual publications, applicability and document-level terms; no blanket permission assumptions"
+    },
+    {
+      "category": "logistics planning, warehousing, stock management and distribution",
+      "candidate_publishers": [
+        "Logistics Cluster",
+        "WFP"
+      ],
+      "rule": "Select distinct relevant documents/pages only after reuse terms are established"
+    },
+    {
+      "category": "hazard/exposure/vulnerability terminology",
+      "candidate_publishers": [
+        "UNDRR"
+      ],
+      "rule": "Verify source definitions and applicable publication license"
+    },
+    {
+      "category": "situational reporting and evidence confidence",
+      "candidate_publishers": [
+        "OCHA",
+        "Logistics Cluster"
+      ],
+      "rule": "Separate reference guidance from live incident verification"
+    }
+  ],
+  "production_gate": [
+    "Document-level permission established",
+    "Source scope/authority reviewed",
+    "Exact version and SHA-256 recorded after approved acquisition",
+    "Locator-preserving extraction validated",
+    "Evaluation artifacts excluded from ingestion"
+  ],
+  "no_downloads_or_installs": true
+}

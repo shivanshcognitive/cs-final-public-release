@@ -1,0 +1,144 @@
+{
+  "method": "sigmoid_ovr",
+  "parameters": [
+    {
+      "index": 1,
+      "coefficient": 1.5152993307647666,
+      "intercept": -0.19154963158445246
+    }
+  ],
+  "classes": [
+    "disaster",
+    "non_disaster"
+  ],
+  "fit_partition": "training_out_of_fold_only",
+  "oof_records": 35373,
+  "training_records": 35373,
+  "folds": [
+    {
+      "fold": 1,
+      "training": 23582,
+      "heldout": 11791,
+      "training_ids_sha256": "80ba568a1f9ec4e3634bbd0749c9af5f8c590960867ffb32d2b4887166da17a5",
+      "heldout_ids_sha256": "495cd767af42980d6fd3662f24de4bcae9819505ae52eeae1d11d465febd7242"
+    },
+    {
+      "fold": 2,
+      "training": 23582,
+      "heldout": 11791,
+      "training_ids_sha256": "f667f1c3046bc85fd5eceb50c6cfb1e5a6f11f3f49b72ba3826f47a8345745e0",
+      "heldout_ids_sha256": "6737d5ffa99012b01beff4d0ab828cb792f8d04ab9e5d4a8d37907f0b6043f54"
+    },
+    {
+      "fold": 3,
+      "training": 23582,
+      "heldout": 11791,
+      "training_ids_sha256": "529d6432d83abd835131fd566c64b41165dc555d17f21363d2888694489e865d",
+      "heldout_ids_sha256": "3e84eb29d51e86b937574ea2c29ffe078db7bfce658676f197b891c2421a0dfb"
+    }
+  ],
+  "gate": {
+    "accepted": true,
+    "raw": {
+      "records": 7166,
+      "classes": [
+        "disaster",
+        "non_disaster"
+      ],
+      "accuracy": 0.8780351660619593,
+      "macro_f1": 0.8767491138374235,
+      "log_loss": 0.301812890057923,
+      "multiclass_brier": 0.18039766393773107,
+      "classification_report": {
+        "disaster": {
+          "precision": 0.9019003595274782,
+          "recall": 0.8771228771228772,
+          "f1-score": 0.8893390731830844,
+          "support": 4004.0
+        },
+        "non_disaster": {
+          "precision": 0.8496332518337408,
+          "recall": 0.879190385831752,
+          "f1-score": 0.8641591544917625,
+          "support": 3162.0
+        },
+        "accuracy": 0.8780351660619593,
+        "macro avg": {
+          "precision": 0.8757668056806095,
+          "recall": 0.8781566314773146,
+          "f1-score": 0.8767491138374235,
+          "support": 7166.0
+        },
+        "weighted avg": {
+          "precision": 0.8788374800232085,
+          "recall": 0.8780351660619593,
+          "f1-score": 0.8782284252760288,
+          "support": 7166.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3512,
+          492
+        ],
+        [
+          382,
+          2780
+        ]
+      ],
+      "roc_auc": 0.952215636987933,
+      "brier": 0.09019883196886554
+    },
+    "proposed": {
+      "records": 7166,
+      "classes": [
+        "disaster",
+        "non_disaster"
+      ],
+      "accuracy": 0.8790120011163829,
+      "macro_f1": 0.8771977855002029,
+      "log_loss": 0.27778290932206795,
+      "multiclass_brier": 0.17236878460664704,
+      "classification_report": {
+        "disaster": {
+          "precision": 0.888916439375155,
+          "recall": 0.8953546453546454,
+          "f1-score": 0.8921239268383725,
+          "support": 4004.0
+        },
+        "non_disaster": {
+          "precision": 0.8662623683370572,
+          "recall": 0.8583175205566097,
+          "f1-score": 0.8622716441620334,
+          "support": 3162.0
+        },
+        "accuracy": 0.8790120011163829,
+        "macro avg": {
+          "precision": 0.8775894038561061,
+          "recall": 0.8768360829556275,
+          "f1-score": 0.8771977855002029,
+          "support": 7166.0
+        },
+        "weighted avg": {
+          "precision": 0.8789203226262763,
+          "recall": 0.8790120011163829,
+          "f1-score": 0.878951596692882,
+          "support": 7166.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3585,
+          419
+        ],
+        [
+          448,
+          2714
+        ]
+      ],
+      "roc_auc": 0.952215636987933,
+      "brier": 0.08618439230332352
+    },
+    "interpretation": "Training-side calibration diagnostic, not final performance; cross-fitted prediction dependencies remain"
+  }
+}

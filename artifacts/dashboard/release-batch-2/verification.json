@@ -1,0 +1,138 @@
+{
+  "status": "batch_2_complete_locally_hosted_acceptance_pending",
+  "regression_tests": {
+    "tests_run": 566,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 86.972,
+    "external_connections_blocked": true,
+    "paid_calls": 0,
+    "modules": [
+      "test_dashboard_continuity",
+      "test_dashboard_reports",
+      "test_dashboard_auth",
+      "test_dashboard_session",
+      "test_dashboard_release",
+      "test_agent_missions",
+      "test_dashboard_v4",
+      "test_dashboard_v3",
+      "test_dashboard_v2",
+      "test_dashboard",
+      "test_agent_workflow",
+      "test_luna_service_live_runner",
+      "test_luna_service",
+      "test_quote_resolution",
+      "test_luna_acceptance",
+      "test_luna_evaluation_v2",
+      "test_luna_evaluation",
+      "test_ling_evaluation",
+      "test_super_vl_evaluation",
+      "test_liquid_compatibility",
+      "test_gpt4omini_liquid_evaluation",
+      "test_provider_diagnostics",
+      "test_free_generation_evaluation",
+      "test_grounded_synthesis",
+      "test_grounded_reporting",
+      "test_application_services",
+      "test_scenario_service",
+      "test_knowledge_retrieval",
+      "test_knowledge_expanded_retrieval",
+      "test_hybrid_retrieval",
+      "test_reserved_retrieval"
+    ]
+  },
+  "actual_ui_journey": {
+    "actual_models_and_index": true,
+    "orders_scored_before_and_after_revision": 24,
+    "messages_analyzed_before_and_after_revision": 12,
+    "combined_agent_mission_preserved": true,
+    "export_bytes": 189363,
+    "reports": {
+      "html": {
+        "bytes": 454463,
+        "sha256": "095e13629bee2886d1bdb5740b9849088ee8d0c4a00b386b8cf2b5786d70fa4f"
+      },
+      "pdf": {
+        "bytes": 212892,
+        "sha256": "0e645367245ae2b396109af177fa825d1d04584d1df1bf665a2cc6c1a4cbd39a"
+      },
+      "docx": {
+        "bytes": 93383,
+        "sha256": "aa930c88b010f5e196baae56a602f6b4f9cc7ded10b304066f33559f494ef817"
+      }
+    },
+    "pdf_pages": 96,
+    "word_paragraphs": 144,
+    "download_controls": 4,
+    "import_kept_as_untrusted_history": true,
+    "old_review_and_approvals_not_restored": true,
+    "fresh_inference_reproduced_original_prediction": true,
+    "new_inference_has_new_request_id": true,
+    "fresh_plan_approval_required": true,
+    "revision_number": 2,
+    "parent_payload_bound": true,
+    "key_attempt_counter_preserved": 7,
+    "exceptions": 0,
+    "ui_errors": 0,
+    "external_connections_blocked": true,
+    "paid_calls": 0,
+    "prior_check_correction": "Compare model result snapshots; request IDs intentionally change for new calls."
+  },
+  "dependency_verification": {
+    "existing_versions_preserved": 95,
+    "added": {
+      "lxml": "6.1.3",
+      "python-docx": "1.2.0",
+      "reportlab": "5.1.2"
+    }
+  },
+  "sha256": {
+    "src/chainshield/dashboard/release/continuity.py": "4fcf0578434b9a5ad946aac23fe73c46b48be26ae17aa006eb318d7db8640fe1",
+    "src/chainshield/dashboard/release/reports.py": "fe018f2de0ca576ae1c9e962257db75744403d89f33436be636e483afabc11ac",
+    "src/chainshield/dashboard/release/app.py": "cc08a4a050a1b15b80e274794b58511332b473f2e6aa90cfc25dd7132ce2f749",
+    "tests/test_dashboard_continuity.py": "080d357276efa75a605e848ea0303c8cd57b37e5295051e19e38ee7ad6df44c9",
+    "tests/test_dashboard_reports.py": "796bbc477d292ec5299dcec27323507e4df9c86868b27c88489064bf6d294a2f",
+    "tests/test_dashboard_release.py": "8cdbb12615f948a5696e5117e69d024b540124a92e1d6a116e87ca4028d3f81a",
+    "docs/deployment/investigation-continuity.md": "e6ca883a3223d1a2bc715c3941fe75a912618ecc040dd6dafaff8824b220b0ec",
+    "requirements-reporting-resolved.txt": "19e8fa5059afb1807b4b34fb7e6cb337b5719044b27fb775634902ee829dea4b",
+    ".gitignore": "84e1bc02b24129bc1895e140baa1f56289b62ed0624f366aeacc4bf0926cd24b",
+    "artifacts/dashboard/release-batch-2/example-investigation.chainshield.json": "0f8484483673c101c4e5929c5cdc0fd44f1ec737dfacf307c470e54d66fc43a8",
+    "artifacts/dashboard/release-batch-2/example-investigation.html": "095e13629bee2886d1bdb5740b9849088ee8d0c4a00b386b8cf2b5786d70fa4f",
+    "artifacts/dashboard/release-batch-2/example-investigation.pdf": "0e645367245ae2b396109af177fa825d1d04584d1df1bf665a2cc6c1a4cbd39a",
+    "artifacts/dashboard/release-batch-2/example-investigation.docx": "aa930c88b010f5e196baae56a602f6b4f9cc7ded10b304066f33559f494ef817"
+  },
+  "versions_1_to_4_and_live_luna_bindings_preserved": true,
+  "batch_1_authorized_extended_files": [
+    "tests/test_dashboard_release.py",
+    "src/chainshield/dashboard/release/app.py"
+  ],
+  "readme_preservation": {
+    "original_bytes": 7496,
+    "original_sha256": "94ac1eba912bc46bc7a961454369e7ea5f356d87d5693ce198786233ea6ade49",
+    "original_prefix_preserved": true
+  },
+  "secrets_file_created": false,
+  "paid_calls": 0,
+  "classifier_training": false,
+  "git_publication": false,
+  "initial_findings_corrected": [
+    "HTML CSP literal escaping caught by syntax check",
+    "Credential test now checks fields/unique marker, not harmless string mentions",
+    "Compact complete JSON appendix avoids repeated-path overhead",
+    "Fresh inference compares model results, not request IDs"
+  ],
+  "limits": {
+    "json_bytes": 8000000,
+    "retained_imports": 3,
+    "retained_import_bytes": 12000000,
+    "report_characters": 1000000
+  },
+  "remaining": [
+    "public-release source/rights and secret inspection",
+    "complete runtime asset bundle and Linux dependency closure",
+    "cold start/resource/concurrent-session validation",
+    "public GitHub and Community Cloud publication",
+    "hosted HTTPS/auth/key/generation/continuity acceptance",
+    "human semantic and browser review"
+  ]
+}

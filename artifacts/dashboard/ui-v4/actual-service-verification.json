@@ -1,0 +1,222 @@
+{
+  "missions": [
+    {
+      "mode": "Dataset replay",
+      "mission": "Shipment investigation",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 4,
+      "briefing": [
+        {
+          "finding": "Historical late-risk estimate: 38.3%",
+          "source": "ShipmentRiskService / frozen model",
+          "boundary": "No incident-based adjustment or causal benefit claim"
+        },
+        {
+          "finding": "india_nepal: 3 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "crisismmd: 2 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "5 guidance excerpts retrieved",
+          "source": "Pinned KnowledgeService",
+          "boundary": "Applicability and source completeness require review"
+        },
+        {
+          "finding": "Requested hypothetical action set meets constraints",
+          "source": "ScenarioService / exact-decimal checks",
+          "boundary": "No real approval or action execution"
+        }
+      ]
+    },
+    {
+      "mode": "Dataset replay",
+      "mission": "Signal triage",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 3,
+      "briefing": [
+        {
+          "finding": "india_nepal: 3 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "crisismmd: 2 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "5 guidance excerpts retrieved",
+          "source": "Pinned KnowledgeService",
+          "boundary": "Applicability and source completeness require review"
+        }
+      ]
+    },
+    {
+      "mode": "Dataset replay",
+      "mission": "Response feasibility",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 0,
+      "briefing": [
+        {
+          "finding": "5 guidance excerpts retrieved",
+          "source": "Pinned KnowledgeService",
+          "boundary": "Applicability and source completeness require review"
+        },
+        {
+          "finding": "Requested hypothetical action set meets constraints",
+          "source": "ScenarioService / exact-decimal checks",
+          "boundary": "No real approval or action execution"
+        }
+      ]
+    },
+    {
+      "mode": "Dataset replay",
+      "mission": "Prediction audit",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 4,
+      "briefing": [
+        {
+          "finding": "Historical late-risk estimate: 38.3%",
+          "source": "ShipmentRiskService / frozen model",
+          "boundary": "No incident-based adjustment or causal benefit claim"
+        },
+        {
+          "finding": "india_nepal: 3 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "crisismmd: 2 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        }
+      ]
+    },
+    {
+      "mode": "Hypothetical sandbox",
+      "mission": "Shipment investigation",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 0,
+      "briefing": [
+        {
+          "finding": "Historical late-risk estimate: 95.2%",
+          "source": "ShipmentRiskService / frozen model",
+          "boundary": "No incident-based adjustment or causal benefit claim"
+        },
+        {
+          "finding": "india_nepal: 3 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "crisismmd: 2 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "5 guidance excerpts retrieved",
+          "source": "Pinned KnowledgeService",
+          "boundary": "Applicability and source completeness require review"
+        },
+        {
+          "finding": "Requested hypothetical action set meets constraints",
+          "source": "ScenarioService / exact-decimal checks",
+          "boundary": "No real approval or action execution"
+        }
+      ]
+    },
+    {
+      "mode": "Hypothetical sandbox",
+      "mission": "Signal triage",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 0,
+      "briefing": [
+        {
+          "finding": "india_nepal: 3 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "crisismmd: 2 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "5 guidance excerpts retrieved",
+          "source": "Pinned KnowledgeService",
+          "boundary": "Applicability and source completeness require review"
+        }
+      ]
+    },
+    {
+      "mode": "Hypothetical sandbox",
+      "mission": "Response feasibility",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 0,
+      "briefing": [
+        {
+          "finding": "5 guidance excerpts retrieved",
+          "source": "Pinned KnowledgeService",
+          "boundary": "Applicability and source completeness require review"
+        },
+        {
+          "finding": "Requested hypothetical action set meets constraints",
+          "source": "ScenarioService / exact-decimal checks",
+          "boundary": "No real approval or action execution"
+        }
+      ]
+    },
+    {
+      "mode": "Hypothetical sandbox",
+      "mission": "Prediction audit",
+      "status": "completed_requires_review",
+      "agent_steps": 5,
+      "core_steps": 6,
+      "reference_comparisons": 0,
+      "briefing": [
+        {
+          "finding": "Historical late-risk estimate: 95.2%",
+          "source": "ShipmentRiskService / frozen model",
+          "boundary": "No incident-based adjustment or causal benefit claim"
+        },
+        {
+          "finding": "india_nepal: 3 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        },
+        {
+          "finding": "crisismmd: 2 task outputs retained",
+          "source": "IncidentAnalysisService",
+          "boundary": "Source annotations and model confidence do not verify an event"
+        }
+      ]
+    }
+  ],
+  "historical_predictions_unchanged": true,
+  "network_blocked_during_service_checks": true,
+  "live_provider_calls": 0,
+  "local_startup": {
+    "health_http": 200,
+    "page_http": 200,
+    "owned_process_stopped": true
+  }
+}

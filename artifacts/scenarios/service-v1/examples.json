@@ -1,0 +1,1761 @@
+{
+  "status": "synthetic_service_demonstration_not_end_to_end_or_model_inference",
+  "cases": [
+    {
+      "case": "zero_budget",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "0.00"
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "f5b2c5a3-40f6-420c-b488-4911da9841b6",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "0.00",
+          "assumptions": {
+            "approvals": [],
+            "available_contacts": [],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "unknown",
+            "effective_status": "unknown",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "MONITOR",
+              "label": "Monitoring",
+              "assumed_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "CARRIER_CONFIRMATION",
+              "label": "Carrier confirmation",
+              "assumed_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "EXPEDITED_REVIEW",
+              "label": "Expedited dispatch review",
+              "assumed_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "ALTERNATIVE_QUOTE",
+              "label": "Alternative service quotation",
+              "assumed_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": null,
+          "feasible_bundles": [
+            {
+              "action_ids": [
+                "MONITOR"
+              ],
+              "assumed_total_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "rejected_bundles": [
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "carrier_boundary",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "250.00",
+        "available_contacts": [
+          "carrier"
+        ],
+        "requested_actions": [
+          "CARRIER_CONFIRMATION"
+        ]
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "d7693047-1ff1-42f6-818e-68127bf9bb80",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "250.00",
+          "assumptions": {
+            "approvals": [],
+            "available_contacts": [
+              "carrier"
+            ],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "unknown",
+            "effective_status": "unknown",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "CARRIER_CONFIRMATION",
+              "label": "Carrier confirmation",
+              "assumed_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": {
+            "action_ids": [
+              "CARRIER_CONFIRMATION"
+            ],
+            "assumed_total_cost_inr": "250.00",
+            "permitted": true,
+            "reasons": [
+              "WITHIN_HYPOTHETICAL_RULES"
+            ],
+            "permission_scope": "hypothetical_eligibility_only"
+          },
+          "feasible_bundles": [
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "rejected_bundles": [],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "combined_over_budget",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "500.00",
+        "available_contacts": [
+          "carrier"
+        ],
+        "approvals": [
+          "operations"
+        ],
+        "requested_actions": [
+          "CARRIER_CONFIRMATION",
+          "EXPEDITED_REVIEW"
+        ]
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "e10c1cae-e4dc-4a57-a472-374dd9aa83e5",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "500.00",
+          "assumptions": {
+            "approvals": [
+              "operations"
+            ],
+            "available_contacts": [
+              "carrier"
+            ],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "unknown",
+            "effective_status": "unknown",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "CARRIER_CONFIRMATION",
+              "label": "Carrier confirmation",
+              "assumed_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "EXPEDITED_REVIEW",
+              "label": "Expedited dispatch review",
+              "assumed_cost_inr": "500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": {
+            "action_ids": [
+              "CARRIER_CONFIRMATION",
+              "EXPEDITED_REVIEW"
+            ],
+            "assumed_total_cost_inr": "750.00",
+            "permitted": false,
+            "reasons": [
+              "BUDGET_EXCEEDED"
+            ],
+            "permission_scope": "hypothetical_eligibility_only"
+          },
+          "feasible_bundles": [
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "rejected_bundles": [
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "missing_approval",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "500.00",
+        "requested_actions": [
+          "EXPEDITED_REVIEW"
+        ]
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "b331489e-ee93-467e-906b-5b28bb7695eb",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "500.00",
+          "assumptions": {
+            "approvals": [],
+            "available_contacts": [],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "unknown",
+            "effective_status": "unknown",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "EXPEDITED_REVIEW",
+              "label": "Expedited dispatch review",
+              "assumed_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": {
+            "action_ids": [
+              "EXPEDITED_REVIEW"
+            ],
+            "assumed_total_cost_inr": "500.00",
+            "permitted": false,
+            "reasons": [
+              "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+            ],
+            "permission_scope": "hypothetical_eligibility_only"
+          },
+          "feasible_bundles": [],
+          "rejected_bundles": [
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "missing_provider",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "1000.00",
+        "requested_actions": [
+          "ALTERNATIVE_QUOTE"
+        ]
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "789c16ab-08da-4378-bfef-9b9a26bea6a9",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "1000.00",
+          "assumptions": {
+            "approvals": [],
+            "available_contacts": [],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "unknown",
+            "effective_status": "unknown",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "ALTERNATIVE_QUOTE",
+              "label": "Alternative service quotation",
+              "assumed_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": {
+            "action_ids": [
+              "ALTERNATIVE_QUOTE"
+            ],
+            "assumed_total_cost_inr": "1000.00",
+            "permitted": false,
+            "reasons": [
+              "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+            ],
+            "permission_scope": "hypothetical_eligibility_only"
+          },
+          "feasible_bundles": [],
+          "rejected_bundles": [
+            {
+              "action_ids": [
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "all_prerequisites",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "1750.00",
+        "approvals": [
+          "operations"
+        ],
+        "available_contacts": [
+          "carrier",
+          "provider"
+        ],
+        "requested_actions": [
+          "MONITOR",
+          "CARRIER_CONFIRMATION",
+          "EXPEDITED_REVIEW",
+          "ALTERNATIVE_QUOTE"
+        ]
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "23b89ed4-adf1-4fea-a0b7-fb6e0de63c5c",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "1750.00",
+          "assumptions": {
+            "approvals": [
+              "operations"
+            ],
+            "available_contacts": [
+              "carrier",
+              "provider"
+            ],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "unknown",
+            "effective_status": "unknown",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "MONITOR",
+              "label": "Monitoring",
+              "assumed_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "CARRIER_CONFIRMATION",
+              "label": "Carrier confirmation",
+              "assumed_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "EXPEDITED_REVIEW",
+              "label": "Expedited dispatch review",
+              "assumed_cost_inr": "500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "ALTERNATIVE_QUOTE",
+              "label": "Alternative service quotation",
+              "assumed_cost_inr": "1000.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": {
+            "action_ids": [
+              "MONITOR",
+              "CARRIER_CONFIRMATION",
+              "EXPEDITED_REVIEW",
+              "ALTERNATIVE_QUOTE"
+            ],
+            "assumed_total_cost_inr": "1750.00",
+            "permitted": true,
+            "reasons": [
+              "WITHIN_HYPOTHETICAL_RULES"
+            ],
+            "permission_scope": "hypothetical_eligibility_only"
+          },
+          "feasible_bundles": [
+            {
+              "action_ids": [
+                "MONITOR"
+              ],
+              "assumed_total_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "rejected_bundles": [],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "separate_date_override",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "250.00",
+        "original": {
+          "order_id": "synthetic-example",
+          "order_date": "2016-01-01",
+          "recorded_outcome": 1,
+          "prediction": {
+            "probability": 0.7,
+            "source": "synthetic_fixture_not_model_inference"
+          }
+        },
+        "overrides": {
+          "scenario_order_date": "2020-01-01"
+        },
+        "exposure": {
+          "status": "hypothetical"
+        }
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "f0035a31-a1c5-436e-9b54-cdcb54ab3d1d",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "250.00",
+          "assumptions": {
+            "approvals": [],
+            "available_contacts": [],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {
+            "order_id": "synthetic-example",
+            "order_date": "2016-01-01",
+            "recorded_outcome": 1,
+            "prediction": {
+              "probability": 0.7,
+              "source": "synthetic_fixture_not_model_inference"
+            }
+          },
+          "overrides": {
+            "scenario_order_date": "2020-01-01"
+          },
+          "exposure": {
+            "declared_status": "hypothetical",
+            "effective_status": "hypothetical",
+            "evidence_refs": [],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "MONITOR",
+              "label": "Monitoring",
+              "assumed_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "CARRIER_CONFIRMATION",
+              "label": "Carrier confirmation",
+              "assumed_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "EXPEDITED_REVIEW",
+              "label": "Expedited dispatch review",
+              "assumed_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "ALTERNATIVE_QUOTE",
+              "label": "Alternative service quotation",
+              "assumed_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": null,
+          "feasible_bundles": [
+            {
+              "action_ids": [
+                "MONITOR"
+              ],
+              "assumed_total_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "rejected_bundles": [
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "unverified_evidence_reference",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "0.00",
+        "exposure": {
+          "status": "independently_supported",
+          "evidence_refs": [
+            "synthetic-unverified-reference"
+          ]
+        }
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "548f653d-15b0-4c1d-bc90-42e9be785545",
+        "status": "review_required",
+        "result": {
+          "schema_version": "1.0",
+          "hypothetical": true,
+          "currency": "INR",
+          "budget_inr": "0.00",
+          "assumptions": {
+            "approvals": [],
+            "available_contacts": [],
+            "source": "caller_supplied_scenario_declarations",
+            "real_authorization_verified": false
+          },
+          "original": {},
+          "overrides": {},
+          "exposure": {
+            "declared_status": "independently_supported",
+            "effective_status": "unknown",
+            "evidence_refs": [
+              "synthetic-unverified-reference"
+            ],
+            "note": "",
+            "application_verifier_confirmed": false,
+            "verification_basis": "not_independently_verified",
+            "review_reasons": [
+              "INDEPENDENT_EXPOSURE_NOT_VERIFIED"
+            ],
+            "causal_delay_proven": false
+          },
+          "action_decisions": [
+            {
+              "action_id": "MONITOR",
+              "label": "Monitoring",
+              "assumed_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "CARRIER_CONFIRMATION",
+              "label": "Carrier confirmation",
+              "assumed_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "EXPEDITED_REVIEW",
+              "label": "Expedited dispatch review",
+              "assumed_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_id": "ALTERNATIVE_QUOTE",
+              "label": "Alternative service quotation",
+              "assumed_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "requested_bundle": null,
+          "feasible_bundles": [
+            {
+              "action_ids": [
+                "MONITOR"
+              ],
+              "assumed_total_cost_inr": "0.00",
+              "permitted": true,
+              "reasons": [
+                "WITHIN_HYPOTHETICAL_RULES"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "rejected_bundles": [
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION"
+              ],
+              "assumed_total_cost_inr": "250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1000.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW"
+              ],
+              "assumed_total_cost_inr": "750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1250.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1500.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            },
+            {
+              "action_ids": [
+                "MONITOR",
+                "CARRIER_CONFIRMATION",
+                "EXPEDITED_REVIEW",
+                "ALTERNATIVE_QUOTE"
+              ],
+              "assumed_total_cost_inr": "1750.00",
+              "permitted": false,
+              "reasons": [
+                "BUDGET_EXCEEDED",
+                "CONTACT_REQUIRED:CARRIER_CONFIRMATION:carrier",
+                "APPROVAL_REQUIRED:EXPEDITED_REVIEW:operations",
+                "CONTACT_REQUIRED:ALTERNATIVE_QUOTE:provider"
+              ],
+              "permission_scope": "hypothetical_eligibility_only"
+            }
+          ],
+          "no_action_option_available": true,
+          "external_actions_executed": false,
+          "prediction_provenance_verified": false,
+          "mitigation_effect_estimated": false,
+          "optimization_claimed": false,
+          "generated_answer": null,
+          "review_reasons": [
+            "HYPOTHETICAL_POLICY_ONLY",
+            "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED",
+            "INDEPENDENT_EXPOSURE_NOT_VERIFIED"
+          ],
+          "provenance": {
+            "catalog_id": "academic-actions-v1",
+            "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+            "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+            "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+            "proposal_pdf_page": 39
+          }
+        },
+        "error": null,
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "invalid_currency",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "250.00",
+        "currency": "USD"
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "7f198081-a989-4cdd-a15d-bfda2e4cce27",
+        "status": "invalid_input",
+        "result": null,
+        "error": {
+          "code": "INPUT_CURRENCY",
+          "message": "Only INR synthetic costs supported",
+          "fields": []
+        },
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "case": "invalid_numeric",
+      "request": {
+        "hypothetical": true,
+        "budget_inr": "0.001"
+      },
+      "response": {
+        "service": "scenario_evaluation",
+        "request_id": "404f9a9b-bf72-45d8-aa4c-d42daf63ccd5",
+        "status": "invalid_input",
+        "result": null,
+        "error": {
+          "code": "INPUT_MONEY",
+          "message": "budget_inr must be nonnegative, at most12 integer digits and two decimals",
+          "fields": []
+        },
+        "schema_version": "1.0"
+      }
+    }
+  ],
+  "health": {
+    "status": "ready_hypothetical_only",
+    "catalog_id": "academic-actions-v1",
+    "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+    "external_execution": false
+  }
+}

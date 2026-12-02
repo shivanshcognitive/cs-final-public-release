@@ -1,0 +1,15 @@
+{
+  "actual_models_and_index": true,
+  "orders_scored": 24,
+  "messages_analyzed": 12,
+  "actual_agent_mission": true,
+  "mock_provider_requests": 2,
+  "generation_state": "draft_requires_review",
+  "public_evidence_excerpts": 5,
+  "only_question_and_public_evidence_in_provider_packet": true,
+  "investigation_snapshots_unchanged": true,
+  "logout_clears_session": true,
+  "external_connections_blocked": true,
+  "live_calls": 0,
+  "cost_usd": 0
+}

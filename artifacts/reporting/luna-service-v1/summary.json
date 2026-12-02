@@ -1,0 +1,13 @@
+{
+  "mode": "offline_mock",
+  "live_calls": 0,
+  "cost_usd": 0,
+  "semantic_quality_established": false,
+  "default_live_enabled": false,
+  "states": {
+    "retrieval_only": "unavailable",
+    "consent_missing": "provider_failed",
+    "mock_draft": "draft_requires_review",
+    "mock_rejected": "rejected"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "release_id": "retrieval-v1",
+  "created_at_utc": "2026-11-19T21:15:24.981517+00:00",
+  "config_sha256": "b2a82e8f3682db745712896864a2323b2a635e0ab522bf74eb0a97428d2ea9e2",
+  "model": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimension": 384,
+    "max_tokens_including_special_tokens": 256,
+    "device": "cpu",
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "safetensors": true,
+    "versions": {
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "torch": "2.15.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "variants": {
+    "160": {
+      "manifest_path": "160/manifest.json",
+      "manifest_sha256": "d8360770ddf001f357d0fe143b4f281c2822c5824d88a9bdb5f921c7660fff75",
+      "chunks": 156
+    },
+    "220": {
+      "manifest_path": "220/manifest.json",
+      "manifest_sha256": "bcaaf767804e9203c08229be8ebe46710cd010b1310bf6be171664b8aa0cd88c",
+      "chunks": 127
+    }
+  },
+  "research_only": true,
+  "generation_enabled": false,
+  "full_corpus_accepted": false,
+  "initial_external_parent_publications": 1,
+  "corpus_vectors_computed": true,
+  "classifier_training": false,
+  "LLM_calls": false,
+  "benchmark_scored": false,
+  "build_wall_seconds": 3.6643378999997367,
+  "resource_evidence": {
+    "process_cpu_seconds": 36.375,
+    "scope": "Current builder process including imports/model loading",
+    "peak_working_set_bytes": 648286208
+  },
+  "code_sha256": {
+    "src/chainshield/knowledge/indexing.py": "928d52983e1f72bf47646e961b541d19b7629469dd35120de4c16fe1d97cd3b0",
+    "src/chainshield/knowledge/embeddings.py": "d426f94920e27230f45da940e0f011572fd76f0946364755ecf3bd3974513dd2",
+    "scripts/build_knowledge_indexes.py": "0eae29c7ba2f31a2eeadf390a6bb241819583cb04595ae818cce5d4b4cb5594c"
+  }
+}

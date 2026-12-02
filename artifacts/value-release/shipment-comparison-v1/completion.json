@@ -1,0 +1,12 @@
+{
+  "files": {
+    "assessment-predictions.csv": "3ede7f001c3f27c5876ffab8b716c5fbd1183b8b76419975746cd6c383af88b8",
+    "binding.json": "4e0789b795ef49c06e7affe2423ac72fbf30ec4a7f63bfa1d8679afbd915ee5d",
+    "full_xgb_100_3.joblib": "910c18ad49d25e2bad49d2271a04bf6124a0a3d6e269252be99f09e56160f029",
+    "majority.joblib": "4adc22e75d622ddc8ed483356290e86bc93934f2018ff5d9c60ac23db0039acb",
+    "results.json": "06065440edec4fce1c5bb2a8cd5cf65769b34c1b7ee8e7aedab9c78cbeafa752",
+    "shipping_mode.joblib": "a42645285ea306f3c3985b19ee13c3d7c926c3befa489740872c2f9f0120af29",
+    "shipping_only_lr_0.1.joblib": "7c22f2abcd23a8336df0e1c03ef64b1e2f197b3cb46ab349756ba4ac5f7a1ac6"
+  },
+  "status": "comparison_complete_not_promoted"
+}

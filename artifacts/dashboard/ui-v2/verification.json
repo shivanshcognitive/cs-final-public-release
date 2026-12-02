@@ -1,0 +1,47 @@
+{
+  "tests_run": 436,
+  "failures": 0,
+  "errors": 0,
+  "test_seconds": 57.029,
+  "network_requests_blocked": true,
+  "internal_windows_socket_pairs_allowed": true,
+  "live_calls": 0,
+  "new_dependencies": 0,
+  "classifier_training": false,
+  "cost_usd": 0,
+  "real_analysis_checks": {
+    "comparison_four_profiles": true,
+    "comparison_no_benefit_claim": true,
+    "historical_outcomes_separate": true,
+    "invalid_numeric_row_retained": true,
+    "unknown_shipping_mode_requires_review": true,
+    "four_incident_messages_retained": true,
+    "unsupported_type_not_forced": true,
+    "six_frozen_scorecard_tasks": true
+  },
+  "real_UI_workflow_charts": 13,
+  "real_UI_workflow_nodes": 6,
+  "real_UI_note_and_bookmark_verified": true,
+  "browser_visual_review_completed": false,
+  "public_hosting_verified": false,
+  "initial_implementation_finding": "A sidebar heading string had an unintended newline; corrected before successful UI/regression verification. Original failing log retained.",
+  "sha256": {
+    "app_v2.py": "4a1fe4da6f0de59481a6dbdc749f38467447556aa344b349bcdfee435ebac85d",
+    "configs/deployment/dashboard.v2.json": "a419c9f3ea5d2ab519a8932282e6a85d9195692394dacfe9fd7ce522e181eedf",
+    "src/chainshield/dashboard/v2/analysis.py": "f93f772ad46b2716cbd80883d7f95d1563c4c8520e7c79772dffbcec9ce9362b",
+    "src/chainshield/dashboard/v2/state.py": "2e778de886bb897e367ccb82cf5fad0073a65205abc43961b74cb51750f09a28",
+    "src/chainshield/dashboard/v2/presentation.py": "fad6d9eeae0018a253e359eccc19f45191eba032071074be658c17f906ea4d1d",
+    "src/chainshield/dashboard/v2/app.py": "d0121ee69be157d069d7a15d83e3cf01f758fe6e69cd00ca43cc270047958976",
+    "src/chainshield/dashboard/v2/theme.css": "834eb5759170013b1e6e9471d1959b764e11ec0346eb17abec34df3de7ce58ae",
+    "tests/test_dashboard_v2.py": "930afaf45b91595779a660adb901b46ab60e4dbdc11315d2657081b7a6c312f8"
+  },
+  "version_1_and_live_service_bindings_unchanged": true,
+  "server_check": "server-smoke.json",
+  "stylesheet_note": "Sidebar button contrast refined after functional checks; no logic changes. Manual browser visual review remains pending.",
+  "readme_preservation": {
+    "original_bytes": 4364,
+    "original_sha256": "bcd69c32e8c87fa7fe70af3901a67ab90bb443e50ccca0125593415bc7613437",
+    "original_prefix_preserved": true
+  },
+  "guide": "docs/dashboard/local-review-v2.html"
+}

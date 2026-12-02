@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "catalog_id": "academic-actions-v1",
+  "hypothetical": true,
+  "currency": "INR",
+  "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+  "source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+  "source_pdf_page": 39,
+  "source_sha256": "44bc6eba4ee10203cacabb0859c3074adbd03f1d3ac3a583210264387a14d7ab",
+  "actions": [
+    {
+      "id": "MONITOR",
+      "label": "Monitoring",
+      "assumed_cost_inr": "0.00",
+      "required_approvals": [],
+      "required_contacts": []
+    },
+    {
+      "id": "CARRIER_CONFIRMATION",
+      "label": "Carrier confirmation",
+      "assumed_cost_inr": "250.00",
+      "required_approvals": [],
+      "required_contacts": [
+        "carrier"
+      ]
+    },
+    {
+      "id": "EXPEDITED_REVIEW",
+      "label": "Expedited dispatch review",
+      "assumed_cost_inr": "500.00",
+      "required_approvals": [
+        "operations"
+      ],
+      "required_contacts": []
+    },
+    {
+      "id": "ALTERNATIVE_QUOTE",
+      "label": "Alternative service quotation",
+      "assumed_cost_inr": "1000.00",
+      "required_approvals": [],
+      "required_contacts": [
+        "provider"
+      ]
+    }
+  ],
+  "allowed_approvals": [
+    "operations"
+  ],
+  "allowed_contacts": [
+    "carrier",
+    "provider"
+  ],
+  "maximum_budget_inr": "999999999999.99",
+  "constraints": [
+    "Check individual and combined action costs exactly to two decimal places.",
+    "Approvals and contacts are hypothetical caller declarations, not real authorization or verification.",
+    "Return eligibility and rejected reasons only; no external action or optimization claim.",
+    "Original values/predictions remain separate from scenario overrides."
+  ]
+}

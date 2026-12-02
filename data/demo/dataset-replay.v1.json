@@ -1,0 +1,1392 @@
+{
+  "schema_version": 1,
+  "manifest_id": "dataset-replay-v1",
+  "synthetic": false,
+  "mode": "dataset_replay",
+  "partition": "dev",
+  "selection_policy": "Fixed record-ID hash; eligible development rows only; two distinct text examples per India-Nepal task plus six CrisisMMD rows. Selection uses no model predictions or final-test records.",
+  "privacy_policy": "No customer names/IDs/addresses/emails/passwords/coordinates. Account mentions, unrelated URLs and long numeric identifiers excluded by selection. CrisisMMD original t.co media links retained for exact inputs; links/images are not fetched. Tweet IDs omitted. Human publication review pending.",
+  "source_files": {
+    "dataco": {
+      "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+      "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+      "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+      "revision": "5",
+      "published_license": "CC BY 4.0"
+    },
+    "india_nepal": {
+      "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+      "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+      "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+      "revision": "1",
+      "published_license": "CC BY 4.0"
+    },
+    "crisismmd": {
+      "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+      "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+      "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+      "published_license": "CC BY-NC-SA 4.0"
+    }
+  },
+  "attributions": [
+    {
+      "dataset": "dataco",
+      "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+      "source_revision": "5",
+      "published_license": "CC BY 4.0",
+      "purpose": "Noncommercial academic capstone; retain source restrictions/attribution"
+    },
+    {
+      "dataset": "india_nepal",
+      "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+      "source_revision": "1",
+      "published_license": "CC BY 4.0",
+      "purpose": "Noncommercial academic capstone; retain source restrictions/attribution"
+    },
+    {
+      "dataset": "crisismmd",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+      "source_revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+      "published_license": "CC BY-NC-SA 4.0",
+      "purpose": "Noncommercial academic capstone; retain source restrictions/attribution"
+    }
+  ],
+  "shipments": [
+    {
+      "order_id": "59395",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Honduras / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-17T00:21:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "59395",
+        "order_date": "2017-05-17T00:21:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "1",
+        "market": "LATAM",
+        "order_country": "Honduras",
+        "order_region": "Central America",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 45796,
+        "source_record_locator": "order_id=59395",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "62467",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Alemania / Western Europe",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-06-30T20:37:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "62467",
+        "order_date": "2017-06-30T20:37:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "Europe",
+        "order_country": "Alemania",
+        "order_region": "Western Europe",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 48601,
+        "source_record_locator": "order_id=62467",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "56423",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Per\u00fa / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-04-03T15:08:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "56423",
+        "order_date": "2017-04-03T15:08:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Per\u00fa",
+        "order_region": "South America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 43030,
+        "source_record_locator": "order_id=56423",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "60230",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Argentina / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "First Class",
+      "scheduled_shipping_days": 1.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-29T04:54:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "60230",
+        "order_date": "2017-05-29T04:54:00",
+        "shipping_mode": "First Class",
+        "scheduled_shipping_days": "1",
+        "label": "1",
+        "market": "LATAM",
+        "order_country": "Argentina",
+        "order_region": "South America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 46553,
+        "source_record_locator": "order_id=60230",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "64165",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Francia / Western Europe",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-07-25T15:30:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "64165",
+        "order_date": "2017-07-25T15:30:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "1",
+        "market": "Europe",
+        "order_country": "Francia",
+        "order_region": "Western Europe",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 50190,
+        "source_record_locator": "order_id=64165",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "61002",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Nicaragua / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-06-09T11:22:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "61002",
+        "order_date": "2017-06-09T11:22:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Nicaragua",
+        "order_region": "Central America",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 47278,
+        "source_record_locator": "order_id=61002",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "60985",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "M\u00e9xico / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-06-09T05:24:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "60985",
+        "order_date": "2017-06-09T05:24:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "M\u00e9xico",
+        "order_region": "Central America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 47260,
+        "source_record_locator": "order_id=60985",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "57801",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "El Salvador / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "First Class",
+      "scheduled_shipping_days": 1.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-04-23T17:54:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "57801",
+        "order_date": "2017-04-23T17:54:00",
+        "shipping_mode": "First Class",
+        "scheduled_shipping_days": "1",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "El Salvador",
+        "order_region": "Central America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 44322,
+        "source_record_locator": "order_id=57801",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "65231",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Suecia / Northern Europe",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-08-10T04:58:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "65231",
+        "order_date": "2017-08-10T04:58:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "Europe",
+        "order_country": "Suecia",
+        "order_region": "Northern Europe",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 51169,
+        "source_record_locator": "order_id=65231",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "56784",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Colombia / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-04-08T21:36:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "56784",
+        "order_date": "2017-04-08T21:36:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "1",
+        "market": "LATAM",
+        "order_country": "Colombia",
+        "order_region": "South America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 43359,
+        "source_record_locator": "order_id=56784",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "59017",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Cuba / Caribbean",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-11T11:56:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "59017",
+        "order_date": "2017-05-11T11:56:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Cuba",
+        "order_region": "Caribbean",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 45452,
+        "source_record_locator": "order_id=59017",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "64526",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Alemania / Western Europe",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-07-30T21:58:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "64526",
+        "order_date": "2017-07-30T21:58:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "Europe",
+        "order_country": "Alemania",
+        "order_region": "Western Europe",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 50514,
+        "source_record_locator": "order_id=64526",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "65546",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Pa\u00edses Bajos / Western Europe",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-08-14T19:19:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "65546",
+        "order_date": "2017-08-14T19:19:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "Europe",
+        "order_country": "Pa\u00edses Bajos",
+        "order_region": "Western Europe",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 51448,
+        "source_record_locator": "order_id=65546",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "60016",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Rep\u00fablica Dominicana / Caribbean",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-26T01:55:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "60016",
+        "order_date": "2017-05-26T01:55:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Rep\u00fablica Dominicana",
+        "order_region": "Caribbean",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 46363,
+        "source_record_locator": "order_id=60016",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "54791",
+      "customer": "Home Office",
+      "origin": "Not supplied in replay fields",
+      "destination": "Guyana / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-03-10T19:22:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "54791",
+        "order_date": "2017-03-10T19:22:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Guyana",
+        "order_region": "South America",
+        "customer_segment": "Home Office"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 41503,
+        "source_record_locator": "order_id=54791",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "59415",
+      "customer": "Home Office",
+      "origin": "Not supplied in replay fields",
+      "destination": "El Salvador / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Second Class",
+      "scheduled_shipping_days": 2.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-17T07:22:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "59415",
+        "order_date": "2017-05-17T07:22:00",
+        "shipping_mode": "Second Class",
+        "scheduled_shipping_days": "2",
+        "label": "1",
+        "market": "LATAM",
+        "order_country": "El Salvador",
+        "order_region": "Central America",
+        "customer_segment": "Home Office"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 45812,
+        "source_record_locator": "order_id=59415",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "61067",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "M\u00e9xico / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Same Day",
+      "scheduled_shipping_days": 0.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-06-10T10:08:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "61067",
+        "order_date": "2017-06-10T10:08:00",
+        "shipping_mode": "Same Day",
+        "scheduled_shipping_days": "0",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "M\u00e9xico",
+        "order_region": "Central America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 47328,
+        "source_record_locator": "order_id=61067",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "59655",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Venezuela / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Second Class",
+      "scheduled_shipping_days": 2.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-20T19:27:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "59655",
+        "order_date": "2017-05-20T19:27:00",
+        "shipping_mode": "Second Class",
+        "scheduled_shipping_days": "2",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Venezuela",
+        "order_region": "South America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 46033,
+        "source_record_locator": "order_id=59655",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "54478",
+      "customer": "Home Office",
+      "origin": "Not supplied in replay fields",
+      "destination": "El Salvador / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-03-06T05:43:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "54478",
+        "order_date": "2017-03-06T05:43:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "El Salvador",
+        "order_region": "Central America",
+        "customer_segment": "Home Office"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 41208,
+        "source_record_locator": "order_id=54478",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "60479",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Panam\u00e1 / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-06-01T20:08:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "60479",
+        "order_date": "2017-06-01T20:08:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "1",
+        "market": "LATAM",
+        "order_country": "Panam\u00e1",
+        "order_region": "Central America",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 46792,
+        "source_record_locator": "order_id=60479",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "64413",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Alemania / Western Europe",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-07-29T06:23:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "64413",
+        "order_date": "2017-07-29T06:23:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "Europe",
+        "order_country": "Alemania",
+        "order_region": "Western Europe",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 50412,
+        "source_record_locator": "order_id=64413",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "54320",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Brasil / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Same Day",
+      "scheduled_shipping_days": 0.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-03-03T22:21:00",
+      "recorded_outcome": 1,
+      "reference": {
+        "dataco_risk": "1"
+      },
+      "original_values": {
+        "order_id": "54320",
+        "order_date": "2017-03-03T22:21:00",
+        "shipping_mode": "Same Day",
+        "scheduled_shipping_days": "0",
+        "label": "1",
+        "market": "LATAM",
+        "order_country": "Brasil",
+        "order_region": "South America",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 41064,
+        "source_record_locator": "order_id=54320",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "59882",
+      "customer": "Consumer",
+      "origin": "Not supplied in replay fields",
+      "destination": "Honduras / Central America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-05-24T02:58:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "59882",
+        "order_date": "2017-05-24T02:58:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Honduras",
+        "order_region": "Central America",
+        "customer_segment": "Consumer"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 46237,
+        "source_record_locator": "order_id=59882",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "order_id": "54091",
+      "customer": "Corporate",
+      "origin": "Not supplied in replay fields",
+      "destination": "Brasil / South America",
+      "cargo": "Not supplied in replay fields",
+      "movement_stage": "Historical dataset record",
+      "shipping_mode": "Standard Class",
+      "scheduled_shipping_days": 4.0,
+      "context_origin": "dataset_record",
+      "original_order_date": "2017-02-28T14:08:00",
+      "recorded_outcome": 0,
+      "reference": {
+        "dataco_risk": "0"
+      },
+      "original_values": {
+        "order_id": "54091",
+        "order_date": "2017-02-28T14:08:00",
+        "shipping_mode": "Standard Class",
+        "scheduled_shipping_days": "4",
+        "label": "0",
+        "market": "LATAM",
+        "order_country": "Brasil",
+        "order_region": "South America",
+        "customer_segment": "Corporate"
+      },
+      "provenance": {
+        "dataset": "dataco",
+        "partition": "dev",
+        "prepared_row": 40848,
+        "source_record_locator": "order_id=54091",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+        "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+        "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+        "revision": "5",
+        "published_license": "CC BY 4.0"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "IN-509e590042",
+      "dataset": "india_nepal",
+      "region_context": "Not inferred from tweet text",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "calling and texting nepal is now free for tmobile customers tmobile newsroom",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "india_nepal_relevance": "disaster"
+      },
+      "annotation_records": [
+        {
+          "prepared_row": 20016,
+          "record_id": "TweetMasterData.csv:00020016",
+          "source_file": "dataset/TweetMasterData.csv",
+          "source_row": "20016",
+          "task": "disaster_relevance",
+          "label": "disaster"
+        }
+      ],
+      "provenance": {
+        "dataset": "india_nepal",
+        "partition": "dev",
+        "prepared_row": 20016,
+        "source_record_locator": "record_id=TweetMasterData.csv:00020016",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+        "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+        "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+        "revision": "1",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "signal_id": "IN-11eedae013",
+      "dataset": "india_nepal",
+      "region_context": "Not inferred from tweet text",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "i am donating ram lila maidan for flood refugees from kashmir please applaud thanks",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "india_nepal_relevance": "disaster"
+      },
+      "annotation_records": [
+        {
+          "prepared_row": 22885,
+          "record_id": "TweetMasterData.csv:00022885",
+          "source_file": "dataset/TweetMasterData.csv",
+          "source_row": "22885",
+          "task": "disaster_relevance",
+          "label": "disaster"
+        }
+      ],
+      "provenance": {
+        "dataset": "india_nepal",
+        "partition": "dev",
+        "prepared_row": 22885,
+        "source_record_locator": "record_id=TweetMasterData.csv:00022885",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+        "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+        "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+        "revision": "1",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "signal_id": "IN-ea50e36054",
+      "dataset": "india_nepal",
+      "region_context": "Not inferred from tweet text",
+      "hazard_hint": null,
+      "type_task_scope": true,
+      "text": "youth club collecting tarpaulin jorhat assam flod jorhat 63",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "india_nepal_type": "flood"
+      },
+      "annotation_records": [
+        {
+          "prepared_row": 72250,
+          "record_id": "INDIANTWEETDATASET.csv:00006446",
+          "source_file": "dataset/INDIANTWEETDATASET.csv",
+          "source_row": "6446",
+          "task": "disaster_type",
+          "label": "flood"
+        }
+      ],
+      "provenance": {
+        "dataset": "india_nepal",
+        "partition": "dev",
+        "prepared_row": 72250,
+        "source_record_locator": "record_id=INDIANTWEETDATASET.csv:00006446",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+        "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+        "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+        "revision": "1",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "signal_id": "IN-c8e4ea351e",
+      "dataset": "india_nepal",
+      "region_context": "Not inferred from tweet text",
+      "hazard_hint": null,
+      "type_task_scope": true,
+      "text": "railway track hanging mohali punjab after washout mohali 95",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "india_nepal_type": "flood"
+      },
+      "annotation_records": [
+        {
+          "prepared_row": 72275,
+          "record_id": "INDIANTWEETDATASET.csv:00006471",
+          "source_file": "dataset/INDIANTWEETDATASET.csv",
+          "source_row": "6471",
+          "task": "disaster_type",
+          "label": "flood"
+        }
+      ],
+      "provenance": {
+        "dataset": "india_nepal",
+        "partition": "dev",
+        "prepared_row": 72275,
+        "source_record_locator": "record_id=INDIANTWEETDATASET.csv:00006471",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+        "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+        "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+        "revision": "1",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "signal_id": "IN-0672ae40f3",
+      "dataset": "india_nepal",
+      "region_context": "Not inferred from tweet text",
+      "hazard_hint": null,
+      "type_task_scope": true,
+      "text": "prayer hope andamp encouragement victim news nepal quake followed historic pattern",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "india_nepal_type": "earthquake",
+        "india_nepal_humanitarian": "sympathy_and_support"
+      },
+      "annotation_records": [
+        {
+          "prepared_row": 64135,
+          "record_id": "TWEETDATASET( CLASS 0,1 AND 2).csv:00013766",
+          "source_file": "dataset/TWEETDATASET( CLASS 0,1 AND 2).csv",
+          "source_row": "13766",
+          "task": "disaster_type",
+          "label": "earthquake"
+        },
+        {
+          "prepared_row": 83514,
+          "record_id": "NEPALEARTHQUAKE.csv:00004110",
+          "source_file": "dataset/NEPALEARTHQUAKE.csv",
+          "source_row": "4110",
+          "task": "humanitarian_information",
+          "label": "sympathy_and_support"
+        }
+      ],
+      "provenance": {
+        "dataset": "india_nepal",
+        "partition": "dev",
+        "prepared_row": 83514,
+        "source_record_locator": "record_id=NEPALEARTHQUAKE.csv:00004110",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+        "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+        "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+        "revision": "1",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "signal_id": "IN-67cc985723",
+      "dataset": "india_nepal",
+      "region_context": "Not inferred from tweet text",
+      "hazard_hint": null,
+      "type_task_scope": true,
+      "text": "deeply saddened meghalaya quake cherrapunji",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "india_nepal_type": "earthquake",
+        "india_nepal_humanitarian": "sympathy_and_support"
+      },
+      "annotation_records": [
+        {
+          "prepared_row": 76000,
+          "record_id": "INDIANTWEETDATASET.csv:00010196",
+          "source_file": "dataset/INDIANTWEETDATASET.csv",
+          "source_row": "10196",
+          "task": "disaster_type",
+          "label": "earthquake"
+        },
+        {
+          "prepared_row": 91786,
+          "record_id": "INDIANEARTHQUAKE.csv:00006604",
+          "source_file": "dataset/INDIANEARTHQUAKE.csv",
+          "source_row": "6604",
+          "task": "humanitarian_information",
+          "label": "sympathy_and_support"
+        }
+      ],
+      "provenance": {
+        "dataset": "india_nepal",
+        "partition": "dev",
+        "prepared_row": 91786,
+        "source_record_locator": "record_id=INDIANEARTHQUAKE.csv:00006604",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+        "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+        "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+        "revision": "1",
+        "published_license": "CC BY 4.0"
+      }
+    },
+    {
+      "signal_id": "CM-2d2750fc50",
+      "dataset": "crisismmd",
+      "region_context": "iraq_iran_earthquake",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "Iran-Iraq Border Earthquake Over 300 People Have Died https://t.co/MjMDrbBZ7J Mavelworld https://t.co/D2UpzFS727",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "crisismmd_screening": "informative",
+        "crisismmd_humanitarian": "injured_or_dead_people"
+      },
+      "annotation_records": [
+        {
+          "informative_label": "informative",
+          "humanitarian_label": "injured_or_dead_people",
+          "event_name": "iraq_iran_earthquake"
+        }
+      ],
+      "provenance": {
+        "dataset": "crisismmd",
+        "partition": "dev",
+        "prepared_row": 15648,
+        "source_record_locator": "prepared_row=15648; tweet ID omitted",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+        "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+        "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+        "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+        "published_license": "CC BY-NC-SA 4.0"
+      }
+    },
+    {
+      "signal_id": "CM-d40f62d450",
+      "dataset": "crisismmd",
+      "region_context": "hurricane_maria",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "Having ravaged Puerto Rico one again, Hurricane Maria is about to leave the island &amp; begin curving up the east coast https://t.co/uzYwmO7m2U",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "crisismmd_screening": "informative",
+        "crisismmd_humanitarian": "other_relevant_information"
+      },
+      "annotation_records": [
+        {
+          "informative_label": "informative",
+          "humanitarian_label": "other_relevant_information",
+          "event_name": "hurricane_maria"
+        }
+      ],
+      "provenance": {
+        "dataset": "crisismmd",
+        "partition": "dev",
+        "prepared_row": 9221,
+        "source_record_locator": "prepared_row=9221; tweet ID omitted",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+        "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+        "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+        "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+        "published_license": "CC BY-NC-SA 4.0"
+      }
+    },
+    {
+      "signal_id": "CM-bf1ab7c32e",
+      "dataset": "crisismmd",
+      "region_context": "hurricane_harvey",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "The Matisse that Hurricane Harvey Spared https://t.co/OMVg7U9ZXZ https://t.co/v3xqFfPT1e",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "crisismmd_screening": "not_informative",
+        "crisismmd_humanitarian": "not_humanitarian"
+      },
+      "annotation_records": [
+        {
+          "informative_label": "not_informative",
+          "humanitarian_label": "not_humanitarian",
+          "event_name": "hurricane_harvey"
+        }
+      ],
+      "provenance": {
+        "dataset": "crisismmd",
+        "partition": "dev",
+        "prepared_row": 1891,
+        "source_record_locator": "prepared_row=1891; tweet ID omitted",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+        "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+        "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+        "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+        "published_license": "CC BY-NC-SA 4.0"
+      }
+    },
+    {
+      "signal_id": "CM-dfbbfa3ada",
+      "dataset": "crisismmd",
+      "region_context": "iraq_iran_earthquake",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "#Iran'ian Regime Tries to Cover Devastating Reality of #Earthquake Disaster https://t.co/qNnDn39tEW https://t.co/CRQgJGa2WF",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "crisismmd_screening": "informative",
+        "crisismmd_humanitarian": "other_relevant_information"
+      },
+      "annotation_records": [
+        {
+          "informative_label": "informative",
+          "humanitarian_label": "other_relevant_information",
+          "event_name": "iraq_iran_earthquake"
+        }
+      ],
+      "provenance": {
+        "dataset": "crisismmd",
+        "partition": "dev",
+        "prepared_row": 16023,
+        "source_record_locator": "prepared_row=16023; tweet ID omitted",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+        "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+        "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+        "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+        "published_license": "CC BY-NC-SA 4.0"
+      }
+    },
+    {
+      "signal_id": "CM-cc09361567",
+      "dataset": "crisismmd",
+      "region_context": "hurricane_irma",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "In Irma's wake, millions of gallons of sewage and wastewater are bubbling up across Florida https://t.co/JpDQIY36JY https://t.co/hxVAIgy3fg",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "crisismmd_screening": "informative",
+        "crisismmd_humanitarian": "infrastructure_and_utility_damage"
+      },
+      "annotation_records": [
+        {
+          "informative_label": "informative",
+          "humanitarian_label": "infrastructure_and_utility_damage",
+          "event_name": "hurricane_irma"
+        }
+      ],
+      "provenance": {
+        "dataset": "crisismmd",
+        "partition": "dev",
+        "prepared_row": 8212,
+        "source_record_locator": "prepared_row=8212; tweet ID omitted",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+        "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+        "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+        "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+        "published_license": "CC BY-NC-SA 4.0"
+      }
+    },
+    {
+      "signal_id": "CM-03e71abed0",
+      "dataset": "crisismmd",
+      "region_context": "california_wildfires",
+      "hazard_hint": null,
+      "type_task_scope": false,
+      "text": "Fargo Invaders Raising Money for Wildfire Victims in California - KVRR Local News https://t.co/xkw47SEVTm https://t.co/bBMI5gznSy",
+      "context_origin": "dataset_record",
+      "verification_status": "source_annotation_not_event_verification",
+      "reference": {
+        "crisismmd_screening": "informative",
+        "crisismmd_humanitarian": "rescue_volunteering_or_donation_effort"
+      },
+      "annotation_records": [
+        {
+          "informative_label": "informative",
+          "humanitarian_label": "rescue_volunteering_or_donation_effort",
+          "event_name": "california_wildfires"
+        }
+      ],
+      "provenance": {
+        "dataset": "crisismmd",
+        "partition": "dev",
+        "prepared_row": 13093,
+        "source_record_locator": "prepared_row=13093; tweet ID omitted",
+        "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+        "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+        "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+        "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+        "published_license": "CC BY-NC-SA 4.0"
+      }
+    }
+  ],
+  "limitations": [
+    "Development examples demonstrate behavior, not independent final-test accuracy.",
+    "Labels are source annotations, not verified incident truth.",
+    "No shipment-disaster linkage established.",
+    "Dates and labels are preserved; not prediction features.",
+    "Original text is retained exactly for selected eligible rows; no redaction-based model-input changes."
+  ]
+}

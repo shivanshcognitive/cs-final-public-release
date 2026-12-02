@@ -1,0 +1,25 @@
+{
+  "dataset": "dataco",
+  "task": "shipment_late_risk",
+  "candidate": {
+    "id": "shipping_only_lr_0.1",
+    "group": "shipping_only",
+    "kind": "logistic_regression",
+    "C": 0.1
+  },
+  "inner_macro_f1": 0.6910658591055074,
+  "binding": {
+    "protocol": "cb3b2c8f75b15b588596891057e48e4fb1b02619b289b9b1b5e13b33c9a2c430",
+    "source": "a17343582c294c6f9f37220ddc034923ad65829bd4e2c2552705834e395eb43f",
+    "task": {
+      "dataset": "dataco",
+      "task": "shipment_late_risk",
+      "positive_label": 1
+    },
+    "quality": {
+      "control": "63a467308aadd66734632f178a154e5fd3c848620e3b91ee156cc8a61d24b466"
+    },
+    "fit_indices_sha256": "8ef036c706e3e5aea8ca616e4a1a8a89d40fdc0194c31398a6ed283ff4dc238d",
+    "validation_indices_sha256": "bf6468da9f101d2299ee9c6bd560ca65f1217e3a1c70b4327344358a05c6dd2c"
+  }
+}

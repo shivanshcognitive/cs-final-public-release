@@ -1,0 +1,15 @@
+{
+  "actual_models_used": true,
+  "orders_scored": 24,
+  "messages_analyzed": 12,
+  "portfolio_charts": 8,
+  "agent_steps": 5,
+  "reference_comparisons": 4,
+  "return_navigation_restores_selections": true,
+  "return_navigation_requires_fresh_approval": true,
+  "source_modes_isolated": true,
+  "exceptions": 0,
+  "ui_errors": 0,
+  "external_network_blocked": true,
+  "live_provider_calls": 0
+}

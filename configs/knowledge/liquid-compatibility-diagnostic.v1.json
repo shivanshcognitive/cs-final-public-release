@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "model": "liquid/lfm-3-1.7b:free",
+  "maximum_requests": 2,
+  "automatic_retries": 0,
+  "max_output_tokens": 8192,
+  "timeout_seconds": 60,
+  "minimum_spacing_seconds": 6,
+  "source_prepared": "artifacts/reporting/free-comparison-v1/prepared.json",
+  "source_sha256": "85473fc1b8044417e06e2c728f3359bf1377222eec3b2bbdef6d781368158b3e",
+  "public_synthetic_only": true,
+  "allow_data_collection": true,
+  "response_format": "omitted",
+  "paid_fallbacks": false,
+  "probe_ids": [
+    "READY",
+    "F01_PROMPT_JSON"
+  ]
+}

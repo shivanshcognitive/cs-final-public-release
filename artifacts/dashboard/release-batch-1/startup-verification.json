@@ -1,0 +1,9 @@
+{
+  "health_http": 200,
+  "root_http": 200,
+  "owned_test_process_stopped": true,
+  "other_servers_unchanged": true,
+  "account_hash_helper_verified_without_writing_credentials": true,
+  "real_credentials_created": false,
+  "live_provider_calls": 0
+}

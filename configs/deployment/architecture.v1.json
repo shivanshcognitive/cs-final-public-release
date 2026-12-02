@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "architecture_id": "chainshield-solution-and-deployment-v1",
+  "decision_date": "2026-11-24",
+  "status": "agreed_target_not_deployed_or_capacity_validated",
+  "record_kind": "documentation_only_not_runtime_configuration",
+  "hosting": {
+    "candidate": "streamlit_community_cloud",
+    "validation": "pending_linux_capacity_security_and_end_to_end_tests",
+    "compute_target": "cpu",
+    "separate_backend": "conditional_on_measured_need",
+    "ngrok": "optional_local_demo_access"
+  },
+  "delivery": {
+    "repository": {
+      "platform": "github",
+      "visibility": "public",
+      "contents": "application_code_tests_nonsecret_configuration_and_dependency_lock"
+    },
+    "runtime_assets": {
+      "channel": "versioned_github_release_bundle",
+      "integrity": "pinned_versions_and_hashes_before_loading",
+      "public_access_token_required": false,
+      "complete_bundle_implemented": false
+    },
+    "publication_performed": false
+  },
+  "application": {
+    "direct_mode": "shared_services_without_llm",
+    "agent_mode": "LangGraph Intelligence -> Knowledge -> Planning using same services",
+    "agent_implementation": "pending",
+    "dashboard_implementation": "pending",
+    "models": "six_frozen_runtime_classifiers",
+    "retrieval": "pinned_MiniLM_plus_repaired_hybrid_FAISS_and_keyword_service",
+    "scenario": "deterministic_hypothetical_constraints",
+    "generation": {
+      "gateway": "openrouter",
+      "selected_model": null,
+      "live_evaluation": "pending_private_credential_at_last_verified_checkpoint",
+      "semantic_quality_verified": false
+    }
+  },
+  "authentication": {
+    "implementation": "pending_custom_python_fixed_accounts",
+    "external_identity_provider_required": false,
+    "credential_store": "community_cloud_secrets_admin_managed_salted_password_hashes_roles_enabled_flags",
+    "account_role_mapping": "trusted_configuration_not_username_prefix",
+    "persistent_admin_ui_account_updates": "requires_separate_writable_store_not_in_initial_design",
+    "account_ids": [
+      "shipment_analyst_01",
+      "incident_analyst_01",
+      "operations_planner_01",
+      "operations_supervisor_01",
+      "academic_reviewer_01",
+      "app_admin_01"
+    ],
+    "permissions": "server_side_on_every_protected_action"
+  },
+  "user_api_keys": {
+    "mode": "bring_your_own_openrouter_key",
+    "storage": "temporary_per_user_session_memory",
+    "persistent_storage": false,
+    "shared_cache": false,
+    "exported": false,
+    "logged": false,
+    "controls_status": "design_requires_implementation_and_tests",
+    "clear_logout_expiry_required": true,
+    "physical_memory_erasure_guaranteed": false
+  },
+  "continuity": {
+    "database_required_for_initial_design": false,
+    "readable_reports": [
+      "HTML",
+      "PDF",
+      "Word"
+    ],
+    "structured_investigation_package": "planned_schema_validated_data_only",
+    "reupload_continuation": "new_revision_preserving_imported_results_as_user_supplied_history",
+    "lost_or_undownloaded_results_recoverable": false,
+    "central_shared_history": false,
+    "imported_roles_or_approvals_trusted": false,
+    "export_import_implemented": false
+  },
+  "failure_policy": {
+    "generation_outage": "retain_completed_predictions_evidence_scenario_results_and_trace_with_explicit_generation_failure",
+    "silent_paid_fallback": false,
+    "unknown_exposure": "preserve_independent_findings_no_causal_probability_adjustment",
+    "integrity_failure": "stop_affected_capability_no_rebuild_or_substitution",
+    "missing_authentication": "block_protected_operations"
+  },
+  "acceptance_gates": [
+    "complete_runtime_dependency_closure",
+    "linux_dependency_lock_compatible_with_frozen_artifacts",
+    "clean_bootstrap_and_integrity_verification",
+    "cold_start_and_peak_memory_CPU_latency",
+    "concurrent_session_and_credential_isolation",
+    "custom_authentication_and_role_enforcement",
+    "safe_export_import_revision_continuity",
+    "portable_live_report_exports",
+    "reviewed_live_generation_quality_and_provider_failures",
+    "hosted_end_to_end_acceptance"
+  ],
+  "implementation_checkpoint": {
+    "component_tests_passed": 196,
+    "free_comparison_packets": 12,
+    "free_comparison_mock_calls": 24,
+    "live_generation_quality_verified": false,
+    "cloud_deployment_verified": false
+  },
+  "presentation": {
+    "title": "ChainShield: agreed solution and deployment architecture",
+    "date": "2026-11-24",
+    "sections": [
+      {
+        "id": "decisions",
+        "title": "1. Agreed design and implementation boundary",
+        "paragraphs": [
+          "This document records the target architecture agreed during the infrastructure and requirements discussion. GitHub is the public source and runtime-release delivery platform; Streamlit Community Cloud is the candidate application host; OpenRouter supplies access to an evaluated generative model. Direct services and agents reuse the same inference, knowledge and deterministic scenario implementations.",
+          "Architecture decisions are agreed. They are not evidence that the dashboard is built, that a cloud deployment has succeeded, or that a live model has passed evaluation. Linux compatibility, combined peak memory, startup time, concurrent sessions, provider availability and end-to-end acceptance remain deployment gates.",
+          "The initial application has no mandatory database. Users download structured investigation packages and readable reports, and can later re-upload a package for validated inspection and continuation. This does not provide centrally retained history or recovery of an undownloaded/lost package."
+        ],
+        "table": {
+          "headers": [
+            "Decision",
+            "Agreed target"
+          ],
+          "rows": [
+            [
+              "Code visibility",
+              "Public GitHub repository. Public contents remain readable; future repository protections govern contribution and change controls."
+            ],
+            [
+              "Application access",
+              "Login required, with role-based user IDs and custom Python authentication. No external login provider is required for the fixed-account design."
+            ],
+            [
+              "Credentials",
+              "Administrator-managed account password hashes/roles in Community Cloud Secrets. Users supply OpenRouter keys for their own session; user API keys are not written to persistent Secrets."
+            ],
+            [
+              "Runtime artifacts",
+              "Versioned, checksummed release bundle with the complete dependency set; repository code and runtime assets are delivered separately."
+            ],
+            [
+              "Generation",
+              "OpenRouter adapter; evaluated model selection pending. The Liquid/Particle pilot does not select the production model automatically."
+            ],
+            [
+              "Investigation continuity",
+              "Download, validate re-upload, inspect and optionally continue as a new revision. No uploaded package grants roles or trusted operational approval."
+            ],
+            [
+              "Provider failure",
+              "Preserve predictions, retrieved evidence and scenario findings; explicitly mark generated guidance unavailable. No silent paid fallback."
+            ],
+            [
+              "Resource decision",
+              "Community Cloud remains a candidate until measured. A separate backend is conditional on capacity/compatibility evidence, not assumed necessary."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "responsibilities",
+        "title": "2. Infrastructure and software responsibilities",
+        "paragraphs": [
+          "GitHub participates in release delivery. It is not queried for every model prediction and is not the live investigation-history store. Once the application has verified and loaded its runtime assets, prediction and retrieval use those local-to-the-cloud files and cached resources.",
+          "Streamlit Community Cloud supplies the application environment and URL. Streamlit is the user interface framework; our Python modules remain responsible for model execution, routing, authorization, constraints, evidence boundaries and report validation. Hosting does not make these controls automatic."
+        ],
+        "table": {
+          "headers": [
+            "Layer",
+            "Responsibility",
+            "Boundary / current readiness"
+          ],
+          "rows": [
+            [
+              "Local project / independent Colab",
+              "Preparation, EDA, training, evaluation, research reports and versioned evidence.",
+              "Training remains outside the hosted dashboard. Existing research is preserved."
+            ],
+            [
+              "Public GitHub repository",
+              "Source, tests, dependency declaration, non-secret policy/configuration and architecture documentation.",
+              "Publication and branch/protection setup are separate actions; no repository publishing is performed by this documentation batch."
+            ],
+            [
+              "GitHub release assets",
+              "Deliver an immutable runtime bundle and trusted manifest tied to an application release.",
+              "Bundle construction, upload, download/bootstrap and rollback testing are pending."
+            ],
+            [
+              "Community Cloud",
+              "Build the Linux/Python runtime, start the app and serve its HTTPS URL.",
+              "Actual deployment capacity and package compatibility are unverified."
+            ],
+            [
+              "Streamlit UI",
+              "Inputs, charts, direct inspection, agent-mode controls, login form, downloads and package import.",
+              "UI implementation is pending; it must not duplicate classifier logic."
+            ],
+            [
+              "Shared services",
+              "Validated model inputs, frozen inference/calibration, retrieval, scenario evaluation and explicit response/error contracts.",
+              "Classifier services and scenario component are implemented. Retrieval is implemented with recorded limitations."
+            ],
+            [
+              "LangGraph",
+              "Typed request state, Intelligence → Knowledge → Planning routing, bounded failures and sanitized execution trace.",
+              "Orchestration implementation remains pending; the agents can run in one Python process."
+            ],
+            [
+              "OpenRouter / selected provider",
+              "Hosted generation from permitted question/evidence context; bounded request/response transport.",
+              "Adapter is tested offline. Live candidate comparison awaits a private key; no selected live model is claimed."
+            ],
+            [
+              "Community Cloud Secrets",
+              "Fixed-account hashes, role assignments, enabled status and any administrator-only configuration.",
+              "User OpenRouter keys remain session-scoped. Public GitHub asset downloads ordinarily need no GitHub token."
+            ],
+            [
+              "Session state and report exports",
+              "Temporary user interaction and portable investigation records.",
+              "Not a permanent shared database or guaranteed recovery service."
+            ],
+            [
+              "Application administrator",
+              "Maintain account configuration, approved releases, access policies and provider restrictions.",
+              "Being an app administrator does not reveal another user's API key or bypass scenario constraints."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "deployment",
+        "title": "3. Release, startup and asset loading",
+        "paragraphs": [
+          "Release preparation creates a minimal complete runtime bundle from approved artifacts. It must preserve model identity, preprocessing, calibration, class ordering, source versions, provenance and existing integrity checks. No retraining or changed historical labels is implied by deployment packaging.",
+          "Community Cloud obtains the repository and installs a tested deployment-specific dependency lock. The application bootstrap obtains the explicitly pinned runtime release, checks hashes before deserializing/loading it, restores the required project-relative paths and then initializes shared cached services. Failed verification must stop the affected capability; it must not silently fetch a different model or rebuild an index.",
+          "Public repository and public release downloads generally do not require a GitHub token. A public release must contain only material approved for distribution, including required source notices. API keys, password hashes and user investigation packages are excluded from the public repository/release. A later change to private artifacts would require separately configured read access.",
+          "Normal questions reuse verified cached models and indexes. Models are not re-downloaded per question. A restart or redeployment must be able to reconstruct the runtime from its pinned release; the local cache is an optimization, not the authoritative copy."
+        ],
+        "table": {
+          "headers": [
+            "Runtime group",
+            "Required content"
+          ],
+          "rows": [
+            [
+              "Classifier execution",
+              "Six frozen estimator pipelines, fitted preprocessing/vocabularies, metadata, calibration maps, deployment registry, freeze and required policy files."
+            ],
+            [
+              "Knowledge execution",
+              "Pinned MiniLM weights, tokenizer/pooling/configuration, acquisition receipt and review binding; active FAISS/vector/lexical payloads, chunk text, source locators, release manifests and hybrid settings."
+            ],
+            [
+              "Scenario execution",
+              "Illustrative action catalogue, deterministic policy and the current illustrated-proposal PDF source binding required by the implementation."
+            ],
+            [
+              "Application functions",
+              "Service code, future LangGraph/UI/auth/import/export code, non-secret configuration and selected demo/research presentation assets."
+            ],
+            [
+              "Software environment",
+              "Compatible Python, NumPy/pandas/scikit-learn/joblib/SciPy, CPU PyTorch/Transformers/Sentence Transformers/FAISS, LangChain/LangGraph, Streamlit/Plotly, HTTP and export libraries as required by the final import graph."
+            ],
+            [
+              "Research archive",
+              "Raw/full processed training datasets, optimizer/resume checkpoints and unselected ablations remain in the research archive; the dashboard may display precomputed comparisons and approved example records."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "requests",
+        "title": "4. Direct inspection and agent investigation",
+        "paragraphs": [
+          "Every protected operation first requires an authenticated active session and a server-side permission check. Input validation follows. The same service interfaces are used for direct inspection and agent tools, so a model's result cannot change merely because it was invoked through an agent.",
+          "Direct mode calls the relevant shipment, incident, retrieval or scenario service and displays its structured response. It requires no generative model for inspection. Order-only requests do not invent an incident; incident-only requests do not invent shipment features or a shipment probability.",
+          "Agent mode creates typed state and routes Intelligence → Knowledge → Planning. Intelligence invokes relevant classifier tools. Knowledge retrieves attributable guidance from the actual question/findings. Planning asks the deterministic scenario service to evaluate explicitly hypothetical constraints. The generation adapter receives only permitted context. Collected results and the generated draft then pass through validation before display/export.",
+          "A combined journey preserves independent shipment and incident findings when exposure is unknown. Date/place overlap, a confident classifier label or a retrieved document does not prove shipment exposure or causal delay. There is no invented disaster-driven adjustment to the frozen shipment probability."
+        ],
+        "bullets": [
+          "DataCo runtime: shipment risk from the frozen selected classifier and calibration policy.",
+          "India–Nepal runtime: relevance, eligible flood/earthquake type and its humanitarian taxonomy.",
+          "CrisisMMD runtime: text screening and its distinct humanitarian taxonomy; no image model is implied.",
+          "Knowledge: the repaired guidance interface uses MiniLM plus semantic/keyword ranking and FAISS, with source-role/context controls.",
+          "Scenario: hypothetical costs, contacts, approvals and combined-budget constraints; no carrier dispatch, purchase, payment or external notification.",
+          "Validation: preserve service numbers, original observations and versioned evidence; structural checks do not establish semantic truth."
+        ]
+      },
+      {
+        "id": "auth",
+        "title": "5. Custom Python login and role-based authorization",
+        "paragraphs": [
+          "The agreed initial design is a small fixed account list managed by the administrator in Community Cloud Secrets. It uses no Google/Microsoft login provider and no mandatory user database. Passwords are verified with an established salted password-hashing implementation; plaintext passwords or ordinary unsalted hashes are not acceptable.",
+          "Account IDs identify business roles without using personal names. The assigned role is read from trusted configuration after authentication; it is never inferred from a username prefix, a UI role selector or an imported investigation. Accounts should be separate even when they share a role, because a shared login cannot establish individual attribution.",
+          "Server-side checks protect each service action, export/import operation and administrative function. Hiding a UI button alone is insufficient. The UI must provide logout, expiry checks and appropriate failed-login throttling; tests must cover multiple sessions and denied direct calls. These controls are planned, not already implemented.",
+          "Permanent account creation, password reset or disabling through an administrator UI is not supplied by in-memory state. Under the initial database-free design, the administrator updates the persistent Secrets configuration. Durable self-service account management would require a separately approved writable identity store.",
+          "Process-local login throttling can reset on restart and is not a global multi-instance abuse-control service. This limitation must be assessed before exposing the custom-login deployment broadly."
+        ],
+        "table": {
+          "headers": [
+            "Example account ID",
+            "Role",
+            "Permitted responsibility"
+          ],
+          "rows": [
+            [
+              "shipment_analyst_01",
+              "Shipment Risk Analyst",
+              "Shipment inputs, risk/explanations, permitted investigation export and continuation."
+            ],
+            [
+              "incident_analyst_01",
+              "Incident Intelligence Analyst",
+              "Supported text analysis, evidence retrieval and review of incident outputs."
+            ],
+            [
+              "operations_planner_01",
+              "Operations Planner",
+              "Combined investigations and hypothetical scenario comparison."
+            ],
+            [
+              "operations_supervisor_01",
+              "Operations Supervisor",
+              "Review plans and record explicitly hypothetical approval inputs without bypassing rules."
+            ],
+            [
+              "academic_reviewer_01",
+              "Academic Reviewer",
+              "Inspect approved research outputs and imported packages; no operational authorization or model-policy modification."
+            ],
+            [
+              "app_admin_01",
+              "Application Administrator",
+              "Controlled access/application configuration; no access to another session's credentials."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "keys",
+        "title": "6. User-supplied OpenRouter keys and safety controls",
+        "paragraphs": [
+          "Each user enters their own OpenRouter key through a masked UI field. The key is held temporarily in that user's server-side session and used only to authenticate permitted requests to the approved OpenRouter HTTPS endpoint. It is not sent as an LLM prompt, source excerpt, query parameter or exported investigation field.",
+          "Credential-bearing clients must not enter global caches or shared session-independent variables. Models/indexes may be shared safely; user credentials and private investigation state may not. The app must offer Clear key and logout behavior and check credential/session expiry before each request.",
+          "Application logs, diagnostics, exception messages, reports and export/import packages must exclude secrets. HTTPS/TLS checks, fixed destinations, schema/size limits, sanitized failures and restricted model choices remain mandatory. Uploaded packages cannot provide provider URLs, executable tools, new model files or authentication/authorization state.",
+          "Temporary memory use is necessary for server-side authentication. Clearing the session reference stops application use but does not guarantee immediate physical erasure of every memory copy. A fully compromised browser, host or malicious application operator remains outside the protection offered by session isolation.",
+          "Dedicated short-lived provider keys and provider-side spending limits reduce impact. App counters cannot replace a provider-side credit cap because a new instance/session can reset application counters. The approved free pilot has separate zero-price routing and a persistent request journal.",
+          "Safety acceptance must demonstrate cross-session isolation, secret-free exports/logs/errors, clearing/expiry behavior, authorization enforcement and upload validation. No complete Streamlit credential-security implementation is claimed yet."
+        ]
+      },
+      {
+        "id": "continuity",
+        "title": "7. Download, re-upload and continuation without a database",
+        "paragraphs": [
+          "Readable PDF/Word/HTML reports support review. A separately structured investigation package supports re-import. A readable PDF alone is not an adequate lossless continuation format. Package format/schema implementation remains pending.",
+          "The structured package records an investigation ID and revision, original user inputs, source references, model/index/rule versions, results, separate scenario overrides, validation findings and a sanitized execution trace. It excludes passwords, API keys, authenticated session identifiers and trusted role grants.",
+          "Import checks file/schema versions, size limits, field allowlists and data validity, and treats all imported material as user-supplied. No code, arbitrary pickle/model deserialization or archive path traversal is allowed. Checksums detect inconsistency but do not authenticate a deliberately altered package.",
+          "An imported investigation can be inspected as historical data. The UI identifies differences from the deployed models, indexes and rules. Continuing it creates a new revision; rerun outputs and timestamps stay separate from imported results. Imported approvals and independently-supported exposure labels are not automatically trusted.",
+          "The user owns the downloaded history. The app cannot recover an undownloaded result or lost package and does not offer automatic centrally shared history. Session loss may require re-login, re-entry of the provider key and re-import of a retained package."
+        ]
+      },
+      {
+        "id": "failures",
+        "title": "8. Failure handling and safe continuity",
+        "paragraphs": [
+          "The agreed provider-failure behavior preserves useful completed work. The report must show which capabilities completed, which failed, why generation is unavailable and what still requires review. It must never relabel a failed provider request as a successful generated answer.",
+          "The initial evaluation permits no automatic retry or paid fallback. Any future application retry/repair policy must be separately bounded, traceable and validated; it must not manufacture citations, modify authoritative numbers or weaken scenario constraints.",
+          "Authentication/authorization failures are different from a provider outage: protected operations remain blocked when the user lacks access. Asset-integrity failures stop the affected service. Outputs already produced by an independent verified service may remain inspectable with accurate provenance."
+        ],
+        "table": {
+          "headers": [
+            "Condition",
+            "Expected behavior"
+          ],
+          "rows": [
+            [
+              "OpenRouter slow/unavailable/quota exhausted",
+              "Retain completed predictions, retrieved evidence and scenario checks; show sanitized generation failure."
+            ],
+            [
+              "No API key",
+              "Allow authorized direct inspection/retrieval/scenario features; require a session key for live written guidance."
+            ],
+            [
+              "No sufficient source evidence",
+              "Abstain or mark a gap/review; do not invent support."
+            ],
+            [
+              "Unknown shipment exposure",
+              "Keep findings independent and recommendations conditional."
+            ],
+            [
+              "Invalid or altered runtime asset",
+              "Reject loading; no silent model substitution, fitting or index rebuilding."
+            ],
+            [
+              "Imported package is incompatible/untrusted",
+              "Explain the issue; do not restore trusted identity, approval or current predictions."
+            ],
+            [
+              "Session loss",
+              "Recover only through a retained export and a new authenticated session; no automatic server history is promised."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "capacity",
+        "title": "9. Capacity, Linux compatibility and deployment gates",
+        "paragraphs": [
+          "The hosting decision is conditional on the complete workload. File size is not RAM consumption: Python/native libraries, model objects, intermediate tensors/data frames, report rendering and concurrent sessions add memory. No measured combined Community Cloud capacity result exists yet.",
+          "Read-only inspection on the decision date identified 55 core asset dependencies totalling approximately 98.82 MiB, excluding application code, installed packages, dashboard research presentation and unfinished components. This is a traced core subset, not a final complete deployment size or peak-memory measurement.",
+          "The current pyproject.toml is still a foundation declaration: base dependencies are empty and some provisional RAG ranges conflict with the verified environment. A deployment-specific Linux lock is required. Existing classifier/index version and hash checks must remain effective rather than being bypassed to make deployment succeed.",
+          "Published Community Cloud resource guidance gives approximate CPU/memory/storage allocations dated February 2024 and explicitly says they may change. It also documents hibernation. These are planning references; actual deployment behavior must be measured. Local cloud files do not provide guaranteed durable storage.",
+          "If the accepted workload fits a single cloud process, no separate inference backend is required. If capacity or runtime compatibility fails, keep Streamlit as the interface and place the same shared services on an appropriately resourced backend. This is a conditional infrastructure adaptation, not permission to reduce model/research scope or alter historical experiments."
+        ],
+        "bullets": [
+          "Build a Linux environment with exact compatible Python/native dependency versions and exercise all selected model, embedding and index loads.",
+          "Verify the complete release dependency set and restoration after a clean startup or lost cache.",
+          "Measure cold start, peak resident memory, CPU and response latency for direct, combined, generation-failure and report-export journeys.",
+          "Test concurrent isolated sessions, shared model caches, credential separation and bounded request/input sizes.",
+          "Test actual HTML/JSON plus proposed PDF/Word export paths on Linux; existing offline research exports are not proof of portable live export support.",
+          "Run import/continuation, authorization-denial, provider-failure and integrity-error end-to-end cases before publishing a deployment."
+        ]
+      },
+      {
+        "id": "status",
+        "title": "10. Current implementation and pending work",
+        "paragraphs": [
+          "The latest verified engineering suite contains 196 passing component/regression tests. This is not a hosted application acceptance score, a live provider quality score or proof that custom authentication is secured.",
+          "The Liquid/Particle comparison has 12 fixed public-evidence packets, 24 mocked calls and blank human-review grades. No live inference was performed at the recorded checkpoint because an OpenRouter key was unavailable. No model winner has been selected."
+        ],
+        "table": {
+          "headers": [
+            "Area",
+            "Current state"
+          ],
+          "rows": [
+            [
+              "Research, selected classifiers and shared inference services",
+              "Implemented and locally verified; historical research remains preserved."
+            ],
+            [
+              "Knowledge ingestion, MiniLM, FAISS and repaired retrieval",
+              "Implemented with provisional research-source/coverage limitations; independent support review remains open."
+            ],
+            [
+              "Deterministic scenario component",
+              "Implemented and tested; broader application integration remains pending."
+            ],
+            [
+              "Provider adapter and constrained/cited reporting",
+              "Implemented and tested offline; live model quality and semantic applicability remain unverified."
+            ],
+            [
+              "LangGraph orchestration",
+              "Pending implementation."
+            ],
+            [
+              "Streamlit dashboard and integration",
+              "Pending implementation."
+            ],
+            [
+              "Custom login, roles and session-key UI",
+              "Agreed design; implementation/security acceptance pending."
+            ],
+            [
+              "Investigation export/import/continuation",
+              "Agreed design; implementation pending."
+            ],
+            [
+              "Release bundle, cloud bootstrap and Linux lock",
+              "Pending packaging and verification."
+            ],
+            [
+              "Cloud deployment, capacity and end-to-end acceptance",
+              "Not performed."
+            ],
+            [
+              "Independent application/Colab replication and final handover",
+              "Remain open."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "sequence",
+        "title": "11. Implementation sequence and acceptance",
+        "paragraphs": [
+          "Proceed through coherent implementation phases while preserving previous research evidence. Missing provider credentials need not block offline authentication, import/export, agent-state and UI work that does not require live calls. Publishing to GitHub, dependency installation, new network transfers and deployment still follow the workspace's explicit approval policy.",
+          "First bind these decisions to the work register. Then implement trusted service orchestration and portable investigation contracts, role/session controls and the Streamlit interface. Complete the evaluated provider integration, portable exports, release packaging and Linux acceptance. Only then publish/deploy a reviewed release and perform hosted acceptance.",
+          "Acceptance requires a faithful complete journey with evidence and explicit limitations, not merely successful deployment. Failed tests, unavailable endpoints or weak semantic results must remain recorded and must not be hidden by switching model/source versions without a new reviewed experiment.",
+          "Public repository protections and contribution workflow will be explained at publication time as requested. No repository visibility setting can make already public source contents private."
+        ]
+      },
+      {
+        "id": "sources",
+        "title": "12. References, provenance and documentation checks",
+        "paragraphs": [
+          "The earlier design-flow package remains a historical snapshot. Its original text and images are not rewritten by this architecture batch. The design-flow README receives an appended current-architecture link; its pre-existing bytes must remain an exact prefix of the updated file.",
+          "The new architecture JSON is a design decision record, not an executable deployment configuration. It contains no password hashes or credentials and does not enable provider calls. No inference, training, installation, Git operation or cloud deployment is performed by this documentation batch.",
+          "Local references: the current work register, shared service contracts, repaired retrieval guide and grounded-reporting guide remain implementation evidence. Refer to the links below for platform behavior; no general promise of memory, availability or permanent local storage is made."
+        ],
+        "links": [
+          [
+            "System/design-flow index",
+            "../design-flows/README.md"
+          ],
+          [
+            "Application service contracts",
+            "../application-services.md"
+          ],
+          [
+            "Knowledge retrieval implementation guide",
+            "../knowledge/retrieval-service.md"
+          ],
+          [
+            "Grounded reporting and free-model evaluation",
+            "../grounded-reporting.md"
+          ],
+          [
+            "Current work register",
+            "../research-v2/work-register.md"
+          ],
+          [
+            "Architecture decision record",
+            "../../configs/deployment/architecture.v1.json"
+          ],
+          [
+            "Community Cloud deployment",
+            "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy"
+          ],
+          [
+            "Community Cloud file organization",
+            "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/file-organization"
+          ],
+          [
+            "Community Cloud dependency management",
+            "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies"
+          ],
+          [
+            "Community Cloud secrets",
+            "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management"
+          ],
+          [
+            "Community Cloud resources and hibernation",
+            "https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app"
+          ],
+          [
+            "Cloud local-file persistence boundary",
+            "https://docs.streamlit.io/develop/concepts/connections/connecting-to-data"
+          ],
+          [
+            "Streamlit resource caching",
+            "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_resource"
+          ],
+          [
+            "Password storage guidance",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+          ],
+          [
+            "GitHub binary-file limits and release delivery",
+            "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github"
+          ]
+        ]
+      }
+    ]
+  },
+  "documentation": {
+    "approved_scope": "four_new_files_design_readme_append_and_two_work_register_updates",
+    "readme_policy": "preserve_all_original_bytes_append_only",
+    "source_scope": "public_no_credentials_or_password_hashes",
+    "created_at_utc": "2026-11-24T17:52:40.156327+00:00",
+    "readme_before": {
+      "bytes": 5658,
+      "sha256": "69a125ce14940e40e0c40eaecd5a0b928a2afc832a50b512a77d761694d05696"
+    },
+    "readme_after": {
+      "bytes": 6680,
+      "sha256": "95340099939088e3ef4353a46a18d14de266842b9b6b6835e0b9d7b66429368b"
+    },
+    "project_root_readme_sha256": "8f0a08a357dd976819a26384cf7efb4f6985ccf10165906396b8fca5e79b61f9",
+    "checks": {
+      "new_record_previously_absent": true,
+      "design_only_not_runtime_config": true,
+      "12_sections": true,
+      "svg_xml_valid": true,
+      "self_contained_no_external_scripts": true,
+      "anchors_valid": true,
+      "six_role_ids": true,
+      "live_model_not_selected": true,
+      "local_link:solution-and-deployment-v1.md": true,
+      "local_link:solution-and-deployment-v1.svg": true,
+      "local_link:../../configs/deployment/architecture.v1.json": true,
+      "local_link:../design-flows/README.md": true,
+      "local_link:../application-services.md": true,
+      "local_link:../knowledge/retrieval-service.md": true,
+      "local_link:../grounded-reporting.md": true,
+      "local_link:../research-v2/work-register.md": true,
+      "readme_all_original_bytes_preserved": true,
+      "root_readme_unchanged": true,
+      "work_log_original_bytes_preserved": true,
+      "new_tasks_pending": true,
+      "agent_and_dashboard_pending": true,
+      "unique_task_ids": true
+    },
+    "all_checks_passed": true,
+    "files_sha256": {
+      "docs/architecture/solution-and-deployment-v1.md": "729820235c568bb20d5b0a6134269c7d54dcf3c816833652f33c27a1b3240872",
+      "docs/architecture/solution-and-deployment-v1.html": "1efec8c8785711692e8f4fee4b473209f4dac18f0f8aa5bd1df7821647a07d37",
+      "docs/architecture/solution-and-deployment-v1.svg": "9022a4f4ed31e00cb260aa511a090746fef10878e4b16deae2541f65879f99b1",
+      "docs/design-flows/README.md": "95340099939088e3ef4353a46a18d14de266842b9b6b6835e0b9d7b66429368b",
+      "configs/research-v2/work-register.json": "0e9c8e80bb72ca0a434ab71531ba5b0c9db37294f1b851e03c14cc0410658e3b",
+      "docs/research-v2/work-register.md": "ac3e453ee6c253fb60be0c8b9533a294a68a708a2524ba1c8552e08976e21c2c"
+    }
+  }
+}

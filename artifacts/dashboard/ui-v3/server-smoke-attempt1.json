@@ -1,0 +1,7 @@
+{
+  "outcome": "initial_http_connect_timeout",
+  "timeout_seconds": 2,
+  "startup_log_empty": true,
+  "test_process_stopped_in_finally": true,
+  "application_failure_established": false
+}

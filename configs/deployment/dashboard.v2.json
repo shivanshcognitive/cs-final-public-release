@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "stage": "local_review",
+  "public_access_enabled": false,
+  "generation_enabled": false,
+  "max_shipment_rows": 50,
+  "max_incident_rows": 20,
+  "max_csv_bytes": 200000,
+  "max_cases": 6,
+  "max_records_per_case": 8,
+  "max_bookmarks_per_case": 20,
+  "max_case_characters": 2000000
+}

@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>ChainShield release Batch 2</title><style>body{max-width:1100px;margin:40px auto;padding:20px;font:17px/1.6 system-ui;color:#17324f}pre{white-space:pre-wrap;background:#f0f5f9;padding:25px}a{color:#176b87}</style><h1>Investigation continuity and reports</h1><p>566 regression tests passed. Actual models/index export, upload and fresh revision verified; no paid calls. Public hosting remains pending.</p><p><a href="example-investigation.html">Example HTML report</a> | <a href="example-investigation.pdf">Example PDF</a> | <a href="example-investigation.docx">Example Word</a> | <a href="verification.json">Verification</a></p><pre># Investigation continuity and report exports
+
+The authenticated `app_release.py` now includes **Continuity &amp; reports**. No database is required for this workflow. Work stays in the current server session until you explicitly download it. Keep downloaded packages privately; a restart/expired session can remove the server copy.
+
+## Download an investigation
+
+1. Start the authenticated release app using the account setup in `access-and-guidance.md`:
+
+```powershell
+Set-Location -LiteralPath &#x27;C:\DevTools\Codex\workspace\project-2&#x27;
+.\.venv-rag\Scripts\python.exe -B -m streamlit run app_release.py --server.address 127.0.0.1 --server.headless true
+```
+
+2. Sign in, choose a source mode and order, analyze the source mode and run any desired agent mission. You may export an uncomputed case too; missing results are recorded explicitly.
+3. Open **Continuity &amp; reports**. The **Download current investigation** tab applies to the selected order, not the complete 24-order portfolio.
+4. Optionally include the latest standalone guidance response as separately scoped context. It may concern a different question/order; it is not silently attached by default.
+5. Click **Prepare investigation package** and then **Download investigation JSON**. Save the `.chainshield.json` file privately. This is the continuation file.
+6. Click **Build HTML, PDF and Word reports**. Download the formats you need. They are readable reports; they are not the import format.
+7. Prepare another snapshot after changing findings. Downloads represent the displayed creation time; later analysis does not update an already downloaded file.
+
+A package includes source mode, exact pinned source records and original dates/annotations, selected shipment and linked text results, up to three retained missions, user review history, planning/comparison snapshots, pinned evidence, relevant retrieval and optional standalone guidance. Source-linked records from earlier retained missions are also included. The payload records the model-freeze reference and revision parent. It never serializes the application session-state container, Identity object or provider object.
+
+The complete JSON package preserves every selected exported field. History that the existing three-mission/session retention limit has already removed cannot be recovered by exporting later. Export before reaching retention limits if each earlier run must be retained.
+
+## Upload historical work
+
+1. Open **Upload and inspect history** within **Continuity &amp; reports**.
+2. Select a previously downloaded `.chainshield.json` file.
+3. Click **Validate and retain uploaded package**.
+4. Inspect the historical payload and source binding. Its original values are retained. JSON whitespace/key formatting may be normalized in memory; no original disk file is modified.
+5. An uploaded package is **user-supplied history**, even if the checksum matches. Checksums are not digital signatures. A user can edit prediction values and recompute a checksum; these remain untrusted claims and are never inserted into current model-result slots.
+
+Only the current pinned source bundles are supported. Unknown bundle versions, edited original source records/types/dates/texts, unknown records and malformed packages are rejected. This is not a general importer for arbitrary datasets or documents. PDF/Word/HTML report import and arbitrary RAG document ingestion are not implemented by this feature.
+
+## Continue as a fresh revision
+
+1. Download any current work you need first. Continuation replaces the active board for the imported package&#x27;s source mode; it does not silently merge two boards. The other source mode stays separate.
+2. Tick **Replace the active board for this source mode with a fresh revision; I have downloaded any current work I need**.
+3. Click **Continue as a fresh revision**. Analyst/planner/supervisor/admin roles with source-analysis permission can do this; the academic reviewer can inspect/export but cannot continue work.
+4. The app returns to **Mission control**. Reconfirm source suitability and run **Analyze this source mode** again.
+5. Open **Agent workspace**, inspect the carried question and proposed signal identifiers, re-enter/review hypothetical planning assumptions, and approve a new plan.
+6. Export the new investigation. The revision number increases and its parent points to the imported payload&#x27;s SHA-256. The lineage identifier stays the same. These identifiers track declared continuity, not authenticated authorship.
+
+Current predictions, mission results, comparison results, notes/review status, planning results and approvals are not restored from imports. The new board starts uncomputed with review stage New. Prior selected signals may be offered as user-supplied context; they are never verified exposure. Previous notes and original results remain visible in the historical archive. A user may independently re-enter assumptions after reviewing them; imported scenario operations approvals are not automatically accepted. Provider keys, roles, login identity, budget allowances and generation attempt counts are never restored or reset by continuation.
+
+**Remove selected archive from this session** removes only the retained historical copy. It does not delete your downloaded file, alter current work, reset generation allowance or invalidate a recorded parent hash. Keep external files if you need the whole revision chain. Three retained imports / 12 MB total is the session limit; remove an older retained copy before importing more.
+
+## Report content and boundaries
+
+All three formats contain the same substantive sections:
+
+- Investigation identity, timestamps, source mode, lineage/revision and payload checksum.
+- Trust, research, source and review boundaries.
+- Original order fields, prediction inputs, historical model state, probability/calibration information and review reasons.
+- Source text records and available incident outputs.
+- Agent objectives, service briefing, traces, constraints and review actions.
+- Historical review notes and pinned source excerpts.
+- Retrieval excerpts/citations and optional written guidance with its generation state and limitations.
+- A complete preserved JSON payload appendix, split into segments for rendering. No logs or fields are fabricated to fill gaps.
+
+The first sections summarize the record; the appendix can be long. The verified completed example produced a 96-page PDF, a 93 KB Word file and a 454 KB HTML file. Selected-example comparisons are not new accuracy or final-test evaluation. A label, source date or model confidence does not prove an incident or shipment exposure. Hypothetical costs/approvals do not demonstrate actual intervention benefit or authorize execution.
+
+HTML is self-contained with escaped user content and a restrictive content-security policy; it does not load external scripts, fonts, images or frames. Word exports contain text and no external relationships. PDF embeds the renderer&#x27;s bundled font. Unsupported PDF glyphs appear as explicit `[U+XXXX]` markers; JSON/Word/HTML retain original Unicode. Long report payloads over the one-million-character rendering budget are rejected explicitly rather than silently truncated; the bounded complete JSON download remains available.
+
+No report renderer executes model inference, follows links, calls OpenRouter or writes server-side report files. The live app creates bytes in session memory for browser download. The example files in `artifacts/dashboard/release-batch-2/` were saved only by the approved verification run.
+
+## Validation and safety limits
+
+- JSON only, at most 8,000,000 bytes per package. Duplicate fields, nonfinite numbers, unsupported schema versions, invalid revision records and excessive nesting/elements are rejected.
+- Exact source values and JSON types must match the hash-pinned replay/sandbox bundle. Original source values are not rewritten during continuation.
+- At most three retained imports totalling 12 MB; at most three mission snapshots per selected order as already retained by the application.
+- Credential/role/session-object field names are forbidden anywhere in a package. Common OpenRouter/OpenAI-style key strings are rejected even inside notes. This is not comprehensive secret detection: do not paste credentials or other private data into investigation text.
+- Uploaded content is displayed as data. No pickle, code, ZIP/DOCX archive, package installer or executable deserialization is accepted. Rehashed historical model claims can pass structural checks but remain untrusted history.
+- Every UI export/import/continuation action checks the signed-in session. Continuation checks analysis permission, preserves the provider-attempt counter and requires explicit replacement consent. No uploaded approval or role is honored.
+- Logout/expiry clears retained imports, prepared reports and investigation state along with the key. Downloads on your machine remain your responsibility.
+
+`.gitignore` now excludes Streamlit Secrets, independent local environments, temporary directories and downloaded `.chainshield.json` files. This does not remove a file already tracked by Git; publication inspection is still required before any commit/push. No real credentials or Secrets file were created in these batches.
+
+## Evidence and remaining delivery
+
+See `artifacts/dashboard/release-batch-2/verification.json`. Tests cover tampering, source/type drift, secret exclusion, executable input rejection, depth/size limits, revision lineage, reset of approvals/results, HTML escaping, PDF/Word reopening, Unicode behavior, role restrictions and report/download UI controls. The actual model/index journey exported a combined investigation, reopened all formats, imported it as history, created revision 2, reran inference with identical model results and a new request ID, and required fresh plan approval. No paid calls or retraining occurred.
+
+Reporting additions in `.venv-rag`: python-docx 1.2.0, reportlab 5.1.2 and lxml 6.1.3. All 95 pre-existing package versions were preserved and dependency checking passed. Exact additions are recorded in `requirements-reporting-resolved.txt`; Linux/cloud resolution remains a separate release gate.
+
+Still open: public-release file/source-rights and secret scan; runtime asset closure and clean bootstrap; Linux compatibility and resource/concurrency measurements; GitHub/Streamlit Community publication; hosted HTTPS/login/session/key/export/import acceptance; human browser and semantic review. This local batch does not certify public hosting or bug-free operation.
+</pre></html>

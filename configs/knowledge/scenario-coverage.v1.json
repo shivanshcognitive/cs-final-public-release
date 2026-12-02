@@ -1,0 +1,1582 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-20T13:18:47.119261+00:00",
+  "status": "inspection_snapshot_not_executed_acceptance_suite",
+  "sources": [
+    {
+      "id": "SUBMITTED",
+      "path": "reference-files/ChainShield_Group12_Proposal.pdf",
+      "sha256": "3861c2b64162d20a9804fdc0e969cbb279725d8149c5ab6183a24600add8b437",
+      "pages": 5,
+      "review": "All5 pages text-extracted and whitespace-normalized for reading; no proposal edits."
+    },
+    {
+      "id": "ILLUSTRATED",
+      "path": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+      "sha256": "44bc6eba4ee10203cacabb0859c3074adbd03f1d3ac3a583210264387a14d7ab",
+      "pages": 52,
+      "review": "All52 pages rendered and surveyed in overview contact sheets; full-resolution pages15,16,31,35,38,39,49 inspected. Other page references are overview-level mapping, not full transcription."
+    }
+  ],
+  "evidence": {
+    "E01": {
+      "path": "artifacts/research-v2/closeout/freeze.json",
+      "meaning": "Six frozen runtime candidates and review policy",
+      "sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606"
+    },
+    "E02": {
+      "path": "artifacts/research-v2/closeout/final-test-summary.json",
+      "meaning": "Completed supervised final tests, not application scores",
+      "sha256": "5622daebe3ed12b6fd3bca5066abdd6acc709816889a73a8cbf447cdf9d14af7"
+    },
+    "E03": {
+      "path": "artifacts/application-services/verification.json",
+      "meaning": "Previously recorded model-service verification",
+      "sha256": "0765786308fc192ff1dbde98070951f3ede8f4d22b2512fa8fe1eaf71624f817"
+    },
+    "E04": {
+      "path": "docs/application-services.md",
+      "meaning": "Shipment/incident contracts, explanations and guards",
+      "sha256": "34b57ca8d6cc2e2a3626585ac8f549427ea4cb6d4eba2dbcf0f570e7f839d1d9"
+    },
+    "E05": {
+      "path": "docs/research-v2/illustrated-research-reports/index.html",
+      "meaning": "Dataset-level research evidence and comparisons",
+      "sha256": "f4e7267a97a93e9bae0e9efe4ef5df764e2f51c3e2a3ec80537974ed4b5d702f"
+    },
+    "E06": {
+      "path": "artifacts/knowledge/evaluation-v2/results.json",
+      "meaning": "V1 development engineering-reference retrieval diagnostics",
+      "sha256": "18e81c5c0b34abd23d61bfd89b4dcafd55e5db84bbd8ea3db895fbd50ae774b6"
+    },
+    "E07": {
+      "path": "artifacts/knowledge/retrieval-v2/verification.json",
+      "meaning": "Expanded embeddings/index/service checks, not scored v2 benchmark",
+      "sha256": "a3ac15e43e34150f2b23214e5aa6712f41473a71131a747395e2ada64bb5edd8"
+    },
+    "E08": {
+      "path": "artifacts/knowledge/retrieval-v2/index.html",
+      "meaning": "V2 synthetic retrieval demonstration and opt-in instructions",
+      "sha256": "815e7d6b990795cfc42c7ed88faa251b8136eeb9bb3183a77fe4865bd84f02a0"
+    },
+    "E09": {
+      "path": "knowledge/sources/project/scenario-boundaries-reference.md",
+      "meaning": "Planned scenario boundaries, not implemented engine",
+      "sha256": "2eb96045f6059ff79ec34bfff67a6caf2dcfd9b46fcf5998b5a917bc64f99d98"
+    },
+    "E10": {
+      "path": "knowledge/sources/project/evidence-provenance-reference.md",
+      "meaning": "Planned evidence/reporting rules, not full semantic validator",
+      "sha256": "468ea9b1968ec72bfadb12ceb217bdb155475448e5b663f62e4c49836d0a9bfb"
+    },
+    "E11": {
+      "path": "artifacts/knowledge/admission-v4/index.html",
+      "meaning": "Selected preparedness subset and remaining holds",
+      "sha256": "b6a979fdb6a16b318e7632277fab60b8145f395809ac7ecdb42c9f30c699bc3f"
+    },
+    "E12": {
+      "path": "notebooks/colab/ChainShield_Research_Colab_V3_Closeout_18_Notebooks_Resume_Safe.zip",
+      "meaning": "Independent research notebook package; hosted and application validation remain open",
+      "sha256": "6072e135777d89805ebee08b6070b95fb64b726d528d021287c5c233ccbb3613"
+    }
+  },
+  "objectives": [
+    {
+      "id": "O1",
+      "feature_id": "F1",
+      "title": "Historical shipment late-risk assessment",
+      "workstreams": [
+        "WS1"
+      ],
+      "submitted_pages": [
+        1,
+        3
+      ],
+      "illustrated_pages": [
+        8,
+        14,
+        18,
+        19
+      ],
+      "proposal_extension": false,
+      "user_requested_delivery": true,
+      "component_status": "verified_components",
+      "existing": "DataCo preparation, LR/XGBoost studies, frozen shipping-only LR, calibration decision, explanations and reusable risk service.",
+      "remaining": "Order selection/prioritization UI and Intelligence Agent integration; business operating threshold validation.",
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O2",
+      "feature_id": "F2",
+      "title": "Incident relevance/informativeness screening",
+      "workstreams": [
+        "WS2"
+      ],
+      "submitted_pages": [
+        1,
+        3
+      ],
+      "illustrated_pages": [
+        15,
+        19,
+        20,
+        24
+      ],
+      "proposal_extension": false,
+      "user_requested_delivery": true,
+      "component_status": "verified_components",
+      "existing": "India-Nepal relevance and CrisisMMD screening studied separately, including BiLSTM comparisons; frozen classical screening services retain reports.",
+      "remaining": "Review queues and workload/cascade demonstration; document runtime family and non-destructive screening choice.",
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O3",
+      "feature_id": "F3",
+      "title": "Supported type and humanitarian-information analysis",
+      "workstreams": [
+        "WS2"
+      ],
+      "submitted_pages": [
+        1,
+        3
+      ],
+      "illustrated_pages": [
+        9,
+        10,
+        21,
+        22,
+        23,
+        25,
+        26
+      ],
+      "proposal_extension": false,
+      "user_requested_delivery": true,
+      "component_status": "verified_components",
+      "existing": "DistilBERT research and task-specific comparisons complete. Frozen TF-IDF/LR type and humanitarian services use separate taxonomies and review guards.",
+      "remaining": "Integrated incident workflows, UI comparisons and explicit explanation that neural research candidates are not the current runtime defaults.",
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O4",
+      "feature_id": "F4",
+      "title": "Source-attributed retrieval and grounded question answering",
+      "workstreams": [
+        "WS3"
+      ],
+      "submitted_pages": [
+        2,
+        3
+      ],
+      "illustrated_pages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "proposal_extension": false,
+      "user_requested_delivery": true,
+      "component_status": "partial",
+      "existing": "Versioned source governance, CPU MiniLM embeddings, FAISS/TF-IDF, LangChain adapter and opt-in v2 index with PDF row provenance.",
+      "remaining": "V2 development evaluation, material source gaps, reference review, retrieval freeze/reserved evaluation and real grounded answer generation.",
+      "evidence_ids": [
+        "E06",
+        "E07",
+        "E08",
+        "E11"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O5",
+      "feature_id": "F5",
+      "title": "Three-agent operational investigation",
+      "workstreams": [
+        "WS4"
+      ],
+      "submitted_pages": [
+        2,
+        3
+      ],
+      "illustrated_pages": [
+        16,
+        17,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "proposal_extension": false,
+      "user_requested_delivery": true,
+      "component_status": "pending",
+      "existing": "Shared prediction and knowledge tools exist; orchestration remains a design.",
+      "remaining": "Implement LangGraph typed state, Intelligence/Knowledge/Planning nodes, routing, bounded failures, tool traces and workflow evaluation.",
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E07",
+        "E09"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O6",
+      "feature_id": "F6",
+      "title": "Constrained hypothetical mitigation comparisons",
+      "workstreams": [
+        "WS4",
+        "WS5"
+      ],
+      "submitted_pages": [
+        2,
+        3
+      ],
+      "illustrated_pages": [
+        38,
+        39,
+        40
+      ],
+      "proposal_extension": true,
+      "user_requested_delivery": true,
+      "component_status": "pending",
+      "existing": "Scenario/exposure boundaries recorded; illustrated action catalog supplies synthetic examples only.",
+      "remaining": "Version action catalog, costs/budgets/approvals/dependencies; deterministic validation, rejection reasons, comparisons and tests.",
+      "evidence_ids": [
+        "E09"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O7",
+      "feature_id": "F7",
+      "title": "Explainable and generative investigation reporting",
+      "workstreams": [
+        "WS1",
+        "WS4",
+        "WS5"
+      ],
+      "submitted_pages": [
+        2,
+        3
+      ],
+      "illustrated_pages": [
+        35,
+        37,
+        38,
+        49
+      ],
+      "proposal_extension": true,
+      "user_requested_delivery": true,
+      "component_status": "partial",
+      "existing": "Recorded model explanations, provenance and illustrated research dossiers.",
+      "remaining": "Runtime report assembly, provider-backed narrative, numeric/claim/citation validation and export evaluation.",
+      "evidence_ids": [
+        "E04",
+        "E05",
+        "E10"
+      ],
+      "end_to_end_complete": false
+    },
+    {
+      "id": "O8",
+      "feature_id": "F8",
+      "title": "Interactive dashboard and integrated evaluation",
+      "workstreams": [
+        "WS5"
+      ],
+      "submitted_pages": [
+        2,
+        3
+      ],
+      "illustrated_pages": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "proposal_extension": false,
+      "user_requested_delivery": true,
+      "component_status": "pending",
+      "existing": "Reusable services and research evidence can be consumed by a UI.",
+      "remaining": "Build Streamlit/Plotly views, review queue, investigations/scenarios, evidence/export views and complete journey/failure evaluation.",
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E05",
+        "E07"
+      ],
+      "end_to_end_complete": false
+    }
+  ],
+  "workstreams": [
+    {
+      "id": "WS1",
+      "title": "Data Engineering and Machine Learning",
+      "status": "research_and_services_verified_integration_open",
+      "objectives": [
+        "O1",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "remaining": "Application/agent integration; report selection and limitations faithfully."
+    },
+    {
+      "id": "WS2",
+      "title": "Deep Learning and Transformer NLP",
+      "status": "research_and_services_verified_integration_open",
+      "objectives": [
+        "O2",
+        "O3"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E05"
+      ],
+      "remaining": "Expose comparisons and task-specific guards in complete incident journeys; no automatic neural retraining or promotion."
+    },
+    {
+      "id": "WS3",
+      "title": "RAG and Knowledge Engineering",
+      "status": "partial",
+      "objectives": [
+        "O4"
+      ],
+      "evidence_ids": [
+        "E06",
+        "E07",
+        "E08",
+        "E11"
+      ],
+      "remaining": "Evaluated expanded retrieval and real grounded generation; material source coverage and review."
+    },
+    {
+      "id": "WS4",
+      "title": "Agentic and Generative AI",
+      "status": "pending",
+      "objectives": [
+        "O5",
+        "O6",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E04",
+        "E09",
+        "E10"
+      ],
+      "remaining": "LangGraph orchestration, provider integration, validation, traces and reliability evaluation."
+    },
+    {
+      "id": "WS5",
+      "title": "Application, Scenarios and Integration",
+      "status": "pending",
+      "objectives": [
+        "O6",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E07"
+      ],
+      "remaining": "Scenario engine, Streamlit/Plotly, exports, deployment guide and end-to-end evidence."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SC01",
+      "title": "Order risk prioritization",
+      "case_type": "submitted_business_use_case",
+      "datasets": [
+        "dataco"
+      ],
+      "model_ids": [
+        "dataco_risk"
+      ],
+      "services": [
+        "ShipmentRiskService"
+      ],
+      "required_knowledge": "CS-P01/03 interpretation; no RAG needed to calculate risk.",
+      "exposure_rule": "No incident exposure inferred.",
+      "current_coverage": "partial",
+      "missing_work": "Order-selection/batch ranking UI and review workflow.",
+      "acceptance_criteria": "Display saved-model probability, version, observed-support and review reasons; no causal or delivery-time claim.",
+      "objective_ids": [
+        "O1",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        14,
+        18,
+        41,
+        42
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC02",
+      "title": "Infrastructure incident triage",
+      "case_type": "submitted_business_use_case",
+      "datasets": [
+        "crisismmd"
+      ],
+      "model_ids": [
+        "crisismmd_screening",
+        "crisismmd_humanitarian"
+      ],
+      "services": [
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "LOG assessment/transport guidance for verification context; source suitability requires scenario-level review.",
+      "exposure_rule": "Text describes an unverified incident; no order association.",
+      "current_coverage": "partial",
+      "missing_work": "Review queue, evidence routing, verification action catalog and agent/UI integration.",
+      "acceptance_criteria": "Retain report and both task outputs; surface infrastructure-related classification only when predicted; preserve uncertainty.",
+      "objective_ids": [
+        "O2",
+        "O3",
+        "O4",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04",
+        "E07"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        15,
+        23,
+        26,
+        27
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC03",
+      "title": "Flood/earthquake information review",
+      "case_type": "submitted_business_use_case",
+      "datasets": [
+        "india_nepal"
+      ],
+      "model_ids": [
+        "india_nepal_relevance",
+        "india_nepal_type",
+        "india_nepal_humanitarian"
+      ],
+      "services": [
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "Selected PAPE preparedness plus LOG guidance; label source/version/scope and missing jurisdiction.",
+      "exposure_rule": "Supported type eligibility is caller supplied, not event truth.",
+      "current_coverage": "partial",
+      "missing_work": "Integrated routing and categorized review UI; validate retrieval for this journey.",
+      "acceptance_criteria": "Run eligible tasks only; unsupported hazards require review; preserve separate task results and source citations.",
+      "objective_ids": [
+        "O2",
+        "O3",
+        "O4",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04",
+        "E07",
+        "E11"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        9,
+        15,
+        26
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC04",
+      "title": "Combined operational investigation and mitigation",
+      "case_type": "submitted_business_use_case",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [
+        "dataco_risk",
+        "india_nepal_relevance",
+        "india_nepal_type",
+        "india_nepal_humanitarian",
+        "crisismmd_screening",
+        "crisismmd_humanitarian"
+      ],
+      "services": [
+        "ShipmentRiskService",
+        "IncidentAnalysisService",
+        "KnowledgeService"
+      ],
+      "required_knowledge": "LOG operational references, scenario-specific action/precondition rules and explicitly labelled hypothetical policy.",
+      "exposure_rule": "Order and incident inputs remain independent. Use either incident stream or both as separately labelled analyses; never merge taxonomies or imply dataset joins.",
+      "current_coverage": "partial",
+      "missing_work": "LangGraph, deterministic scenarios, generated validated report, UI and end-to-end evaluation.",
+      "acceptance_criteria": "Preserve numeric outputs and original values; explicit unknown/user-supplied/hypothetical/supported exposure; recommend only permitted verification/escalation actions.",
+      "objective_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E07",
+        "E09",
+        "E10"
+      ],
+      "submitted_pages": [
+        1,
+        2,
+        3
+      ],
+      "illustrated_pages": [
+        15,
+        16,
+        17,
+        35,
+        38,
+        39
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC05",
+      "title": "Incident review dashboard",
+      "case_type": "submitted_business_use_case",
+      "datasets": [
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [
+        "india_nepal_relevance",
+        "india_nepal_type",
+        "india_nepal_humanitarian",
+        "crisismmd_screening",
+        "crisismmd_humanitarian"
+      ],
+      "services": [
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "Task definitions, labels, uncertainty and review policies; operational guidance when requested.",
+      "exposure_rule": "Dashboard counts describe input reports and predictions, not verified incidents or exposures.",
+      "current_coverage": "partial",
+      "missing_work": "Streamlit queue storage/filtering, charts, review state and exports.",
+      "acceptance_criteria": "Show dataset-specific distributions, model versions, manual-review reasons and unresolved items; no misleading pooled labels.",
+      "objective_ids": [
+        "O2",
+        "O3",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        15,
+        41,
+        42
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC06",
+      "title": "High versus low shipment-risk review",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco"
+      ],
+      "model_ids": [
+        "dataco_risk"
+      ],
+      "services": [
+        "ShipmentRiskService"
+      ],
+      "required_knowledge": "Model interpretation and observed-support policy.",
+      "exposure_rule": "No causal inference.",
+      "current_coverage": "partial",
+      "missing_work": "Agent/UI prioritization.",
+      "acceptance_criteria": "Same frozen threshold and raw/calibrated conventions across direct/agent/UI paths.",
+      "objective_ids": [
+        "O1",
+        "O5",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "submitted_pages": [
+        1,
+        3
+      ],
+      "illustrated_pages": [
+        35,
+        38
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC07",
+      "title": "CrisisMMD screening-negative report retention",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "crisismmd"
+      ],
+      "model_ids": [
+        "crisismmd_screening",
+        "crisismmd_humanitarian"
+      ],
+      "services": [
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "Screening suppression study and retained-report policy.",
+      "exposure_rule": "Negative screening does not verify no disaster.",
+      "current_coverage": "partial",
+      "missing_work": "Review queue and complete cascade demonstration.",
+      "acceptance_criteria": "retained=true, screening_suppressed=false; available humanitarian output preserved and disagreement reviewed.",
+      "objective_ids": [
+        "O2",
+        "O3",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "submitted_pages": [
+        3,
+        4
+      ],
+      "illustrated_pages": [
+        15,
+        24,
+        26
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC08",
+      "title": "Unsupported hurricane/wildfire type request",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [
+        "india_nepal_type"
+      ],
+      "services": [
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "Supported label/domain policy; CrisisMMD event membership is not type-classifier training support.",
+      "exposure_rule": "No forced flood/earthquake assignment.",
+      "current_coverage": "partial",
+      "missing_work": "Agent and dashboard guard propagation.",
+      "acceptance_criteria": "No two-class type model execution for unsupported hint; retain supported independent tasks and explicit review.",
+      "objective_ids": [
+        "O3",
+        "O5",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "submitted_pages": [
+        2,
+        5
+      ],
+      "illustrated_pages": [
+        10,
+        11,
+        24,
+        26
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC09",
+      "title": "Rare class or low-confidence review",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [
+        "india_nepal_humanitarian",
+        "crisismmd_humanitarian"
+      ],
+      "services": [
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "Frozen review rules and calibration provenance.",
+      "exposure_rule": "Confidence is not incident truth.",
+      "current_coverage": "partial",
+      "missing_work": "Integrated review queue/report.",
+      "acceptance_criteria": "Always-review labels and raw/calibrated disagreements remain visible; no silent relabelling.",
+      "objective_ids": [
+        "O3",
+        "O7",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "submitted_pages": [
+        3
+      ],
+      "illustrated_pages": [
+        22,
+        35
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC10",
+      "title": "Missing or invalid shipment attributes",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco"
+      ],
+      "model_ids": [
+        "dataco_risk"
+      ],
+      "services": [
+        "ShipmentRiskService"
+      ],
+      "required_knowledge": "Input schema; no evidence document can supply invented attributes.",
+      "exposure_rule": "Missing values do not justify guessed risk.",
+      "current_coverage": "partial",
+      "missing_work": "Agent/UI structured-error display.",
+      "acceptance_criteria": "Return explicit invalid-input state with no invented prediction and no unrelated fallback.",
+      "objective_ids": [
+        "O1",
+        "O5",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04"
+      ],
+      "submitted_pages": [
+        3
+      ],
+      "illustrated_pages": [
+        35
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC11",
+      "title": "Missing or unsuitable retrieved evidence",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "KnowledgeService"
+      ],
+      "required_knowledge": "Scenario-specific source applicability and version metadata.",
+      "exposure_rule": "Missing evidence leaves exposure unknown.",
+      "current_coverage": "partial",
+      "missing_work": "Grounded generator and semantic abstention evaluation.",
+      "acceptance_criteria": "Return evidence gap/review; no claim that nonzero dense similarity proves support.",
+      "objective_ids": [
+        "O4",
+        "O5",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E06",
+        "E07",
+        "E10"
+      ],
+      "submitted_pages": [
+        3
+      ],
+      "illustrated_pages": [
+        31,
+        35,
+        39
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC12",
+      "title": "Conflicting or stale guidance",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "KnowledgeService"
+      ],
+      "required_knowledge": "Versioned, jurisdiction-labelled conflict fixtures; original source authority.",
+      "exposure_rule": "No similarity-based factual adjudication.",
+      "current_coverage": "missing",
+      "missing_work": "Conflict fixtures, source selection policy, report validation.",
+      "acceptance_criteria": "Expose conflict and scope; do not silently choose advice from rank alone.",
+      "objective_ids": [
+        "O4",
+        "O5",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E07",
+        "E10"
+      ],
+      "submitted_pages": [
+        3
+      ],
+      "illustrated_pages": [
+        31,
+        35
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC13",
+      "title": "Restricted hypothetical budget",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "ScenarioService (planned)"
+      ],
+      "required_knowledge": "Explicit synthetic action costs, budget and currency.",
+      "exposure_rule": "Costs are scenario assumptions, not company tariffs.",
+      "current_coverage": "missing",
+      "missing_work": "Deterministic scenario service and tests.",
+      "acceptance_criteria": "Reject over-budget combinations and inconsistent units; preserve assumed costs without claiming observed benefit.",
+      "objective_ids": [
+        "O6"
+      ],
+      "evidence_ids": [
+        "E09"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        38,
+        39,
+        40
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC14",
+      "title": "Missing action approval",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "ScenarioService (planned)"
+      ],
+      "required_knowledge": "Action/approval matrix with defined responsible roles.",
+      "exposure_rule": "Project rule never grants real operational authority.",
+      "current_coverage": "missing",
+      "missing_work": "Authorization precondition checks and rejection explanations.",
+      "acceptance_criteria": "Disallowed action rejected regardless of LLM suggestion; approved alternatives remain inspectable.",
+      "objective_ids": [
+        "O5",
+        "O6"
+      ],
+      "evidence_ids": [
+        "E09"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        35,
+        39
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC15",
+      "title": "Carrier or provider contact unavailable",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco"
+      ],
+      "model_ids": [],
+      "services": [
+        "ScenarioService (planned)"
+      ],
+      "required_knowledge": "Illustrative action prerequisites and contact-availability fields.",
+      "exposure_rule": "No external contact or expenditure executed.",
+      "current_coverage": "missing",
+      "missing_work": "Action catalog and deterministic precondition checks.",
+      "acceptance_criteria": "Carrier confirmation/quotation options rejected when prerequisites absent.",
+      "objective_ids": [
+        "O6"
+      ],
+      "evidence_ids": [
+        "E09"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        35,
+        39
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC16",
+      "title": "Unknown shipment exposure alongside incident",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [
+        "dataco_risk"
+      ],
+      "services": [
+        "ShipmentRiskService",
+        "IncidentAnalysisService"
+      ],
+      "required_knowledge": "Evidence boundaries and verification-action guidance.",
+      "exposure_rule": "Date/place coincidence is insufficient; unknown remains explicit.",
+      "current_coverage": "partial",
+      "missing_work": "Shared investigation state and final report validation.",
+      "acceptance_criteria": "Display independent assessments; recommend verification instead of disaster-caused-delay assertion.",
+      "objective_ids": [
+        "O1",
+        "O3",
+        "O5",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E09",
+        "E10"
+      ],
+      "submitted_pages": [
+        1,
+        2
+      ],
+      "illustrated_pages": [
+        6,
+        15,
+        17,
+        49
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC17",
+      "title": "User-declared or hypothetical exposure",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [
+        "dataco_risk"
+      ],
+      "services": [
+        "ScenarioService (planned)"
+      ],
+      "required_knowledge": "Scenario schema, original-versus-override policy.",
+      "exposure_rule": "Keep unknown, user-supplied, hypothetical and independently-supported states distinct.",
+      "current_coverage": "partial",
+      "missing_work": "Scenario implementation, evidence pointer validation and tests.",
+      "acceptance_criteria": "Do not relabel historical outcome as hypothetical observed result or change order data.",
+      "objective_ids": [
+        "O5",
+        "O6",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E09",
+        "E10"
+      ],
+      "submitted_pages": [
+        2
+      ],
+      "illustrated_pages": [
+        17,
+        18,
+        34,
+        35
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC18",
+      "title": "Generated numeric or citation mismatch",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "ReportValidator (planned)"
+      ],
+      "required_knowledge": "Immutable service outputs and request-scoped retrieved evidence.",
+      "exposure_rule": "Generated text cannot invent risk, cost, exposure or support.",
+      "current_coverage": "partial",
+      "missing_work": "End-to-end numeric and claim-support validators, bounded correction.",
+      "acceptance_criteria": "Reject altered probabilities/costs and citations absent from retrieval; structural validity alone is not semantic support.",
+      "objective_ids": [
+        "O5",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E07",
+        "E10"
+      ],
+      "submitted_pages": [
+        3
+      ],
+      "illustrated_pages": [
+        35,
+        38
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC19",
+      "title": "LLM unavailable or provider failure",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "GenerationService (planned)"
+      ],
+      "required_knowledge": "Provider configuration, explicit failure contract and token/cost limits.",
+      "exposure_rule": "No canned narrative presented as successful generation.",
+      "current_coverage": "partial",
+      "missing_work": "Approved provider integration, error handling and evaluation.",
+      "acceptance_criteria": "Return generation-unavailable/error while retaining direct model outputs and retrieved evidence.",
+      "objective_ids": [
+        "O4",
+        "O5",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E07",
+        "E08"
+      ],
+      "submitted_pages": [
+        4
+      ],
+      "illustrated_pages": [
+        35,
+        37,
+        49
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC20",
+      "title": "Repeated workflow validation failure",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "LangGraph workflow (planned)"
+      ],
+      "required_knowledge": "Bounded correction/retry and terminal error rules.",
+      "exposure_rule": "Failed investigation is not labelled a successful plan.",
+      "current_coverage": "missing",
+      "missing_work": "Typed agent state, bounded repair and trace tests.",
+      "acceptance_criteria": "At most one controlled correction where configured; terminate with explicit failure and preserved evidence.",
+      "objective_ids": [
+        "O5",
+        "O7"
+      ],
+      "evidence_ids": [
+        "E09",
+        "E10"
+      ],
+      "submitted_pages": [
+        3,
+        4
+      ],
+      "illustrated_pages": [
+        35
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC21",
+      "title": "Missing/corrupt local model or index",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "ModelRegistry",
+        "KnowledgeService"
+      ],
+      "required_knowledge": "Trusted artifact manifests and integrity/error contracts.",
+      "exposure_rule": "No fallback model/source changes silently.",
+      "current_coverage": "partial",
+      "missing_work": "Cross-service UI/agent failure journey.",
+      "acceptance_criteria": "Fail before unsafe/native loading; no retraining/download/rebuild on request; show actionable error.",
+      "objective_ids": [
+        "O1",
+        "O4",
+        "O5",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04",
+        "E07"
+      ],
+      "submitted_pages": [
+        3
+      ],
+      "illustrated_pages": [
+        35,
+        49
+      ],
+      "executed_as_end_to_end_case": false
+    },
+    {
+      "id": "SC22",
+      "title": "Exported investigation and deployment replay",
+      "case_type": "acceptance_case_not_executed",
+      "datasets": [
+        "dataco",
+        "india_nepal",
+        "crisismmd"
+      ],
+      "model_ids": [],
+      "services": [
+        "Report/export and dashboard (planned)"
+      ],
+      "required_knowledge": "Versioned outputs, assumptions, model/source provenance and run instructions.",
+      "exposure_rule": "Export preserves evidence boundaries and hypothetical labels.",
+      "current_coverage": "missing",
+      "missing_work": "UI/report exports, packaged runtime, clean end-to-end replay and independent Colab application synchronization.",
+      "acceptance_criteria": "Replay documented supported journeys; compare numeric outputs/citations; distinguish local verification from hosted Colab evidence.",
+      "objective_ids": [
+        "O7",
+        "O8"
+      ],
+      "evidence_ids": [
+        "E05",
+        "E12"
+      ],
+      "submitted_pages": [
+        3,
+        5
+      ],
+      "illustrated_pages": [
+        41,
+        42,
+        44,
+        50
+      ],
+      "executed_as_end_to_end_case": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G01",
+      "title": "Expanded retrieval evaluation",
+      "priority": "high",
+      "category": "core RAG evidence",
+      "action": "Version v2 development annotations before scoring; retain v1 results and account for common21 versus full23 added rows.",
+      "acceptance": "Report relevance metrics, scope/coverage and errors; freeze selection before ten reserved cases. No target achieved from synthetic demos.",
+      "depends_on": [],
+      "scenario_ids": [
+        "SC02",
+        "SC03",
+        "SC04",
+        "SC11"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G02",
+      "title": "Scenario-relevant operational source coverage",
+      "priority": "high",
+      "category": "targeted evidence gap",
+      "action": "Prioritize transport/infrastructure verification and dispatch procedures; audit current LOG sources first. Add canonical risk/reporting sources only for claims actually needed; new acquisitions require approval.",
+      "acceptance": "Per-scenario supporting passages or explicit evidence gaps, with source rights/version/applicability. Household preparedness alone is insufficient dispatch guidance.",
+      "depends_on": [],
+      "scenario_ids": [
+        "SC02",
+        "SC03",
+        "SC04",
+        "SC11",
+        "SC12"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G03",
+      "title": "Human/independent reference review",
+      "priority": "high",
+      "category": "evaluation quality",
+      "action": "Obtain human review of retrieval reference relevance and answer rubrics; label current annotations AI engineering references.",
+      "acceptance": "Version reviewer outcomes without rewriting old scores; do not claim human-reviewed gold from current AI annotation.",
+      "depends_on": [],
+      "scenario_ids": [
+        "SC11",
+        "SC12",
+        "SC18"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G04",
+      "title": "Grounded generation and validation",
+      "priority": "high",
+      "category": "core RAG implementation",
+      "action": "Select approved provider/model and limits; implement source-grounded answer service, numeric provenance and claim/citation validation.",
+      "acceptance": "Real provider-backed runs distinguish LLM-only, RAG and validated RAG; report failures, cost/latency, grounding and abstention. No credentials in reports.",
+      "depends_on": [
+        "G01",
+        "G02"
+      ],
+      "scenario_ids": [
+        "SC04",
+        "SC11",
+        "SC12",
+        "SC18",
+        "SC19"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G05",
+      "title": "Deterministic scenario engine",
+      "priority": "high",
+      "category": "user-requested proposal extension",
+      "action": "Version synthetic action catalog and exact budget/currency/approval/contact preconditions. Implement independent service; do not make rules depend on LLM text.",
+      "acceptance": "Demonstrate permissible and rejected actions with reasons; no external execution or claimed real cost/mitigation effect.",
+      "depends_on": [],
+      "scenario_ids": [
+        "SC04",
+        "SC13",
+        "SC14",
+        "SC15",
+        "SC17"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G06",
+      "title": "LangGraph orchestration",
+      "priority": "high",
+      "category": "core agent implementation",
+      "action": "Reuse shared prediction/knowledge/scenario services through typed tools and state; preserve separate dataset outputs and exposure states.",
+      "acceptance": "Intelligence->Knowledge->Planning->validation trace, bounded repair and explicit error states.",
+      "depends_on": [
+        "G04",
+        "G05"
+      ],
+      "scenario_ids": [
+        "SC04",
+        "SC16",
+        "SC17",
+        "SC18",
+        "SC19",
+        "SC20"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G07",
+      "title": "Streamlit/Plotly and review queues",
+      "priority": "high",
+      "category": "core application implementation",
+      "action": "Build direct shipment and incident inspection first without LLM; then add evidence, agent/scenario and export views.",
+      "acceptance": "Five submitted use cases demonstrated with dataset-specific labels, uncertainty, numeric provenance and review states.",
+      "depends_on": [],
+      "scenario_ids": [
+        "SC01",
+        "SC02",
+        "SC03",
+        "SC04",
+        "SC05",
+        "SC22"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G08",
+      "title": "End-to-end acceptance evaluation",
+      "priority": "high",
+      "category": "core validation",
+      "action": "Turn these22 matrix cases into reviewed fixtures and executed tests; matrix entries are not test passes.",
+      "acceptance": "Saved traces and outcomes for normal/error journeys, hard-rule adherence, unsupported input, conflict and provider failure.",
+      "depends_on": [
+        "G04",
+        "G05",
+        "G06",
+        "G07"
+      ],
+      "scenario_ids": [
+        "SC01",
+        "SC02",
+        "SC03",
+        "SC04",
+        "SC05",
+        "SC06",
+        "SC07",
+        "SC08",
+        "SC09",
+        "SC10",
+        "SC11",
+        "SC12",
+        "SC13",
+        "SC14",
+        "SC15",
+        "SC16",
+        "SC17",
+        "SC18",
+        "SC19",
+        "SC20",
+        "SC21",
+        "SC22"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G09",
+      "title": "Research versus runtime model-family explanation",
+      "priority": "medium",
+      "category": "selection justification",
+      "action": "Make neural comparisons, frozen classical choices and screening-retention behavior explicit in UI/report; retain model evidence.",
+      "acceptance": "Reviewer can distinguish trained BiLSTM/DistilBERT studies from the six selected runtime models. No automatic retraining or neural promotion.",
+      "depends_on": [],
+      "scenario_ids": [
+        "SC02",
+        "SC03",
+        "SC07",
+        "SC08",
+        "SC09"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G10",
+      "title": "Independent Colab and application replication",
+      "priority": "medium",
+      "category": "user-requested reproducibility",
+      "action": "Complete hosted research runs/Drive recovery checks and independently reproduce application service additions in the Colab package.",
+      "acceptance": "Hosted evidence separate from local fixtures; no dependence on local project files.",
+      "depends_on": [
+        "G06",
+        "G07"
+      ],
+      "scenario_ids": [
+        "SC22"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G11",
+      "title": "Exposure and assumption contract across the application",
+      "priority": "high",
+      "category": "core validity",
+      "action": "Implement shared exposure-state semantics and separate original/scenario values; require evidence references for independently-supported status.",
+      "acceptance": "No implied causal order-event link; user declaration never upgraded to independent support.",
+      "depends_on": [
+        "G05"
+      ],
+      "scenario_ids": [
+        "SC04",
+        "SC16",
+        "SC17",
+        "SC18"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "G12",
+      "title": "Consolidated final documentation",
+      "priority": "medium",
+      "category": "academic handover",
+      "action": "Supersede stale root-level status snapshots during final publication; preserve historical evidence.",
+      "acceptance": "Proposal traceability, selection rationale, measured-versus-target distinction, scope decisions and actual contribution records.",
+      "depends_on": [
+        "G08"
+      ],
+      "scenario_ids": [
+        "SC22"
+      ],
+      "status": "open"
+    }
+  ],
+  "protected_sha256": {
+    "artifacts/research-v2/closeout/freeze.json": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+    "artifacts/research-v2/closeout/final-test-summary.json": "5622daebe3ed12b6fd3bca5066abdd6acc709816889a73a8cbf447cdf9d14af7",
+    "configs/knowledge/retrieval.v1.json": "4cdbedb067b175f5d31d10629150911858fa443e436f5af5f40fe0d3061f8fdd",
+    "configs/knowledge/retrieval.v2.json": "0ce40fbb0641d3c79050db2ba6b3b5eea3a8bb0ede6ecc5a152030b23f3726ec",
+    "artifacts/knowledge/retrieval-v1/release.json": "58ee0e558b16dd48b3bb94a4bafc3808632290e44e0a3f8893e584617be3c47c",
+    "artifacts/knowledge/retrieval-v2/release.json": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+    "artifacts/knowledge/evaluation-v2/results.json": "18e81c5c0b34abd23d61bfd89b4dcafd55e5db84bbd8ea3db895fbd50ae774b6",
+    "knowledge/evaluation/questions.draft.json": "3dca6e27320cb506fbdde711fb5dfae5862ef5108a203e51f97d779c1df4c597",
+    "knowledge/evaluation/protocol.v2.json": "f41b64adbde6814f0d4eaa69b5b5344037b9f2c0333cd27a1237c3a3f2950bb7",
+    "knowledge/evaluation/annotations.v2.json": "415b6b19d2386b844cc80dff303922831f447732dc3ed1216e77f59c2b1a5a9c"
+  },
+  "interpretation": [
+    "All three dataset streams have trained research and reusable inference components; raw records are not required in the RAG index.",
+    "None of the five submitted business use cases has been demonstrated as a complete integrated UI/agent journey. Partial status does not negate verified underlying components.",
+    "The submitted proposal explicitly disclaims verified DataCo-order/disaster links. Combined evidence investigation is feasible; causal impact proof is outside the supported data.",
+    "F6/F7 are marked extensions in the proposal but remain requested implementation scope for this user; this review does not authorize deferral.",
+    "Current runtime uses selected classical candidates; neural and transformer experiments remain research evidence. Record this distinction and selection justification rather than claiming neural runtime deployment.",
+    "V1 remains service default; v2 is opt-in. V1 engineering development scores are not v2 performance, human-reviewed gold or end-to-end application scores.",
+    "Twenty-two matrix cases are proposed acceptance coverage, not executed operational cases. No completion percentage is computed from overlapping rows.",
+    "Risk-term and situation-reporting documents are targeted gaps for relevant claims, not a reason to postpone all deterministic contracts or direct UI work.",
+    "The illustrated15-25-document and30-50-question figures are design targets; corpus entries/chapter subdivisions and AI annotations must not be presented as independent sources/human-reviewed gold.",
+    "No replacement dataset, altered historical date/label, retraining or deployment change is proposed by this report."
+  ],
+  "implementation_sequence": [
+    {
+      "stage": 1,
+      "title": "Evaluate expanded retrieval and fix material scenario evidence gaps",
+      "gap_ids": [
+        "G01",
+        "G02",
+        "G03"
+      ],
+      "parallel_independent_work": "Design/implement deterministic scenario contracts, exposure semantics and direct non-LLM dashboard in separately approved batches."
+    },
+    {
+      "stage": 2,
+      "title": "Implement bounded grounded-generation service and validation",
+      "gap_ids": [
+        "G04"
+      ],
+      "parallel_independent_work": "Continue deterministic scenario and direct UI work; keep provider/generation calls separately authorized."
+    },
+    {
+      "stage": 3,
+      "title": "Integrate typed LangGraph workflow with deterministic scenario service",
+      "gap_ids": [
+        "G05",
+        "G06",
+        "G11"
+      ],
+      "parallel_independent_work": "Show model-family comparison/rationale and review queues."
+    },
+    {
+      "stage": 4,
+      "title": "Complete dashboard, exports and acceptance fixtures",
+      "gap_ids": [
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "parallel_independent_work": "Prepare independent application Colab replication."
+    },
+    {
+      "stage": 5,
+      "title": "Finish clean replay, Colab validation and academic handover",
+      "gap_ids": [
+        "G10",
+        "G12"
+      ],
+      "parallel_independent_work": "Freeze final report around actual measured evidence and limitations."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "release_id": "retrieval-v2",
+  "created_at_utc": "2026-11-20T12:36:19.897518+00:00",
+  "config_sha256": "deb0dcb36279afc72e1b2c1e5a14fbc2094beb02d2adba5e655a3f205a0e8a48",
+  "model": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimension": 384,
+    "max_tokens_including_special_tokens": 256,
+    "device": "cpu",
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "safetensors": true,
+    "versions": {
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "torch": "2.15.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "variants": {
+    "160": {
+      "manifest_path": "160/manifest.json",
+      "manifest_sha256": "bb61a19b2283f384c4f5692e5ae4cef9f140418f632ef470b9ea81386dab9a36",
+      "chunks": 177
+    },
+    "220": {
+      "manifest_path": "220/manifest.json",
+      "manifest_sha256": "4db8a8bf7360359f2809b8d84accedc88bfa69903960f0f0df378ea7fdf4ad5b",
+      "chunks": 150
+    }
+  },
+  "research_only": true,
+  "generation_enabled": false,
+  "full_corpus_accepted": false,
+  "external_parent_publications": 2,
+  "corpus_vectors_computed": true,
+  "classifier_training": false,
+  "LLM_calls": false,
+  "benchmark_scored": false,
+  "baseline_release_sha256": "58ee0e558b16dd48b3bb94a4bafc3808632290e44e0a3f8893e584617be3c47c",
+  "reused_base_vectors": true,
+  "source_coverage_differs_by_budget": true,
+  "new_document_ids": [
+    "IFRC-02"
+  ],
+  "limitations": [
+    "Selected2018 international household-preparedness excerpts; not complete procedures or jurisdiction endorsement.",
+    "Context dependencies referenced, not fully indexed or validated.",
+    "160 includes21 added rows;220 includes23. No controlled size-effect claim or winner selection."
+  ],
+  "build_wall_seconds_after_model_load": 1.0248856999969576,
+  "resource_evidence": {
+    "process_cpu_seconds": 15.296875,
+    "scope": "Current builder process including imports/model loading",
+    "peak_working_set_bytes": 639586304
+  },
+  "code_sha256": {
+    "src/chainshield/knowledge/expanded_index.py": "b290c397cb320d2dce8e80107500b10cc88f931f137111ec9632cbd895cc6ccf",
+    "src/chainshield/knowledge/indexing.py": "d40ae4e35023e8fa7b303286ebd7b06aa05dbc345709b0cf0a6aa1d409c06711",
+    "src/chainshield/knowledge/service.py": "bdcd111f6c8f97fc4117b3d4a7e2f74adf9b81d81fe35274527162c68bb047ed",
+    "scripts/build_knowledge_indexes_v2.py": "dda02f87de4d6305d6132ce853276b1836068d8a869627781cd6df283a0e2cac"
+  }
+}

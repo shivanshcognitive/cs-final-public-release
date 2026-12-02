@@ -1,0 +1,22 @@
+{
+  "real_controller_paths": 7,
+  "pages_covered": 6,
+  "model_tasks": 6,
+  "network_blocked": true,
+  "live_calls": 0,
+  "cost_usd": 0,
+  "seconds": 1.354,
+  "combined_boundary_checks": {
+    "request_unchanged": true,
+    "shipment_snapshot_unchanged": true,
+    "incident_snapshots_unchanged": true,
+    "scenario_snapshot_unchanged": true,
+    "retrieval_snapshot_unchanged": true,
+    "no_actions_executed": true,
+    "no_exposure_verification_claim": true
+  },
+  "over_budget_rejected": true,
+  "generation_disabled": true,
+  "browser_visual_review_completed": false,
+  "public_hosting_verified": false
+}

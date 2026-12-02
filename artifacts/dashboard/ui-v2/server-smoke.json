@@ -1,0 +1,14 @@
+{
+  "entrypoint": "app_v2.py",
+  "bind_address": "127.0.0.1",
+  "port": 62103,
+  "statuses": {
+    "health": 200,
+    "home": 200
+  },
+  "seconds": 2.102,
+  "test_process_stopped": true,
+  "user_port_8501_untouched": true,
+  "live_provider_calls": 0,
+  "public_hosting_verified": false
+}

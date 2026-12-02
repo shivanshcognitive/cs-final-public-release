@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "research_version": "research-v2",
+  "created_at_utc": "2026-11-14T08:51:05.415975+00:00",
+  "device": "cpu",
+  "threads": 2,
+  "status": "application_services_verified_rag_next",
+  "paths": {
+    "raw": "data/raw",
+    "inherited_prepared": "data/processed",
+    "revised_prepared": "data/processed/research-v2",
+    "inherited_artifacts": "artifacts",
+    "new_artifacts": "artifacts/research-v2",
+    "eda": "artifacts/research-v2/eda",
+    "colab_package": "notebooks/colab/v3-research-closeout"
+  },
+  "data_policy": {
+    "raw_inputs_immutable": true,
+    "dataset_replacement": false,
+    "date_shifting": false,
+    "separate_label_taxonomies": true,
+    "final_test_membership": "protect inherited split manifests; inspect structural overlap only",
+    "eda_partition": "eligible training records",
+    "development_use": "declared selection and research diagnostics; not final estimates"
+  },
+  "fresh_training_plan": {
+    "shipment_baselines": 4,
+    "text_baselines": 5,
+    "classical_domain_models": 20,
+    "primary_neural": 3,
+    "neural_domain_models": 16,
+    "additional_candidates": "Maximum 80 predeclared classical search fits; no neural grid"
+  },
+  "training_gates": {
+    "replica_verified": true,
+    "eda_decisions_reviewed": true,
+    "revised_preprocessing_validated": true,
+    "colab_package_delivered": true,
+    "dependencies_approved_and_verified": true,
+    "training_execution_approved": true
+  },
+  "stage_order": [
+    "replica",
+    "eda",
+    "research_protocol",
+    "colab_delivery",
+    "dependency_verification",
+    "fresh_training",
+    "calibration_selection",
+    "final_evaluation",
+    "application_services",
+    "rag",
+    "langgraph_agents",
+    "scenarios_dashboard"
+  ],
+  "pending_external_decisions": [
+    "knowledge source acquisition plan and permissions",
+    "LLM provider/credentials and cost limits"
+  ],
+  "interpretation": "134 research fits and 54 saved trained models preserved. Closeout added 25 classical fold fits plus calibration maps, audited labels/artifacts and completed frozen final testing. Application and independent hosted Colab validation remain open.",
+  "eda_statistics_complete": true,
+  "eda_evidence": "artifacts/research-v2/eda/inherited_reference_v2",
+  "preparation_decision_record": "docs/research-v2/data-understanding-and-preparation-decisions.md",
+  "preprocessing_selection_status": "Bounded searches complete; control selected for both CrisisMMD tasks. Deployment selection pending.",
+  "eda_visual_report": "artifacts/research-v2/eda/inherited_reference_v2/Integrated_Data_Preparation_Review_v2.html",
+  "revised_prepared_evidence": "data/processed/research-v2/paired_v2/preparation-manifest.json",
+  "feature_comparison_configuration": "configs/research-v2/feature-groups.json",
+  "analysis_environment_ready": true,
+  "training_environment_ready": true,
+  "work_register": "configs/research-v2/work-register.json",
+  "work_register_human": "docs/research-v2/work-register.md",
+  "experiment_protocol": "configs/research-v2/experiment-protocol.json",
+  "post_preparation_eda": [
+    "artifacts/research-v2/eda/paired_v2_control",
+    "artifacts/research-v2/eda/paired_v2_url_mentions"
+  ],
+  "colab_delivery": "docs/research-v2/colab-closeout-delivery.json",
+  "hosted_colab_execution_verified": false,
+  "colab_notebook_count": 18,
+  "current_local_run": {
+    "run_id": "cpu_research_v2_20261114T155629Z",
+    "run_directory": "C:\\DevTools\\Codex\\workspace\\project-2\\artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z",
+    "workspace": "C:\\DevTools\\Codex\\workspace\\project-2\\artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace",
+    "queue": "C:\\DevTools\\Codex\\workspace\\project-2\\artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\queue.json",
+    "training_log": "C:\\DevTools\\Codex\\workspace\\project-2\\artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\training.log"
+  },
+  "local_training_status": "docs/research-v2/local-training-status.json",
+  "training_started": true,
+  "colab_configuration_hotfix": "notebooks/colab/ChainShield_Research_Colab_V3_Dataset_Split_Hotfix1.zip",
+  "colab_experiment_id": "colab-cpu-v3-clean",
+  "training_completed": true,
+  "research_closeout_completed": true,
+  "final_test_evaluated": true,
+  "closeout": "artifacts/research-v2/closeout",
+  "deployment_registry": "configs/research-v2/deployment-registry.json",
+  "application_services": {
+    "status": "verified_locally",
+    "evidence": "artifacts/application-services/verification.json",
+    "API": "docs/application-services.md",
+    "service_tests_passed": 29,
+    "full_project_tests_passed": 143
+  }
+}

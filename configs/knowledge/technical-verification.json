@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-11-16T16:30:15.732657+00:00",
+  "network_scope": "User-approved read-only source/docs/model-card verification; no local source document/model downloads or package installs",
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "resolved_candidate_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license_notice": "Apache-2.0",
+    "dimensions": 384,
+    "model_card_default_max_wordpieces": 256,
+    "download_status": "not_downloaded",
+    "references": [
+      "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2"
+    ]
+  },
+  "candidate_dependencies": {
+    "sentence-transformers": "6.3.0 package metadata inspected; not installed",
+    "faiss-cpu": "1.16.0; CPython 3.13 Windows x86-64 wheel listed; not installed",
+    "langchain-core": "Official BaseRetriever interface inspected; concrete version resolution pending",
+    "pypdf": "Not installed; version selection and extraction checks pending"
+  },
+  "retrieval_design": {
+    "dense_similarity": "L2-normalized document and query embeddings with inner-product FAISS search",
+    "references": [
+      "https://github.com/facebookresearch/faiss/wiki/MetricType-and-distances",
+      "https://reference.langchain.com/python/langchain-core/retrievers/BaseRetriever"
+    ]
+  },
+  "access_observations": [
+    "Proposed LangChain vectorstore URL returned 404; official reference pages were used instead",
+    "LOG content is reachable, but reuse rights were not established in inspected pages",
+    "SACHET permission wording precludes automatic ingestion approval",
+    "UNDRR license notices are document-specific; third-party elements and applicability still need review"
+  ]
+}

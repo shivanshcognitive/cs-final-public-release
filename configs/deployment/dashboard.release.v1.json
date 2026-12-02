@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "stage": "release_candidate_not_hosted_accepted",
+  "idle_seconds": 1800,
+  "absolute_seconds": 14400,
+  "failed_attempts": 5,
+  "failure_window_seconds": 900,
+  "max_guidance_attempts": null,
+  "provider": "existing_luna_service",
+  "credential_store": "streamlit_secrets",
+  "account_ids": [
+    "shipment_analyst_01",
+    "incident_analyst_01",
+    "operations_planner_01",
+    "operations_supervisor_01",
+    "academic_reviewer_01",
+    "app_admin_01"
+  ]
+}

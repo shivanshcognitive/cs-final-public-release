@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "free-provider-diagnostic-v1",
+  "purpose": "Two diagnostic probes; not an answer-quality comparison",
+  "models": [
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "allow_data_collection": true
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "allow_data_collection": false
+    }
+  ],
+  "case_id": "F01",
+  "packet_sha256": "e3b8f2c7b37739b1588a1d46a33a2cfe724bc8d6ba50832ad68e655b9f98236e",
+  "maximum_total_requests": 2,
+  "maximum_per_model": 1,
+  "max_output_tokens": 2048,
+  "timeout_seconds": 30,
+  "minimum_spacing_seconds": 6,
+  "automatic_retries": 0,
+  "paid_fallbacks": false,
+  "public_synthetic_only": true,
+  "source_files_sha256": {
+    "artifacts/reporting/free-comparison-v1/prepared.json": "85473fc1b8044417e06e2c728f3359bf1377222eec3b2bbdef6d781368158b3e",
+    "artifacts/reporting/free-comparison-v1/frozen.json": "fc6799c259b74ca664be24802794e756de87d87170b6597624a998e2471f7845",
+    "artifacts/reporting/free-comparison-v1/live-journal.jsonl": "a46d7bc3766fc4b9215a5d4d3e31ef9324a1aac0539b968a40d74115e874737b",
+    "configs/knowledge/free-comparison.v1.json": "bcdea97b01dd426b28707da43b84262710d66fed4bdb9f2099af98a4d6ab76aa"
+  },
+  "source_code_before_patch": {
+    "src/chainshield/knowledge/providers.py": "b5c877a2fb00a04a00e87986b6d3b60e73c186ae0d695bdd4ca22a5159e45149",
+    "src/chainshield/services/reporting.py": "e6f141486256d4675f0909cedacb1946d64ecc10d8975f030cca7c2ec818cf59"
+  },
+  "safe_diagnostics_only": true
+}

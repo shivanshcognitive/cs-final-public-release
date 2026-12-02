@@ -1,0 +1,259 @@
+{
+  "method": "sigmoid_ovr",
+  "parameters": [
+    {
+      "index": 0,
+      "coefficient": 1.6350583281267987,
+      "intercept": 0.2369725284933416
+    },
+    {
+      "index": 1,
+      "coefficient": 1.7137580863463284,
+      "intercept": 0.13474177828990755
+    },
+    {
+      "index": 2,
+      "coefficient": 1.7175670676082244,
+      "intercept": -0.10516838405079743
+    },
+    {
+      "index": 3,
+      "coefficient": 1.6948749981135227,
+      "intercept": 1.6842744068939992
+    },
+    {
+      "index": 4,
+      "coefficient": 1.7304667044562083,
+      "intercept": 0.4813985503319485
+    }
+  ],
+  "classes": [
+    "donations_and_volunteering",
+    "food_and_medicine",
+    "infrastructure_and_utilities",
+    "other_useful_information",
+    "sympathy_and_support"
+  ],
+  "fit_partition": "training_out_of_fold_only",
+  "oof_records": 15248,
+  "training_records": 15248,
+  "folds": [
+    {
+      "fold": 1,
+      "training": 10165,
+      "heldout": 5083,
+      "training_ids_sha256": "1a2a90414805eab6dac336dc2475561e5d9490d516199a4b70cd4c96c3594a07",
+      "heldout_ids_sha256": "ffe7e5ee844737d50953308dda2bcd900750b6d42ab0ac103b7eb2b134c333c5"
+    },
+    {
+      "fold": 2,
+      "training": 10165,
+      "heldout": 5083,
+      "training_ids_sha256": "f313f76c2b9aeb6a6699b26035b8dcc19eef503bbdc76858fb6b11a8c3d7b7fb",
+      "heldout_ids_sha256": "ed204f2e3e48e6860e9804102ea860e6d20cc68eccc92c1403c350283fd4a386"
+    },
+    {
+      "fold": 3,
+      "training": 10166,
+      "heldout": 5082,
+      "training_ids_sha256": "c69e55149396bf34f8b3b20dd6bc383a0e700feca71e05e5019802529d1ae997",
+      "heldout_ids_sha256": "29b9e3035bb45a147898291630dc9540da4ce7e7225bf34b066b7346dd1a0b1b"
+    }
+  ],
+  "gate": {
+    "accepted": true,
+    "raw": {
+      "records": 2948,
+      "classes": [
+        "donations_and_volunteering",
+        "food_and_medicine",
+        "infrastructure_and_utilities",
+        "other_useful_information",
+        "sympathy_and_support"
+      ],
+      "accuracy": 0.8822930800542741,
+      "macro_f1": 0.8741594872160434,
+      "log_loss": 0.368958437424964,
+      "multiclass_brier": 0.16486042596653044,
+      "classification_report": {
+        "donations_and_volunteering": {
+          "precision": 0.8262910798122066,
+          "recall": 0.9214659685863874,
+          "f1-score": 0.8712871287128713,
+          "support": 573.0
+        },
+        "food_and_medicine": {
+          "precision": 0.8056265984654731,
+          "recall": 0.8974358974358975,
+          "f1-score": 0.8490566037735849,
+          "support": 351.0
+        },
+        "infrastructure_and_utilities": {
+          "precision": 0.8055555555555556,
+          "recall": 0.8923076923076924,
+          "f1-score": 0.8467153284671532,
+          "support": 195.0
+        },
+        "other_useful_information": {
+          "precision": 0.9371816638370118,
+          "recall": 0.847926267281106,
+          "f1-score": 0.8903225806451613,
+          "support": 1302.0
+        },
+        "sympathy_and_support": {
+          "precision": 0.916030534351145,
+          "recall": 0.9108159392789373,
+          "f1-score": 0.9134157944814463,
+          "support": 527.0
+        },
+        "accuracy": 0.8822930800542741,
+        "macro avg": {
+          "precision": 0.8581370864042783,
+          "recall": 0.8939903529780041,
+          "f1-score": 0.8741594872160434,
+          "support": 2948.0
+        },
+        "weighted avg": {
+          "precision": 0.8874768236248141,
+          "recall": 0.8822930800542741,
+          "f1-score": 0.8829531904409161,
+          "support": 2948.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          528,
+          12,
+          6,
+          24,
+          3
+        ],
+        [
+          8,
+          315,
+          8,
+          17,
+          3
+        ],
+        [
+          7,
+          5,
+          174,
+          6,
+          3
+        ],
+        [
+          87,
+          52,
+          24,
+          1104,
+          35
+        ],
+        [
+          9,
+          7,
+          4,
+          27,
+          480
+        ]
+      ]
+    },
+    "proposed": {
+      "records": 2948,
+      "classes": [
+        "donations_and_volunteering",
+        "food_and_medicine",
+        "infrastructure_and_utilities",
+        "other_useful_information",
+        "sympathy_and_support"
+      ],
+      "accuracy": 0.8921302578018996,
+      "macro_f1": 0.889340579623429,
+      "log_loss": 0.2810250494099194,
+      "multiclass_brier": 0.1442357316926024,
+      "classification_report": {
+        "donations_and_volunteering": {
+          "precision": 0.8811188811188811,
+          "recall": 0.8795811518324608,
+          "f1-score": 0.880349344978166,
+          "support": 573.0
+        },
+        "food_and_medicine": {
+          "precision": 0.8657142857142858,
+          "recall": 0.8632478632478633,
+          "f1-score": 0.8644793152639088,
+          "support": 351.0
+        },
+        "infrastructure_and_utilities": {
+          "precision": 0.8994708994708994,
+          "recall": 0.8717948717948718,
+          "f1-score": 0.8854166666666666,
+          "support": 195.0
+        },
+        "other_useful_information": {
+          "precision": 0.8806860551826995,
+          "recall": 0.9070660522273426,
+          "f1-score": 0.893681422625804,
+          "support": 1302.0
+        },
+        "sympathy_and_support": {
+          "precision": 0.9516129032258065,
+          "recall": 0.8956356736242884,
+          "f1-score": 0.9227761485826002,
+          "support": 527.0
+        },
+        "accuracy": 0.8921302578018996,
+        "macro avg": {
+          "precision": 0.8957206049425146,
+          "recall": 0.8834651225453654,
+          "f1-score": 0.889340579623429,
+          "support": 2948.0
+        },
+        "weighted avg": {
+          "precision": 0.8929093970188378,
+          "recall": 0.8921302578018996,
+          "f1-score": 0.8922676074938763,
+          "support": 2948.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          504,
+          7,
+          4,
+          58,
+          0
+        ],
+        [
+          4,
+          303,
+          3,
+          40,
+          1
+        ],
+        [
+          3,
+          1,
+          170,
+          19,
+          2
+        ],
+        [
+          56,
+          34,
+          10,
+          1181,
+          21
+        ],
+        [
+          5,
+          5,
+          2,
+          43,
+          472
+        ]
+      ]
+    },
+    "interpretation": "Training-side calibration diagnostic, not final performance; cross-fitted prediction dependencies remain"
+  }
+}

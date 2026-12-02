@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "status": "deterministic_hypothetical_service_verified_not_integrated_workflow",
+  "tests": {
+    "scenario_tests": 18,
+    "model_service_regression_tests": 29,
+    "total": 47,
+    "scenario_test_seconds": 0.318,
+    "regression_test_seconds": 5.207
+  },
+  "synthetic_examples": 10,
+  "model_inference_in_examples": false,
+  "external_actions_executed": false,
+  "network_requests": 0,
+  "generation_calls": 0,
+  "files_sha256": {
+    "configs/scenarios/action-catalog.v1.json": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+    "src/chainshield/services/scenarios.py": "842941b3d47370e11ea7df88a89c45cf6f1e38fb13c927cb24b6ae3a16a2c397",
+    "src/chainshield/services/__init__.py": "4f8c0b0be35171b9277093ea0d4550449c9ae4f4573227582fbcbe5ca28b6055",
+    "tests/test_scenario_service.py": "30f6414199ab8828af821d8174903ba82a0c1cdf7d8c13e592d0d27be69af5b3",
+    "scripts/run_scenario_examples.py": "7ad648e61dd415a61aeeb7c80065c44c298909a9ab5c9fcfb8d1b97e6b887173",
+    "docs/scenario-service.md": "ed09af63d752cbb6c43b0e650b3cfa9ff42d8dee50bb28ffbe44672a3df49e84"
+  },
+  "output_sha256": {
+    "examples.json": "b0efef64a25b4e6616d60a65224ff102068a62bdce9ca210ac3853c063caf340",
+    "index.html": "a3a500eb6d159160dc29033cfc5c0f14788008860e7f03880c4d78209523f7dd",
+    "model-service-regression.log": "115733f708da515127b539c9b22a939ad2c8ac87d489c0d95a0990d7a46e1da9",
+    "test-run.log": "42f9afecc46586ae86f6cc77b0c731b4e3798f8062fdfb1e6e2ef89544ed0b5c"
+  },
+  "catalog_costs": "MONITOR0;CARRIER_CONFIRMATION250;EXPEDITED_REVIEW500;ALTERNATIVE_QUOTE1000 INR, all synthetic",
+  "checks": {
+    "artifacts/research-v2/closeout/freeze.json": true,
+    "artifacts/research-v2/closeout/final-test-summary.json": true,
+    "configs/knowledge/retrieval.v1.json": true,
+    "configs/knowledge/retrieval.v2.json": true,
+    "artifacts/knowledge/retrieval-v1/release.json": true,
+    "artifacts/knowledge/retrieval-v2/release.json": true,
+    "artifacts/knowledge/evaluation-v2/results.json": true,
+    "artifacts/knowledge/evaluation-v3/results.json": true,
+    "knowledge/evaluation/annotations.v3.json": true,
+    "knowledge/evaluation/protocol.v3.json": true,
+    "profile_freeze_unchanged": true,
+    "reserved_annotations_unchanged": true,
+    "reserved_count": true,
+    "ten_scenario_examples": true,
+    "synthetic_no_execution:zero_budget": true,
+    "synthetic_no_execution:carrier_boundary": true,
+    "synthetic_no_execution:combined_over_budget": true,
+    "synthetic_no_execution:missing_approval": true,
+    "synthetic_no_execution:missing_provider": true,
+    "synthetic_no_execution:all_prerequisites": true,
+    "synthetic_no_execution:separate_date_override": true,
+    "synthetic_no_execution:unverified_evidence_reference": true,
+    "tests:test-run.log:18": true,
+    "tests:model-service-regression.log:29": true,
+    "tests:test-run.log:7": true
+  },
+  "all_checks_passed": true,
+  "limitations": [
+    "Scenario decisions are hypothetical feasibility, not real approvals, route optimization or predicted mitigation effect.",
+    "Model-result snapshots are preserved but not authenticated by this standalone service. Integration must bind genuine shared-service outputs.",
+    "Independent exposure references require a trusted application verifier; a reference supplied by a request alone is not confirmation.",
+    "LangGraph, dashboard and complete end-to-end scenario workflows remain open."
+  ]
+}

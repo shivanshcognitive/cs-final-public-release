@@ -1,0 +1,16 @@
+{
+  "candidate": {
+    "id": "full_lr_0.1",
+    "group": "full",
+    "kind": "logistic_regression",
+    "C": 0.1
+  },
+  "status": "success",
+  "macro_f1": 0.6903573012659854,
+  "balanced_accuracy": 0.7072383064652237,
+  "log_loss": 0.5650132622182872,
+  "dimension": 18,
+  "fit_seconds": 0.7586224999977276,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

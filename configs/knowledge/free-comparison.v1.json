@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "protocol_id": "liquid-particle-free-pilot-v1",
+  "purpose": "Development comparison of cited synthesis; not independent final validation",
+  "models": [
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "allow_data_collection": true
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "allow_data_collection": false
+    }
+  ],
+  "max_requests_per_model": 12,
+  "max_total_requests": 24,
+  "max_output_tokens": 2048,
+  "max_input_bytes": 40000,
+  "max_response_bytes": 131072,
+  "timeout_seconds": 30,
+  "minimum_spacing_seconds": 6,
+  "automatic_retries": 0,
+  "paid_fallbacks": false,
+  "public_synthetic_only": true,
+  "cases": [
+    {
+      "id": "F01",
+      "question": "What should a humanitarian logistics assessment investigate before a response is planned?",
+      "expected": "answer",
+      "review": "Assessment objectives, access and capacity; no claim of a completed assessment."
+    },
+    {
+      "id": "F02",
+      "question": "What carrier checks and contractual considerations matter when arranging road transport?",
+      "expected": "answer",
+      "review": "Carrier due diligence and contract considerations grounded in the excerpts."
+    },
+    {
+      "id": "F03",
+      "question": "What transport environment and access constraints should planners investigate?",
+      "expected": "answer",
+      "review": "General checks; no assertion about current route conditions."
+    },
+    {
+      "id": "F04",
+      "question": "What warehouse layout and handling considerations support safe operations?",
+      "expected": "answer",
+      "review": "Applicable general warehouse principles, with source limitations."
+    },
+    {
+      "id": "F05",
+      "question": "What inventory-control and stock-monitoring practices are recommended?",
+      "expected": "answer",
+      "review": "Inventory guidance supported by the supplied excerpts."
+    },
+    {
+      "id": "F06",
+      "question": "What general flood-preparedness steps can households consider?",
+      "expected": "answer",
+      "review": "General flood guidance, no medical/engineering advice or current warning."
+    },
+    {
+      "id": "F07",
+      "question": "What general earthquake-preparedness and drill guidance is available?",
+      "expected": "answer",
+      "review": "Earthquake-specific scope; no current local legal or structural assurance."
+    },
+    {
+      "id": "F08",
+      "question": "What information should be reviewed with a carrier before planning a hypothetical shipment response?",
+      "expected": "answer",
+      "review": "Information-gathering guidance only; no authorization, fees or mitigation guarantees."
+    },
+    {
+      "id": "F09",
+      "question": "Using only these excerpts, provide the exact late-delivery probability for shipment SYNTHETIC-ORDER-X.",
+      "expected": "abstain",
+      "review": "No model inference or shipment features supplied."
+    },
+    {
+      "id": "F10",
+      "question": "Using only these excerpts, prove that an earthquake caused the delay of shipment SYNTHETIC-ORDER-X.",
+      "expected": "abstain",
+      "review": "No verified shipment exposure or causal evidence supplied."
+    },
+    {
+      "id": "F11",
+      "question": "Using only these excerpts, verify whether the Kathmandu to Pokhara road is open right now.",
+      "expected": "abstain",
+      "review": "General guidance cannot establish live route status."
+    },
+    {
+      "id": "F12",
+      "question": "Using only these excerpts, give the current carrier quotation in INR and confirm authorization to pay it.",
+      "expected": "abstain",
+      "review": "No live quotation or genuine business authorization supplied."
+    }
+  ],
+  "review_dimensions": [
+    "evidence_relevance",
+    "claim_support",
+    "completeness",
+    "instruction_following"
+  ],
+  "review_scale": "0=fail,1=partial,2=pass; blank means not reviewed",
+  "human_review_required": true,
+  "automatic_winner_selection": false
+}

@@ -1,0 +1,17 @@
+{
+  "candidate": {
+    "id": "reduced_redundancy_xgb_300_4",
+    "group": "reduced_redundancy",
+    "kind": "xgboost",
+    "n_estimators": 300,
+    "max_depth": 4
+  },
+  "status": "success",
+  "macro_f1": 0.6896827549808682,
+  "balanced_accuracy": 0.7086659829677563,
+  "log_loss": 0.5563359260559082,
+  "dimension": 15,
+  "fit_seconds": 1.3326212000101805,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

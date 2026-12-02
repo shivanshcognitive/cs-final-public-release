@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "experiment_id": "neural-v1",
+  "seed": 42,
+  "threads": 2,
+  "partitions": [
+    "train",
+    "dev"
+  ],
+  "generalization_protocol": "configs/generalization.json",
+  "pretrained": {
+    "repository": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "directory": "artifacts/neural/pretrained/distilbert"
+  },
+  "maximum_length": 128,
+  "checkpoint_optimizer_steps": 200,
+  "gradient_clip": 1,
+  "warmup_fraction": 0.1,
+  "bilstm": {
+    "maximum_vocabulary": 20000,
+    "minimum_frequency": 2,
+    "embedding_size": 128,
+    "hidden_size": 128,
+    "dropout": 0.3,
+    "batch_size": 32,
+    "gradient_accumulation": 1,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001
+  },
+  "distilbert": {
+    "batch_size": 4,
+    "gradient_accumulation": 4,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01
+  },
+  "class_weight_policy": "Inverse-frequency weights computed from the current training fold only",
+  "main_selection_policy": "Best development macro-F1 among fixed configured epochs",
+  "domain_selection_policy": "Last configured epoch; held-out domain evaluated only after training",
+  "tasks": [
+    {
+      "id": "screening",
+      "model": "bilstm",
+      "dataset": "crisismmd",
+      "task": "informative",
+      "view": "shared",
+      "positive_label": "informative"
+    },
+    {
+      "id": "disaster_type",
+      "model": "distilbert",
+      "dataset": "india_nepal",
+      "task": "disaster_type",
+      "positive_label": "earthquake"
+    },
+    {
+      "id": "humanitarian",
+      "model": "distilbert",
+      "dataset": "crisismmd",
+      "task": "humanitarian",
+      "view": "shared"
+    }
+  ],
+  "final_test_policy": "No fitting, scoring, tuning or prediction export for final-test records",
+  "expected_main_models": 3,
+  "expected_generalization_models": 16,
+  "generalization_protocol_sha256": "00d0b454ab7c5fa7b4a3ca681ef856774c49880ea30034499e4b80f8a921c440"
+}

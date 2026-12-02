@@ -1,0 +1,274 @@
+{
+  "models": {
+    "majority": {
+      "records": 9018,
+      "log_loss": 0.6885718235402193,
+      "brier_score": 0.24771581253136266,
+      "macro_f1": 0.3539188995558103,
+      "roc_auc": 0.5,
+      "calibration": "identity",
+      "calibration_selection": {
+        "method": "chronological calibration-only holdout"
+      },
+      "fit_seconds": 0.41069019999122247,
+      "raw_metrics": {
+        "records": 9018,
+        "log_loss": 0.6885718235402193,
+        "brier_score": 0.24771581253136266,
+        "macro_f1": 0.3539188995558103,
+        "roc_auc": 0.5
+      },
+      "feature_spec": {
+        "categorical_features": [
+          "shipping_mode",
+          "payment_type",
+          "customer_segment",
+          "market",
+          "order_country",
+          "order_region",
+          "order_state"
+        ],
+        "numeric_features": [
+          "item_count",
+          "order_month",
+          "order_weekday",
+          "scheduled_shipping_days",
+          "total_quantity",
+          "order_total",
+          "total_discount",
+          "gross_sales",
+          "category_count",
+          "department_count",
+          "product_count"
+        ],
+        "models": [
+          "majority",
+          "shipping_mode",
+          "logistic_regression",
+          "xgboost"
+        ],
+        "positive_label": 1,
+        "threshold": 0.5,
+        "shipping_mode_smoothing": 10,
+        "logistic": {
+          "C": 1,
+          "max_iter": 1000
+        },
+        "xgboost": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1,
+          "tree_method": "hist",
+          "eval_metric": "logloss"
+        }
+      },
+      "saved_reload_verified": true
+    },
+    "shipping_mode": {
+      "records": 9018,
+      "log_loss": 0.5677868188777982,
+      "brier_score": 0.1957074543721604,
+      "macro_f1": 0.6910658591055074,
+      "roc_auc": 0.7273145077864238,
+      "calibration": "identity",
+      "calibration_selection": {
+        "method": "chronological calibration-only holdout",
+        "raw_log_loss": 0.5698333602365715,
+        "sigmoid_log_loss": 0.5703521737618418
+      },
+      "fit_seconds": 0.061301399997319095,
+      "raw_metrics": {
+        "records": 9018,
+        "log_loss": 0.5677868188777982,
+        "brier_score": 0.1957074543721604,
+        "macro_f1": 0.6910658591055074,
+        "roc_auc": 0.7273145077864238
+      },
+      "feature_spec": {
+        "categorical_features": [
+          "shipping_mode",
+          "payment_type",
+          "customer_segment",
+          "market",
+          "order_country",
+          "order_region",
+          "order_state"
+        ],
+        "numeric_features": [
+          "item_count",
+          "order_month",
+          "order_weekday",
+          "scheduled_shipping_days",
+          "total_quantity",
+          "order_total",
+          "total_discount",
+          "gross_sales",
+          "category_count",
+          "department_count",
+          "product_count"
+        ],
+        "models": [
+          "majority",
+          "shipping_mode",
+          "logistic_regression",
+          "xgboost"
+        ],
+        "positive_label": 1,
+        "threshold": 0.5,
+        "shipping_mode_smoothing": 10,
+        "logistic": {
+          "C": 1,
+          "max_iter": 1000
+        },
+        "xgboost": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1,
+          "tree_method": "hist",
+          "eval_metric": "logloss"
+        }
+      },
+      "saved_reload_verified": true
+    },
+    "shipping_only_lr_0.1": {
+      "records": 9018,
+      "log_loss": 0.5678540576482068,
+      "brier_score": 0.1957118925845837,
+      "macro_f1": 0.6910658591055074,
+      "roc_auc": 0.7273145077864238,
+      "calibration": "identity",
+      "calibration_selection": {
+        "method": "chronological calibration-only holdout",
+        "raw_log_loss": 0.5698118036310821,
+        "sigmoid_log_loss": 0.5703416889560704
+      },
+      "fit_seconds": 0.093487100006314,
+      "raw_metrics": {
+        "records": 9018,
+        "log_loss": 0.5678540576482068,
+        "brier_score": 0.1957118925845837,
+        "macro_f1": 0.6910658591055074,
+        "roc_auc": 0.7273145077864238
+      },
+      "feature_spec": {
+        "categorical_features": [
+          "shipping_mode"
+        ],
+        "numeric_features": [
+          "scheduled_shipping_days"
+        ],
+        "models": [
+          "majority",
+          "shipping_mode",
+          "logistic_regression",
+          "xgboost"
+        ],
+        "positive_label": 1,
+        "threshold": 0.5,
+        "shipping_mode_smoothing": 10,
+        "logistic": {
+          "C": 0.1,
+          "max_iter": 1000
+        },
+        "xgboost": {
+          "n_estimators": 200,
+          "max_depth": 4,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1,
+          "tree_method": "hist",
+          "eval_metric": "logloss"
+        }
+      },
+      "saved_reload_verified": true
+    },
+    "full_xgb_100_3": {
+      "records": 9018,
+      "log_loss": 0.5564464330673218,
+      "brier_score": 0.19350145757198334,
+      "macro_f1": 0.6909762412427658,
+      "roc_auc": 0.7456965935512565,
+      "calibration": "identity",
+      "calibration_selection": {
+        "method": "chronological calibration-only holdout",
+        "raw_log_loss": 0.5565946698188782,
+        "sigmoid_log_loss": 0.5569131374359131
+      },
+      "fit_seconds": 1.8505451999953948,
+      "raw_metrics": {
+        "records": 9018,
+        "log_loss": 0.5564464330673218,
+        "brier_score": 0.19350145757198334,
+        "macro_f1": 0.6909762412427658,
+        "roc_auc": 0.7456965935512565
+      },
+      "feature_spec": {
+        "categorical_features": [
+          "shipping_mode",
+          "payment_type",
+          "customer_segment",
+          "market",
+          "order_country",
+          "order_region",
+          "order_state"
+        ],
+        "numeric_features": [
+          "item_count",
+          "order_month",
+          "order_weekday",
+          "scheduled_shipping_days",
+          "total_quantity",
+          "order_total",
+          "total_discount",
+          "gross_sales",
+          "category_count",
+          "department_count",
+          "product_count"
+        ],
+        "models": [
+          "majority",
+          "shipping_mode",
+          "logistic_regression",
+          "xgboost"
+        ],
+        "positive_label": 1,
+        "threshold": 0.5,
+        "shipping_mode_smoothing": 10,
+        "logistic": {
+          "C": 1,
+          "max_iter": 1000
+        },
+        "xgboost": {
+          "n_estimators": 100,
+          "max_depth": 3,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 1,
+          "tree_method": "hist",
+          "eval_metric": "logloss"
+        }
+      },
+      "saved_reload_verified": true
+    }
+  },
+  "comparison": {
+    "full_minus_shipping_log_loss": -0.011407582773403716,
+    "paired_date_bootstrap_95_percent_interval": [
+      -0.013827656742834885,
+      -0.009296292501832273
+    ],
+    "bootstrap_repetitions": 500,
+    "macro_f1_delta": -8.961786274164218e-05,
+    "decision": "review_required_no_runtime_promotion",
+    "reason": "Compare uncertainty, calibration and feature availability; score variety alone is not predictive value."
+  },
+  "final_test_used": false
+}

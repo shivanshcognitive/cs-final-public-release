@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "freeze_path": "artifacts/research-v2/closeout/freeze.json",
+  "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+  "models": [
+    {
+      "id": "dataco_risk",
+      "dataset": "dataco",
+      "task": "shipment_late_risk",
+      "artifact": "artifacts/research-v2/selected/dataco/shipment_late_risk",
+      "positive_label": 1,
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\dataco\\shipment_late_risk\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\dataco_risk\\calibration.json"
+    },
+    {
+      "id": "india_nepal_relevance",
+      "dataset": "india_nepal",
+      "task": "disaster_relevance",
+      "artifact": "artifacts/baselines/india_nepal/disaster_relevance/tfidf_logistic_regression",
+      "positive_label": "disaster",
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_relevance\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\india_nepal_relevance\\calibration.json"
+    },
+    {
+      "id": "india_nepal_type",
+      "dataset": "india_nepal",
+      "task": "disaster_type",
+      "artifact": "artifacts/baselines/india_nepal/disaster_type/tfidf_logistic_regression",
+      "positive_label": "earthquake",
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_type\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\india_nepal_type\\calibration.json"
+    },
+    {
+      "id": "india_nepal_humanitarian",
+      "dataset": "india_nepal",
+      "task": "humanitarian_information",
+      "artifact": "artifacts/baselines/india_nepal/humanitarian_information/tfidf_logistic_regression",
+      "always_review_labels": [
+        "food_and_medicine"
+      ],
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\humanitarian_information\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\india_nepal_humanitarian\\calibration.json"
+    },
+    {
+      "id": "crisismmd_screening",
+      "dataset": "crisismmd",
+      "task": "informative",
+      "artifact": "artifacts/baselines/crisismmd/informative/tfidf_logistic_regression",
+      "positive_label": "informative",
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\crisismmd\\informative\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\crisismmd_screening\\calibration.json"
+    },
+    {
+      "id": "crisismmd_humanitarian",
+      "dataset": "crisismmd",
+      "task": "humanitarian",
+      "artifact": "artifacts/research-v2/selected/crisismmd/humanitarian",
+      "always_review_labels": [
+        "missing_or_found_people",
+        "vehicle_damage"
+      ],
+      "additional_domain_check": true,
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\crisismmd\\humanitarian\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\crisismmd_humanitarian\\calibration.json"
+    }
+  ],
+  "review_policy": {
+    "confidence_threshold": 0.8,
+    "unknown_domain": "review_required",
+    "unsupported_type": "review_required; do not force flood/earthquake",
+    "screening": "Never hard-drop reports",
+    "incident_truth": "unverified",
+    "shipment_exposure": "unknown unless independently supported or user-supplied/hypothetical explicitly recorded",
+    "decision_policy": "Preserve raw-model class decisions; use calibrated probability of that class for confidence. Any raw/calibrated argmax disagreement requires review."
+  },
+  "execution_environment": "docs/research-v2/training-environment.json",
+  "policy": "Verify frozen file hashes before loading locally trained model artifacts. All operational unknown-domain inputs require review."
+}

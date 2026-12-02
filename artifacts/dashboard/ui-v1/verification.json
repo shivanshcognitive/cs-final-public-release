@@ -1,0 +1,33 @@
+{
+  "tests_run": 410,
+  "failures": 0,
+  "errors": 0,
+  "network_requests_blocked": true,
+  "internal_windows_socket_pairs_allowed": true,
+  "live_calls": 0,
+  "cost_usd": 0,
+  "real_controller_checks": "real-services/summary.json",
+  "real_UI_check": "ui-real-smoke.json",
+  "browser_visual_review_completed": false,
+  "public_hosting_verified": false,
+  "test_harness_findings": [
+    "Initial strict guard blocked Windows event-loop socketpairs; corrected guard permits only socketpair-internal loopback.",
+    "Standalone controller verifier overwrote the outer socket guard; final real UI check therefore ran in an isolated process. No application logic changed for these harness issues."
+  ],
+  "sha256": {
+    "app.py": "4999ccefa1eb37cdea3fc718f4d5307b3347f7cd64d1713cc6a7863a64108f1c",
+    ".streamlit/config.toml": "05a85c3f9db2e88451bebaf70dd1241f266a874cada03200bde31389e32eb016",
+    "configs/deployment/dashboard.v1.json": "384f9fa005518c0a63a8536e9fde4c50657419c66dbc95c79ba4360f84ca9ea5",
+    "src/chainshield/dashboard/controller.py": "95f4f71a66cfcd4c64fbf3d23ff76427a34dd41c5bc8ba1bdf0e9f92a4c22163",
+    "src/chainshield/dashboard/app.py": "82af1e4a97b4109377c4bc23aa0ea27ca3f530b09421037172c4991507b4e81c",
+    "tests/test_dashboard.py": "367ff2161a6e39d4e1bccb82cf59ab18fd1376c61ca79e317173013e4125ed96",
+    "scripts/verify_dashboard.py": "dfffb64d84c5c90640f3d946cf5e915ba4695d39db07417ced657e90f648a76f"
+  },
+  "local_server_check": "server-smoke.json",
+  "readme_preservation": {
+    "original_bytes": 3279,
+    "original_sha256": "8f0a08a357dd976819a26384cf7efb4f6985ccf10165906396b8fca5e79b61f9",
+    "original_prefix_preserved": true
+  },
+  "launch_guide": "docs/dashboard/local-review-v1.html"
+}

@@ -1,0 +1,58 @@
+{
+  "tests_run": 461,
+  "failures": 0,
+  "errors": 0,
+  "test_seconds": 73.58,
+  "network_requests_blocked_during_tests": true,
+  "internal_windows_socket_pairs_allowed": true,
+  "live_provider_calls": 0,
+  "new_dependencies": 0,
+  "classifier_training": false,
+  "cost_usd": 0,
+  "real_UI_journey": {
+    "orders_scored": 24,
+    "signals_analyzed": 8,
+    "model_review_orders": 19,
+    "failed_order_calls": 0,
+    "incident_reviews": 6,
+    "workflow_nodes": 6,
+    "selected_order": "CS-DEMO-1001",
+    "linked_signals": [
+      "SIG-01",
+      "SIG-02"
+    ],
+    "association": "hypothetical",
+    "initial_plan_rejected": true,
+    "revised_plan_eligible": true,
+    "review_stage": "Awaiting information",
+    "all_portfolio_estimates_unchanged": true,
+    "unsupported_hurricane_type_not_forced": true,
+    "no_operations_executed": true,
+    "browser_visual_review_completed": false
+  },
+  "server_check": "server-smoke.json",
+  "browser_visual_review_completed": false,
+  "public_hosting_verified": false,
+  "findings_corrected": [
+    "Manifest binding corrected from in-memory LF text to verified saved Windows bytes; integrity guard preserved.",
+    "Pure dropdown label map and realistic checkbox rerun sequence.",
+    "Real-service check exposed invalid scenario original fields; V3 adapter corrected to order locator and saved prediction snapshot, with a real ScenarioService regression.",
+    "Initial HTTP readiness timeout retained; bounded startup polling now handles transient connection timeouts."
+  ],
+  "sha256": {
+    "app_v3.py": "239d6621426fc7f85b9e4eb8a225e083baa42788131aef0e6968a219642fbeec",
+    "configs/deployment/dashboard.v3.json": "7aa3ec855d032a118d8311a42b2f7292efc8254a988ffd355ccdf207bb3d7bd4",
+    "configs/demo/operations.v1.json": "d2389bf6db12cd33966d85711722f8656ce242b18f2ae7013a0f6ca74dbfe921",
+    "src/chainshield/dashboard/v3/operations.py": "2920121f98b6496ddc4b863287b58bae1f068b077bb8484416699d065d46bf6a",
+    "src/chainshield/dashboard/v3/app.py": "dae65adf934954a32b25d0a43da44240915767d6d7276c8f32c5ca7b2bae0ffa",
+    "src/chainshield/dashboard/v3/theme.css": "08741ab144705721abaaa816d90c90c8220a869d252e13a8ca62f502698d0af0",
+    "tests/test_dashboard_v3.py": "c7d8090f6dd0d8b7d1e41b3b0bb450bf6e995ea353df36afb0240fcc26df76ab"
+  },
+  "versions_1_2_and_live_service_bindings_preserved": true,
+  "readme_preservation": {
+    "original_bytes": 5321,
+    "original_sha256": "0f8024ba2e8f2b0bb319b43967f275ba627809ec78959ed4c13589aef73cdc1b",
+    "original_prefix_preserved": true
+  },
+  "guide": "docs/dashboard/operations-v3.html"
+}

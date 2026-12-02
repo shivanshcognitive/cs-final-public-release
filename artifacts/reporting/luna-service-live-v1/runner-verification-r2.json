@@ -1,0 +1,12 @@
+{
+  "tests_run": 25,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 10.018,
+  "live_requests": 0,
+  "network_blocked": true,
+  "cost_usd": 0,
+  "mock_real_upstream_evidence": "mock-r2/summary.json",
+  "live_run_pending": true,
+  "correction": "Runner snapshot comparator now compares JSON-normalized service responses; tuple/list mismatch in original mock preserved for audit. Regression fixture now includes tuple fields."
+}

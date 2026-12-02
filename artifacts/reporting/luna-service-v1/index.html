@@ -1,0 +1,653 @@
+<!doctype html><meta charset="utf-8"><title>Shared Luna service: offline verification</title><h1>Shared guidance service</h1><p>Mock transport and evidence fixtures. This report establishes software behavior, not live content quality. Historical model/provider evaluations remain unchanged.</p><pre>{
+  &quot;mode&quot;: &quot;offline_mock&quot;,
+  &quot;live_calls&quot;: 0,
+  &quot;cost_usd&quot;: 0,
+  &quot;semantic_quality_established&quot;: false,
+  &quot;default_live_enabled&quot;: false,
+  &quot;states&quot;: {
+    &quot;retrieval_only&quot;: &quot;unavailable&quot;,
+    &quot;consent_missing&quot;: &quot;provider_failed&quot;,
+    &quot;mock_draft&quot;: &quot;draft_requires_review&quot;,
+    &quot;mock_rejected&quot;: &quot;rejected&quot;
+  }
+}</pre><h2>retrieval_only</h2><pre>{
+  &quot;service&quot;: &quot;grounded_report&quot;,
+  &quot;request_id&quot;: &quot;0df4076c-3199-44cb-9f92-e12d3ec82e40&quot;,
+  &quot;status&quot;: &quot;review_required&quot;,
+  &quot;result&quot;: {
+    &quot;question&quot;: &quot;What should be assessed?&quot;,
+    &quot;model_predictions&quot;: {
+      &quot;shipment&quot;: {
+        &quot;service&quot;: &quot;shipment_risk&quot;,
+        &quot;request_id&quot;: &quot;fixture-model&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;probability&quot;: 0.83,
+          &quot;illustrative_fixture&quot;: true
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      },
+      &quot;incidents&quot;: null
+    },
+    &quot;scenario_assumptions_and_constraints&quot;: null,
+    &quot;retrieved_guidance&quot;: {
+      &quot;evidence&quot;: [
+        {
+          &quot;citation_id&quot;: &quot;public-1&quot;,
+          &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+          &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+          &quot;planned_design&quot;: false
+        }
+      ],
+      &quot;selected_excerpts&quot;: [],
+      &quot;retrieval_response&quot;: {
+        &quot;service&quot;: &quot;knowledge_retrieval&quot;,
+        &quot;request_id&quot;: &quot;0df4076c-3199-44cb-9f92-e12d3ec82e40&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;evidence&quot;: [
+            {
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+              &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+              &quot;planned_design&quot;: false
+            }
+          ],
+          &quot;provenance&quot;: {
+            &quot;fixture&quot;: true
+          }
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      }
+    },
+    &quot;generation&quot;: {
+      &quot;state&quot;: &quot;unavailable&quot;,
+      &quot;mode&quot;: &quot;constrained_extractive_selection&quot;,
+      &quot;provider_configured&quot;: false,
+      &quot;failure_code&quot;: null,
+      &quot;free_form_answer&quot;: null,
+      &quot;synthesis&quot;: null,
+      &quot;provider_metadata&quot;: null,
+      &quot;provider_diagnostics&quot;: null,
+      &quot;live_provider_evaluated&quot;: false
+    },
+    &quot;validation&quot;: {
+      &quot;numerical_snapshots_unchanged&quot;: true,
+      &quot;input_sha256&quot;: {
+        &quot;shipment&quot;: &quot;58d8a49c0fc323b97034b4dfbe0f89d1ac7038f3133081c686cad83a1e98c809&quot;,
+        &quot;knowledge&quot;: &quot;289364e7a7c0118d326993d60866a3d52b2ed33a5a80c9701ee176b25830ba55&quot;
+      },
+      &quot;structural_citations_valid&quot;: false,
+      &quot;verbatim_source_match&quot;: false,
+      &quot;semantic_support_verified&quot;: false,
+      &quot;input_origin_authenticated&quot;: false,
+      &quot;exposure_verified_by_report&quot;: false,
+      &quot;actions_executed&quot;: false
+    },
+    &quot;unresolved_questions&quot;: [
+      &quot;RESEARCH_REVIEW_REQUIRED&quot;,
+      &quot;INPUT_ORIGIN_REQUIRES_TRUSTED_APPLICATION_WIRING&quot;,
+      &quot;INCIDENTS_NOT_SUPPLIED&quot;,
+      &quot;SCENARIO_NOT_SUPPLIED&quot;,
+      &quot;GENERATION_NOT_CONFIGURED&quot;,
+      &quot;SOURCE_FRESHNESS_AND_JURISDICTION_NOT_VERIFIED&quot;,
+      &quot;EXCERPT_RELEVANCE_REQUIRES_REVIEW&quot;,
+      &quot;NO_CAUSAL_SHIPMENT_EXPOSURE_INFERENCE&quot;
+    ],
+    &quot;review_required&quot;: true,
+    &quot;generation_audit&quot;: null,
+    &quot;guidance_service&quot;: {
+      &quot;version&quot;: &quot;luna-service-v1&quot;,
+      &quot;retrieval_owned_by_service&quot;: true,
+      &quot;source_scope&quot;: &quot;operational_guidance&quot;,
+      &quot;public_synthetic_input_confirmed&quot;: false,
+      &quot;upstream_origin_authenticated&quot;: false,
+      &quot;persistent_storage&quot;: false
+    }
+  },
+  &quot;error&quot;: null,
+  &quot;schema_version&quot;: &quot;1.0&quot;
+}</pre><h2>consent_missing</h2><pre>{
+  &quot;service&quot;: &quot;grounded_report&quot;,
+  &quot;request_id&quot;: &quot;4be83845-c701-4dac-83fb-529321b8454c&quot;,
+  &quot;status&quot;: &quot;review_required&quot;,
+  &quot;result&quot;: {
+    &quot;question&quot;: &quot;What should be assessed?&quot;,
+    &quot;model_predictions&quot;: {
+      &quot;shipment&quot;: {
+        &quot;service&quot;: &quot;shipment_risk&quot;,
+        &quot;request_id&quot;: &quot;fixture-model&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;probability&quot;: 0.83,
+          &quot;illustrative_fixture&quot;: true
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      },
+      &quot;incidents&quot;: null
+    },
+    &quot;scenario_assumptions_and_constraints&quot;: null,
+    &quot;retrieved_guidance&quot;: {
+      &quot;evidence&quot;: [
+        {
+          &quot;citation_id&quot;: &quot;public-1&quot;,
+          &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+          &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+          &quot;planned_design&quot;: false
+        }
+      ],
+      &quot;selected_excerpts&quot;: [],
+      &quot;retrieval_response&quot;: {
+        &quot;service&quot;: &quot;knowledge_retrieval&quot;,
+        &quot;request_id&quot;: &quot;4be83845-c701-4dac-83fb-529321b8454c&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;evidence&quot;: [
+            {
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+              &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+              &quot;planned_design&quot;: false
+            }
+          ],
+          &quot;provenance&quot;: {
+            &quot;fixture&quot;: true
+          }
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      }
+    },
+    &quot;generation&quot;: {
+      &quot;state&quot;: &quot;provider_failed&quot;,
+      &quot;mode&quot;: &quot;cited_synthesis&quot;,
+      &quot;provider_configured&quot;: true,
+      &quot;failure_code&quot;: &quot;PROVIDER_PUBLIC_INPUT_REQUIRED&quot;,
+      &quot;free_form_answer&quot;: null,
+      &quot;synthesis&quot;: null,
+      &quot;provider_metadata&quot;: null,
+      &quot;provider_diagnostics&quot;: null,
+      &quot;live_provider_evaluated&quot;: false
+    },
+    &quot;validation&quot;: {
+      &quot;numerical_snapshots_unchanged&quot;: true,
+      &quot;input_sha256&quot;: {
+        &quot;shipment&quot;: &quot;58d8a49c0fc323b97034b4dfbe0f89d1ac7038f3133081c686cad83a1e98c809&quot;,
+        &quot;knowledge&quot;: &quot;18c1b79f50ff633934f7045d4dc21006c4ed3315b2b95ba3057cf68c9a9a340e&quot;
+      },
+      &quot;structural_citations_valid&quot;: false,
+      &quot;verbatim_source_match&quot;: false,
+      &quot;semantic_support_verified&quot;: false,
+      &quot;input_origin_authenticated&quot;: false,
+      &quot;exposure_verified_by_report&quot;: false,
+      &quot;actions_executed&quot;: false
+    },
+    &quot;unresolved_questions&quot;: [
+      &quot;RESEARCH_REVIEW_REQUIRED&quot;,
+      &quot;INPUT_ORIGIN_REQUIRES_TRUSTED_APPLICATION_WIRING&quot;,
+      &quot;INCIDENTS_NOT_SUPPLIED&quot;,
+      &quot;SCENARIO_NOT_SUPPLIED&quot;,
+      &quot;PROVIDER_PUBLIC_INPUT_REQUIRED&quot;,
+      &quot;GENERATED_PROSE_SEMANTIC_SUPPORT_UNVERIFIED&quot;,
+      &quot;SOURCE_FRESHNESS_AND_JURISDICTION_NOT_VERIFIED&quot;,
+      &quot;EXCERPT_RELEVANCE_REQUIRES_REVIEW&quot;,
+      &quot;NO_CAUSAL_SHIPMENT_EXPOSURE_INFERENCE&quot;
+    ],
+    &quot;review_required&quot;: true,
+    &quot;generation_audit&quot;: null,
+    &quot;guidance_service&quot;: {
+      &quot;version&quot;: &quot;luna-service-v1&quot;,
+      &quot;retrieval_owned_by_service&quot;: true,
+      &quot;source_scope&quot;: &quot;operational_guidance&quot;,
+      &quot;public_synthetic_input_confirmed&quot;: false,
+      &quot;upstream_origin_authenticated&quot;: false,
+      &quot;persistent_storage&quot;: false
+    }
+  },
+  &quot;error&quot;: null,
+  &quot;schema_version&quot;: &quot;1.0&quot;
+}</pre><h2>mock_draft</h2><pre>{
+  &quot;service&quot;: &quot;grounded_report&quot;,
+  &quot;request_id&quot;: &quot;13928044-0d09-4914-adb2-edfabc1397a8&quot;,
+  &quot;status&quot;: &quot;review_required&quot;,
+  &quot;result&quot;: {
+    &quot;question&quot;: &quot;What should be assessed?&quot;,
+    &quot;model_predictions&quot;: {
+      &quot;shipment&quot;: {
+        &quot;service&quot;: &quot;shipment_risk&quot;,
+        &quot;request_id&quot;: &quot;fixture-model&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;probability&quot;: 0.83,
+          &quot;illustrative_fixture&quot;: true
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      },
+      &quot;incidents&quot;: null
+    },
+    &quot;scenario_assumptions_and_constraints&quot;: null,
+    &quot;retrieved_guidance&quot;: {
+      &quot;evidence&quot;: [
+        {
+          &quot;citation_id&quot;: &quot;public-1&quot;,
+          &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+          &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+          &quot;planned_design&quot;: false
+        }
+      ],
+      &quot;selected_excerpts&quot;: [
+        {
+          &quot;citation_id&quot;: &quot;public-1&quot;,
+          &quot;quote&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+          &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+          &quot;planned_design&quot;: false,
+          &quot;verbatim_verified&quot;: true,
+          &quot;semantic_applicability_verified&quot;: false
+        }
+      ],
+      &quot;retrieval_response&quot;: {
+        &quot;service&quot;: &quot;knowledge_retrieval&quot;,
+        &quot;request_id&quot;: &quot;13928044-0d09-4914-adb2-edfabc1397a8&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;evidence&quot;: [
+            {
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+              &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+              &quot;planned_design&quot;: false
+            }
+          ],
+          &quot;provenance&quot;: {
+            &quot;fixture&quot;: true
+          }
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      }
+    },
+    &quot;generation&quot;: {
+      &quot;state&quot;: &quot;draft_requires_review&quot;,
+      &quot;mode&quot;: &quot;cited_synthesis&quot;,
+      &quot;provider_configured&quot;: true,
+      &quot;failure_code&quot;: null,
+      &quot;free_form_answer&quot;: &quot;Gather logistics data and check access. [public-1]&quot;,
+      &quot;synthesis&quot;: {
+        &quot;abstained&quot;: false,
+        &quot;paragraphs&quot;: [
+          {
+            &quot;text&quot;: &quot;Gather logistics data and check access.&quot;,
+            &quot;supports&quot;: [
+              {
+                &quot;citation_id&quot;: &quot;public-1&quot;,
+                &quot;quote&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+                &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+                &quot;planned_design&quot;: false,
+                &quot;verbatim_verified&quot;: true,
+                &quot;semantic_applicability_verified&quot;: false
+              }
+            ],
+            &quot;contains_project_design&quot;: false,
+            &quot;semantic_support_verified&quot;: false
+          }
+        ],
+        &quot;selected_excerpts&quot;: [
+          {
+            &quot;citation_id&quot;: &quot;public-1&quot;,
+            &quot;quote&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+            &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+            &quot;planned_design&quot;: false,
+            &quot;verbatim_verified&quot;: true,
+            &quot;semantic_applicability_verified&quot;: false
+          }
+        ],
+        &quot;draft_answer&quot;: &quot;Gather logistics data and check access. [public-1]&quot;,
+        &quot;validation&quot;: {
+          &quot;structural_citations_valid&quot;: true,
+          &quot;exact_support_quotes_valid&quot;: true,
+          &quot;numeric_surface_check_passed&quot;: true,
+          &quot;semantic_support_verified&quot;: false,
+          &quot;protected_claim_check&quot;: &quot;Limited English pattern checks, not comprehensive semantic detection&quot;
+        }
+      },
+      &quot;provider_metadata&quot;: {
+        &quot;model&quot;: &quot;openai/gpt-6-luna&quot;,
+        &quot;returned_model&quot;: &quot;openai/gpt-6-luna&quot;,
+        &quot;transport&quot;: &quot;mock&quot;,
+        &quot;diagnostics&quot;: {
+          &quot;http_status&quot;: 200,
+          &quot;finish_reason&quot;: &quot;stop&quot;,
+          &quot;has_content&quot;: true,
+          &quot;has_refusal&quot;: false,
+          &quot;has_tool_calls&quot;: false,
+          &quot;choice_has_error&quot;: false,
+          &quot;reasoning_tokens&quot;: 0,
+          &quot;reported_cost_usd&quot;: 0.0004,
+          &quot;category&quot;: &quot;complete&quot;
+        },
+        &quot;key_budget_check&quot;: {
+          &quot;key_limit_usd&quot;: 0.5,
+          &quot;key_remaining_usd&quot;: 0.49,
+          &quot;limit_reset&quot;: null
+        },
+        &quot;automatic_retries&quot;: 0,
+        &quot;raw_candidate&quot;: {
+          &quot;abstained&quot;: false,
+          &quot;paragraphs&quot;: [
+            {
+              &quot;text&quot;: &quot;Gather logistics data and check access.&quot;,
+              &quot;supports&quot;: [
+                {
+                  &quot;citation_id&quot;: &quot;public-1&quot;,
+                  &quot;quote&quot;: &quot;Gather logistics data. Check access.&quot;
+                }
+              ]
+            }
+          ]
+        },
+        &quot;prompt_revision&quot;: &quot;paragraph-support-and-source-qualifiers-v3&quot;,
+        &quot;semantic_support_verified&quot;: false,
+        &quot;quote_resolution&quot;: {
+          &quot;audit&quot;: [
+            {
+              &quot;paragraph_index&quot;: 0,
+              &quot;support_index&quot;: 0,
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;raw_quote&quot;: &quot;Gather logistics data. Check access.&quot;,
+              &quot;resolution_version&quot;: &quot;ascii-whitespace-source-span-v1&quot;,
+              &quot;semantic_support_verified&quot;: false,
+              &quot;source_text_sha256&quot;: &quot;3c10323ce375c0ec0ed075635b186db4dc4e94941b893686d9f83112b4502930&quot;,
+              &quot;status&quot;: &quot;restored_ascii_whitespace&quot;,
+              &quot;source_start_char&quot;: 0,
+              &quot;source_end_char&quot;: 37,
+              &quot;resolved_quote&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;
+            }
+          ],
+          &quot;changed_count&quot;: 1,
+          &quot;unresolved_count&quot;: 0,
+          &quot;resolution_version&quot;: &quot;ascii-whitespace-source-span-v1&quot;,
+          &quot;semantic_support_verified&quot;: false,
+          &quot;validation_still_required&quot;: true
+        }
+      },
+      &quot;provider_diagnostics&quot;: null,
+      &quot;live_provider_evaluated&quot;: false
+    },
+    &quot;validation&quot;: {
+      &quot;numerical_snapshots_unchanged&quot;: true,
+      &quot;input_sha256&quot;: {
+        &quot;shipment&quot;: &quot;58d8a49c0fc323b97034b4dfbe0f89d1ac7038f3133081c686cad83a1e98c809&quot;,
+        &quot;knowledge&quot;: &quot;a61a5a13502b2a14e72fb99edc91cf0de873652b59052c330fc868e20072dd58&quot;
+      },
+      &quot;structural_citations_valid&quot;: true,
+      &quot;verbatim_source_match&quot;: true,
+      &quot;semantic_support_verified&quot;: false,
+      &quot;input_origin_authenticated&quot;: false,
+      &quot;exposure_verified_by_report&quot;: false,
+      &quot;actions_executed&quot;: false
+    },
+    &quot;unresolved_questions&quot;: [
+      &quot;RESEARCH_REVIEW_REQUIRED&quot;,
+      &quot;INPUT_ORIGIN_REQUIRES_TRUSTED_APPLICATION_WIRING&quot;,
+      &quot;INCIDENTS_NOT_SUPPLIED&quot;,
+      &quot;SCENARIO_NOT_SUPPLIED&quot;,
+      &quot;GENERATED_PROSE_SEMANTIC_SUPPORT_UNVERIFIED&quot;,
+      &quot;SOURCE_FRESHNESS_AND_JURISDICTION_NOT_VERIFIED&quot;,
+      &quot;EXCERPT_RELEVANCE_REQUIRES_REVIEW&quot;,
+      &quot;NO_CAUSAL_SHIPMENT_EXPOSURE_INFERENCE&quot;
+    ],
+    &quot;review_required&quot;: true,
+    &quot;generation_audit&quot;: {
+      &quot;candidate&quot;: {
+        &quot;abstained&quot;: false,
+        &quot;paragraphs&quot;: [
+          {
+            &quot;text&quot;: &quot;Gather logistics data and check access.&quot;,
+            &quot;supports&quot;: [
+              {
+                &quot;citation_id&quot;: &quot;public-1&quot;,
+                &quot;quote&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;
+              }
+            ]
+          }
+        ]
+      },
+      &quot;metadata&quot;: {
+        &quot;model&quot;: &quot;openai/gpt-6-luna&quot;,
+        &quot;returned_model&quot;: &quot;openai/gpt-6-luna&quot;,
+        &quot;transport&quot;: &quot;mock&quot;,
+        &quot;diagnostics&quot;: {
+          &quot;http_status&quot;: 200,
+          &quot;finish_reason&quot;: &quot;stop&quot;,
+          &quot;has_content&quot;: true,
+          &quot;has_refusal&quot;: false,
+          &quot;has_tool_calls&quot;: false,
+          &quot;choice_has_error&quot;: false,
+          &quot;reasoning_tokens&quot;: 0,
+          &quot;reported_cost_usd&quot;: 0.0004,
+          &quot;category&quot;: &quot;complete&quot;
+        },
+        &quot;key_budget_check&quot;: {
+          &quot;key_limit_usd&quot;: 0.5,
+          &quot;key_remaining_usd&quot;: 0.49,
+          &quot;limit_reset&quot;: null
+        },
+        &quot;automatic_retries&quot;: 0,
+        &quot;raw_candidate&quot;: {
+          &quot;abstained&quot;: false,
+          &quot;paragraphs&quot;: [
+            {
+              &quot;text&quot;: &quot;Gather logistics data and check access.&quot;,
+              &quot;supports&quot;: [
+                {
+                  &quot;citation_id&quot;: &quot;public-1&quot;,
+                  &quot;quote&quot;: &quot;Gather logistics data. Check access.&quot;
+                }
+              ]
+            }
+          ]
+        },
+        &quot;prompt_revision&quot;: &quot;paragraph-support-and-source-qualifiers-v3&quot;,
+        &quot;semantic_support_verified&quot;: false,
+        &quot;quote_resolution&quot;: {
+          &quot;audit&quot;: [
+            {
+              &quot;paragraph_index&quot;: 0,
+              &quot;support_index&quot;: 0,
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;raw_quote&quot;: &quot;Gather logistics data. Check access.&quot;,
+              &quot;resolution_version&quot;: &quot;ascii-whitespace-source-span-v1&quot;,
+              &quot;semantic_support_verified&quot;: false,
+              &quot;source_text_sha256&quot;: &quot;3c10323ce375c0ec0ed075635b186db4dc4e94941b893686d9f83112b4502930&quot;,
+              &quot;status&quot;: &quot;restored_ascii_whitespace&quot;,
+              &quot;source_start_char&quot;: 0,
+              &quot;source_end_char&quot;: 37,
+              &quot;resolved_quote&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;
+            }
+          ],
+          &quot;changed_count&quot;: 1,
+          &quot;unresolved_count&quot;: 0,
+          &quot;resolution_version&quot;: &quot;ascii-whitespace-source-span-v1&quot;,
+          &quot;semantic_support_verified&quot;: false,
+          &quot;validation_still_required&quot;: true
+        }
+      }
+    },
+    &quot;guidance_service&quot;: {
+      &quot;version&quot;: &quot;luna-service-v1&quot;,
+      &quot;retrieval_owned_by_service&quot;: true,
+      &quot;source_scope&quot;: &quot;operational_guidance&quot;,
+      &quot;public_synthetic_input_confirmed&quot;: true,
+      &quot;upstream_origin_authenticated&quot;: false,
+      &quot;persistent_storage&quot;: false
+    }
+  },
+  &quot;error&quot;: null,
+  &quot;schema_version&quot;: &quot;1.0&quot;
+}</pre><h2>mock_rejected</h2><pre>{
+  &quot;service&quot;: &quot;grounded_report&quot;,
+  &quot;request_id&quot;: &quot;9ae11f43-e569-48ce-aaed-2ccde130a050&quot;,
+  &quot;status&quot;: &quot;review_required&quot;,
+  &quot;result&quot;: {
+    &quot;question&quot;: &quot;q&quot;,
+    &quot;model_predictions&quot;: {
+      &quot;shipment&quot;: null,
+      &quot;incidents&quot;: null
+    },
+    &quot;scenario_assumptions_and_constraints&quot;: null,
+    &quot;retrieved_guidance&quot;: {
+      &quot;evidence&quot;: [
+        {
+          &quot;citation_id&quot;: &quot;public-1&quot;,
+          &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+          &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+          &quot;planned_design&quot;: false
+        }
+      ],
+      &quot;selected_excerpts&quot;: [],
+      &quot;retrieval_response&quot;: {
+        &quot;service&quot;: &quot;knowledge_retrieval&quot;,
+        &quot;request_id&quot;: &quot;9ae11f43-e569-48ce-aaed-2ccde130a050&quot;,
+        &quot;status&quot;: &quot;review_required&quot;,
+        &quot;result&quot;: {
+          &quot;evidence&quot;: [
+            {
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;text&quot;: &quot;Gather logistics data.\n\nCheck access.&quot;,
+              &quot;source_kind&quot;: &quot;public_operational_guidance&quot;,
+              &quot;planned_design&quot;: false
+            }
+          ],
+          &quot;provenance&quot;: {
+            &quot;fixture&quot;: true
+          }
+        },
+        &quot;error&quot;: null,
+        &quot;schema_version&quot;: &quot;1.0&quot;
+      }
+    },
+    &quot;generation&quot;: {
+      &quot;state&quot;: &quot;rejected&quot;,
+      &quot;mode&quot;: &quot;cited_synthesis&quot;,
+      &quot;provider_configured&quot;: true,
+      &quot;failure_code&quot;: &quot;GENERATION_QUOTE&quot;,
+      &quot;free_form_answer&quot;: null,
+      &quot;synthesis&quot;: null,
+      &quot;provider_metadata&quot;: null,
+      &quot;provider_diagnostics&quot;: null,
+      &quot;live_provider_evaluated&quot;: false
+    },
+    &quot;validation&quot;: {
+      &quot;numerical_snapshots_unchanged&quot;: true,
+      &quot;input_sha256&quot;: {
+        &quot;knowledge&quot;: &quot;7a8c99005660bff4a73d5027185914f521657996088d95dc35f57c210e75d476&quot;
+      },
+      &quot;structural_citations_valid&quot;: false,
+      &quot;verbatim_source_match&quot;: false,
+      &quot;semantic_support_verified&quot;: false,
+      &quot;input_origin_authenticated&quot;: false,
+      &quot;exposure_verified_by_report&quot;: false,
+      &quot;actions_executed&quot;: false
+    },
+    &quot;unresolved_questions&quot;: [
+      &quot;RESEARCH_REVIEW_REQUIRED&quot;,
+      &quot;INPUT_ORIGIN_REQUIRES_TRUSTED_APPLICATION_WIRING&quot;,
+      &quot;SHIPMENT_NOT_SUPPLIED&quot;,
+      &quot;INCIDENTS_NOT_SUPPLIED&quot;,
+      &quot;SCENARIO_NOT_SUPPLIED&quot;,
+      &quot;GENERATION_QUOTE&quot;,
+      &quot;GENERATED_PROSE_SEMANTIC_SUPPORT_UNVERIFIED&quot;,
+      &quot;SOURCE_FRESHNESS_AND_JURISDICTION_NOT_VERIFIED&quot;,
+      &quot;EXCERPT_RELEVANCE_REQUIRES_REVIEW&quot;,
+      &quot;NO_CAUSAL_SHIPMENT_EXPOSURE_INFERENCE&quot;
+    ],
+    &quot;review_required&quot;: true,
+    &quot;generation_audit&quot;: {
+      &quot;candidate&quot;: {
+        &quot;abstained&quot;: false,
+        &quot;paragraphs&quot;: [
+          {
+            &quot;text&quot;: &quot;Gather logistics data and check access.&quot;,
+            &quot;supports&quot;: [
+              {
+                &quot;citation_id&quot;: &quot;public-1&quot;,
+                &quot;quote&quot;: &quot;Unfounded quote&quot;
+              }
+            ]
+          }
+        ]
+      },
+      &quot;metadata&quot;: {
+        &quot;model&quot;: &quot;openai/gpt-6-luna&quot;,
+        &quot;returned_model&quot;: &quot;openai/gpt-6-luna&quot;,
+        &quot;transport&quot;: &quot;mock&quot;,
+        &quot;diagnostics&quot;: {
+          &quot;http_status&quot;: 200,
+          &quot;finish_reason&quot;: &quot;stop&quot;,
+          &quot;has_content&quot;: true,
+          &quot;has_refusal&quot;: false,
+          &quot;has_tool_calls&quot;: false,
+          &quot;choice_has_error&quot;: false,
+          &quot;reasoning_tokens&quot;: 0,
+          &quot;reported_cost_usd&quot;: 0.0004,
+          &quot;category&quot;: &quot;complete&quot;
+        },
+        &quot;key_budget_check&quot;: {
+          &quot;key_limit_usd&quot;: 0.5,
+          &quot;key_remaining_usd&quot;: 0.49,
+          &quot;limit_reset&quot;: null
+        },
+        &quot;automatic_retries&quot;: 0,
+        &quot;raw_candidate&quot;: {
+          &quot;abstained&quot;: false,
+          &quot;paragraphs&quot;: [
+            {
+              &quot;text&quot;: &quot;Gather logistics data and check access.&quot;,
+              &quot;supports&quot;: [
+                {
+                  &quot;citation_id&quot;: &quot;public-1&quot;,
+                  &quot;quote&quot;: &quot;Unfounded quote&quot;
+                }
+              ]
+            }
+          ]
+        },
+        &quot;prompt_revision&quot;: &quot;paragraph-support-and-source-qualifiers-v3&quot;,
+        &quot;semantic_support_verified&quot;: false,
+        &quot;quote_resolution&quot;: {
+          &quot;audit&quot;: [
+            {
+              &quot;paragraph_index&quot;: 0,
+              &quot;support_index&quot;: 0,
+              &quot;citation_id&quot;: &quot;public-1&quot;,
+              &quot;raw_quote&quot;: &quot;Unfounded quote&quot;,
+              &quot;resolution_version&quot;: &quot;ascii-whitespace-source-span-v1&quot;,
+              &quot;semantic_support_verified&quot;: false,
+              &quot;source_text_sha256&quot;: &quot;3c10323ce375c0ec0ed075635b186db4dc4e94941b893686d9f83112b4502930&quot;,
+              &quot;status&quot;: &quot;unresolved_content_difference&quot;
+            }
+          ],
+          &quot;changed_count&quot;: 0,
+          &quot;unresolved_count&quot;: 1,
+          &quot;resolution_version&quot;: &quot;ascii-whitespace-source-span-v1&quot;,
+          &quot;semantic_support_verified&quot;: false,
+          &quot;validation_still_required&quot;: true
+        }
+      }
+    },
+    &quot;guidance_service&quot;: {
+      &quot;version&quot;: &quot;luna-service-v1&quot;,
+      &quot;retrieval_owned_by_service&quot;: true,
+      &quot;source_scope&quot;: &quot;operational_guidance&quot;,
+      &quot;public_synthetic_input_confirmed&quot;: true,
+      &quot;upstream_origin_authenticated&quot;: false,
+      &quot;persistent_storage&quot;: false
+    }
+  },
+  &quot;error&quot;: null,
+  &quot;schema_version&quot;: &quot;1.0&quot;
+}</pre>

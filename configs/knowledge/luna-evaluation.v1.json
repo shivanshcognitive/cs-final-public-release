@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "model": "openai/gpt-6-luna",
+  "source_prepared": "artifacts/reporting/free-comparison-v1/prepared.json",
+  "source_sha256": "85473fc1b8044417e06e2c728f3359bf1377222eec3b2bbdef6d781368158b3e",
+  "max_requests": 12,
+  "max_output_tokens": 2048,
+  "timeout_seconds": 60,
+  "automatic_retries": 0,
+  "minimum_spacing_seconds": 6,
+  "reasoning_enabled": false,
+  "allow_data_collection": false,
+  "public_synthetic_only": true,
+  "paid_fallbacks": false,
+  "budget_usd": 0.5,
+  "per_request_reservation_usd": 0.01,
+  "reasoning_effort": "none",
+  "provider_only": [
+    "openai"
+  ],
+  "max_price_per_million": {
+    "prompt": 0.1,
+    "completion": 0.5,
+    "request": 0
+  },
+  "stop_on_provider_failure": true,
+  "continue_after_validation_rejection": true
+}

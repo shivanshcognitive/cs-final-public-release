@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "mode": "explicit_hybrid_retrieval_repair",
+  "release_config": "configs/knowledge/retrieval.v2.json",
+  "release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+  "candidate_pool_per_branch": 40,
+  "rrf_constant": 60,
+  "strategies": {
+    "fusion": {
+      "scope_routing": false,
+      "max_per_context": 0
+    },
+    "fusion_diverse": {
+      "scope_routing": false,
+      "max_per_context": 2
+    },
+    "scoped_fusion": {
+      "scope_routing": true,
+      "max_per_context": 0
+    },
+    "scoped_diverse": {
+      "scope_routing": true,
+      "max_per_context": 2
+    },
+    "scoped_dense2": {
+      "scope_routing": true,
+      "max_per_context": 0,
+      "dense_weight": 2.0
+    },
+    "scoped_dense4": {
+      "scope_routing": true,
+      "max_per_context": 0,
+      "dense_weight": 4.0
+    },
+    "scoped_dense6": {
+      "scope_routing": true,
+      "max_per_context": 0,
+      "dense_weight": 6.0
+    },
+    "scoped_dense4_diverse3": {
+      "scope_routing": true,
+      "max_per_context": 3,
+      "dense_weight": 4.0
+    }
+  },
+  "selected_strategy": "scoped_dense2",
+  "selection_evidence": {
+    "path": "artifacts/knowledge/retrieval-improvement-v1/attempt-3/development-results.json",
+    "sha256": "725711822bb3e9b625f4671759e36929a7cc8d69c45fad14667c8b7342a90832",
+    "protocol_sha256": "a6c251fce8a79910379c442ec37a1974583041a496090e494ed68b82fa6faf5d"
+  },
+  "technical_variant": 220,
+  "top_k": 5,
+  "source_scopes": [
+    "auto",
+    "mixed",
+    "project_policy",
+    "operational_guidance"
+  ],
+  "scope_semantics": "Explicit caller scope is authoritative selection, not factual authority. Auto is a documented heuristic and may be overridden. Source filters are intersected, never broadened.",
+  "diversity": "At most two chunks per document; PDF row chunks grouped by document+PDF page to preserve complementary hazard pages. No padding past caller filters.",
+  "confidence": "Fusion scores are not semantic support probabilities. Dense candidates may exist without lexical matches.",
+  "generation_enabled": false,
+  "network_allowed": false
+}

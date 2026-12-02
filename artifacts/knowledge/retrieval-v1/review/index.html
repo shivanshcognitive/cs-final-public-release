@@ -1,0 +1,1670 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChainShield retrieval review</title><style>body{font:16px/1.65 system-ui;max-width:1150px;margin:32px auto;padding:0 24px;color:#183047}h2{margin-top:36px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7fa;padding:16px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ccd6e0;padding:10px;text-align:left}th{background:#e8f0f7}.notice{background:#fff2c9;padding:18px}details{margin:16px 0}</style><main><h1>Knowledge retrieval review</h1><p class="notice">Provisional LOG/internal source subset. Examples are technical demonstrations, not a scored benchmark or generated answers. Similarity is not confidence, source truth or shipment exposure.</p>
+<p>Both chunk sizes remain comparison candidates. No LLM, current-route verification, classifier fitting or source acceptance is implied.</p>
+<h2>Which input fields are used by the shipment-risk model?</h2><p>Backend=dense; variant=160; filters={&quot;source_kind&quot;: &quot;project_record&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|CS-P01:6feaedcb1eab5b0c211e19bd ? score 0.6656</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Purpose and inputs
+
+The frozen shipment model estimates the recorded Late_delivery_risk outcome from shipping_mode and scheduled_shipping_days. order_id is an optional locator, not a predictor. Other input values, including recorded outcomes and personal customer fields, are excluded.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:d643085c47c993ac217bba29&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 265
+  }
+]</pre></details>
+<details><summary>160|CS-P01:d5bfc20d489d4e20c88c2fe0 ? score 0.6093</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Support and exposure
+
+Observed mode/schedule pairs were Standard Class=4, Second Class=2, First Class=1 and Same Day=0 days. Unseen combinations require review in the service. A risk score does not verify disaster exposure or prove that changing mode prevents delay.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:8a3a0a10c62bb6541257ff04&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 11,
+      &quot;line_end&quot;: 11
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 244
+  }
+]</pre></details>
+<details><summary>160|CS-P01:2b63dde1a41fc7aeb64a6314 ? score 0.5775</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Frozen candidate
+
+Shipping-only Logistic Regression, C=0.1, is the frozen candidate. Probability calibration is identity because the proposed sigmoid did not pass the training-side gate.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:28faf3e37314dd8e13125d4e&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 7,
+      &quot;line_end&quot;: 7
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 168
+  }
+]</pre></details>
+<h2>What considerations affect transport mode selection?</h2><p>Backend=dense; variant=160; filters={&quot;source_kind&quot;: &quot;public_operational_guidance&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|LOG-02:08d136644a6736ee8cedcf38 ? score 0.6294</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+
+In emergencies, the criteria of speed and reliability must be examined when considering the choice of mode. Different modes have quite different characteristics and will need to meet the speed/reliability/cost criteria to varying degrees. The appropriate mode must be carefully selected if it is to match all the requirements. Multi-modal solutions may provide the most effective and efficient transport option.
+
+Whilst the physical characteristics of certain goods and supplies may determine a specific mode of transport, most goods will be capable of being moved by a variety of modes. Customer requirements and constraints on the organisation providing the transport must be considered. In humanitarian aid situations, it is often environmental factors, such as the destruction of roads and railways that have a significant impact on mode selection</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:c0afba9ce059951de0b23e21&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 411
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f2620561b4eb927c3d5ae9b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 438
+  }
+]</pre></details>
+<details><summary>160|LOG-02:fa36d7aba5c2047537f6ed76 ? score 0.6119</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+
+transport must be considered. In humanitarian aid situations, it is often environmental factors, such as the destruction of roads and railways that have a significant impact on mode selection.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f2620561b4eb927c3d5ae9b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 247,
+    &quot;char_end&quot;: 439
+  }
+]</pre></details>
+<details><summary>160|LOG-02:2d6278b5de8dd499c2933430 ? score 0.5793</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+Context: Some factors to consider in the rating:
+
+It is important to fully recognise the operational characteristics of the mode or modes that have been selected. It is also necessary to consider the type of vehicle or equipment that will be used within that mode. Prior to making a decision on the mode of transport, it would be useful to create a matrix ranking of influential factors for choosing transport modes. Some factors to consider in the rating:
+
+Required delivery date
+
+Cost of transport service
+
+Reliability and service quality
+
+Shipment size and item type
+
+Anticipated transit time
+
+Number of transshipment points
+
+Range of different services offered by a third-party provider
+
+Modes that realistically cannot be considered should be ruled out of the decision process immediately
+
+Geographical factors should be considered, as </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:1e89f5cd3024c2841dfc932c&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 406
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:6fb7ca23b2f65b37b0fbf16f&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[1]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 22
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:21bb93dde4f5f1bb7bcf0bfb&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[2]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 25
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:18c964414338f089cd806eb1&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[3]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 31
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:76b7db03c0198529f8984483&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[4]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 27
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2a47df536213e108d85877c0&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[5]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 24
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:55ea391814a85cd415f4e5a5&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[6]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 30
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:9ba07f9b0ff349aae9d984cc&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[7]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 61
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:9d794ae9927b5ee921c29c2c&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[8]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 101
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:8690f94ff8ac6cbd065252cd&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 46
+  }
+]</pre></details>
+<h2>How can stock records help identify supply shortages?</h2><p>Backend=dense; variant=160; filters={&quot;document_id&quot;: [&quot;LOG-06&quot;, &quot;LOG-07&quot;]}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|LOG-06:f75e0f15745d414046aba4ca ? score 0.5142</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Inventory Levels
+Scope: General humanitarian guidance
+Section: The Order Cycle
+
+Despite keeping a buffer stock, &quot;stock-outs&quot; may occur. Stock-outs are defined as stock of one or more items being fully depleted. Stock-outs occur when anticipated orders are long-overdue, when actual lead times are longer than expected lead times, or when consumption is significantly increased. To prevent stock-outs from occurring, a safety stock should be maintained. “Safety Stock” is a quantity of extra stock that is kept to mitigate risk of stock-outs caused by uncertainties in supply and demand. Common examples uncertainties in relief operations might include access constraints, harsh climate events, or increased needs due to changing social conditions. Awareness changing situations and the associated potential supply chain bottlenecks </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-06:26dcf9b7823289901b56fc62&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 307,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 752
+  }
+]</pre></details>
+<details><summary>160|LOG-06:6deaac88eeae52881bbdb729 ? score 0.5106</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Inventory Levels
+Scope: General humanitarian guidance
+
+Keeping inventory levels optimal at all times is achieved when demand is fulfilled on time while resources such as time, space, effort, and expenditures are efficiently managed. Deciding what is the appropriate inventory level requires a good knowledge of demand patterns (forecast) and supply capacity (scheduling) - both are necessary to decide when to order and the period to be covered.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-06:b413722c3f8eb5d2e996579b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 285,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 390
+  }
+]</pre></details>
+<details><summary>160|LOG-07:033be41958bde29079bb9867 ? score 0.5067</summary><p>public_operational_guidance; review required</p><pre>Title: Inventory Control
+Scope: General humanitarian guidance
+Section: Coordination
+
+gathering information from suppliers or supply chain managers on the current status of local, national and international orders. Tracking in transit inventory will allow planners to properly prepare a given storage facility for shipment reception or to alert clients on the imminent delivery of a pending request or a back-order.
+
+Whenever possible, coordination should also help to anticipate intensive use of the inventory, such as during emergency responses or distribution periods. In such situations, extra resources such as increased labour or extended working hours can be made available.
+
+Potential spikes or steady increases or reductions of demand should also be prevented through coordination. Operational information such as new activities, an increase in the number of people in need or access restrictions to deliver in a certain area, are critical in this </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-07:fa1dad844b31862910ea06b6&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 321,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[8]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 73,
+    &quot;char_end&quot;: 402
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:a533d126f4c2c2e749bd1d02&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 323,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 264
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:b42d94442014e74a70d9271a&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 325,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 274
+  }
+]</pre></details>
+<h2>Which capability is planned rather than implemented?</h2><p>Backend=dense; variant=160; filters={&quot;source_kind&quot;: &quot;project_design&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|CS-P06:9bd4a5fe580f432a05c961f8 ? score 0.5238</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Failure behavior
+
+Missing/corrupt indexes, unsupported filters, missing evidence, contradictions and provider failures need explicit states. Without an approved provider, return retrieval evidence and generation-unavailable status rather than a canned answer.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:d1b31cf1ba9d42f4df4bc405&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 11,
+      &quot;line_end&quot;: 11
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 241
+  }
+]</pre></details>
+<details><summary>160|CS-P06:19baae1a76168dbd17dd0a0a ? score 0.4789</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Rights and versions
+
+Public readability alone is not approval to copy or redistribute a document. Record publisher, title, revision, access date, permission/license basis and locators before ingestion. Unclear permissions keep a source out of the production index.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:3d46eb0cf74aecd18d1cd0dc&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 7,
+      &quot;line_end&quot;: 7
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 243
+  }
+]</pre></details>
+<details><summary>160|CS-P06:a48cedf8055ef6df45cfeb27 ? score 0.4777</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Status
+
+Semantic embeddings, FAISS, LangChain integration, provider-backed generation and reviewed retrieval/answer results are not claimed by this foundation note.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:6a4b650e57ca4f214c357f46&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 13,
+      &quot;line_end&quot;: 13
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 156
+  }
+]</pre></details>
+<h2>Which input fields are used by the shipment-risk model?</h2><p>Backend=lexical; variant=160; filters={&quot;source_kind&quot;: &quot;project_record&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|CS-P01:6feaedcb1eab5b0c211e19bd ? score 0.2622</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Purpose and inputs
+
+The frozen shipment model estimates the recorded Late_delivery_risk outcome from shipping_mode and scheduled_shipping_days. order_id is an optional locator, not a predictor. Other input values, including recorded outcomes and personal customer fields, are excluded.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:d643085c47c993ac217bba29&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 265
+  }
+]</pre></details>
+<details><summary>160|CS-P01:c7425e952786e720653da2d8 ? score 0.1767</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Prediction-time boundary
+
+The feature cutoff is order creation, under the recorded feature-availability assumption. This is a historical shipment-risk classification task, not a delivery-time forecast or a causal intervention model.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:84c3ff4faacc8678afa28842&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 5,
+      &quot;line_end&quot;: 5
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 206
+  }
+]</pre></details>
+<details><summary>160|CS-P01:2b63dde1a41fc7aeb64a6314 ? score 0.1345</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Frozen candidate
+
+Shipping-only Logistic Regression, C=0.1, is the frozen candidate. Probability calibration is identity because the proposed sigmoid did not pass the training-side gate.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:28faf3e37314dd8e13125d4e&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 7,
+      &quot;line_end&quot;: 7
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 168
+  }
+]</pre></details>
+<h2>What considerations affect transport mode selection?</h2><p>Backend=lexical; variant=160; filters={&quot;source_kind&quot;: &quot;public_operational_guidance&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|LOG-02:fa36d7aba5c2047537f6ed76 ? score 0.2662</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+
+transport must be considered. In humanitarian aid situations, it is often environmental factors, such as the destruction of roads and railways that have a significant impact on mode selection.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f2620561b4eb927c3d5ae9b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 247,
+    &quot;char_end&quot;: 439
+  }
+]</pre></details>
+<details><summary>160|LOG-03:fcbf34a362cac425cb898e12 ? score 0.1588</summary><p>public_operational_guidance; review required</p><pre>Title: Road Transport Arrangements
+Scope: General humanitarian guidance
+Section: Third-Party Transport
+Context: Considerations for both third-party and self-managed cargo transport:
+
+Considerations for both third-party and self-managed cargo transport:</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-03:1fc5486fde3e1c18b5c8f5da&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/road-transport-arrangements.html&quot;,
+      &quot;source_line&quot;: 471,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/road-transport-arrangements&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 69
+  }
+]</pre></details>
+<details><summary>160|LOG-02:08d136644a6736ee8cedcf38 ? score 0.1455</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+
+In emergencies, the criteria of speed and reliability must be examined when considering the choice of mode. Different modes have quite different characteristics and will need to meet the speed/reliability/cost criteria to varying degrees. The appropriate mode must be carefully selected if it is to match all the requirements. Multi-modal solutions may provide the most effective and efficient transport option.
+
+Whilst the physical characteristics of certain goods and supplies may determine a specific mode of transport, most goods will be capable of being moved by a variety of modes. Customer requirements and constraints on the organisation providing the transport must be considered. In humanitarian aid situations, it is often environmental factors, such as the destruction of roads and railways that have a significant impact on mode selection</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:c0afba9ce059951de0b23e21&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 411
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f2620561b4eb927c3d5ae9b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 438
+  }
+]</pre></details>
+<h2>How can stock records help identify supply shortages?</h2><p>Backend=lexical; variant=160; filters={&quot;document_id&quot;: [&quot;LOG-06&quot;, &quot;LOG-07&quot;]}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|LOG-06:264762a16f9668dea3bf009b ? score 0.0914</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Inventory Levels
+Scope: General humanitarian guidance
+Section: The Order Cycle
+
+relief operations might include access constraints, harsh climate events, or increased needs due to changing social conditions. Awareness changing situations and the associated potential supply chain bottlenecks can help planners design a safety stock appropriate to the operational context.
+
+Once buffer stock and safety stock levels are defined, a “reorder level” should be established. Reorder level (or Re-Order Point - ROP) is the minimum stock level of any given item before another order is placed. Reorder levels must be sufficiently high to allow regular replenishment of stock before reaching a critical situation and a potential stock out. The reorder level is calculated by adding the safety stock to the buffer stock.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-06:26dcf9b7823289901b56fc62&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 307,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 540,
+    &quot;char_end&quot;: 831
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-06:8bf11f412ccbe133dd428a30&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 311,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[13]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 437
+  }
+]</pre></details>
+<details><summary>160|LOG-06:f75e0f15745d414046aba4ca ? score 0.0748</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Inventory Levels
+Scope: General humanitarian guidance
+Section: The Order Cycle
+
+Despite keeping a buffer stock, &quot;stock-outs&quot; may occur. Stock-outs are defined as stock of one or more items being fully depleted. Stock-outs occur when anticipated orders are long-overdue, when actual lead times are longer than expected lead times, or when consumption is significantly increased. To prevent stock-outs from occurring, a safety stock should be maintained. “Safety Stock” is a quantity of extra stock that is kept to mitigate risk of stock-outs caused by uncertainties in supply and demand. Common examples uncertainties in relief operations might include access constraints, harsh climate events, or increased needs due to changing social conditions. Awareness changing situations and the associated potential supply chain bottlenecks </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-06:26dcf9b7823289901b56fc62&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 307,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 752
+  }
+]</pre></details>
+<details><summary>160|LOG-07:7995f7f22b474b6274dfd9e6 ? score 0.0638</summary><p>public_operational_guidance; review required</p><pre>Title: Inventory Control
+Scope: General humanitarian guidance
+Section: Coordination
+
+coordination. Operational information such as new activities, an increase in the number of people in need or access restrictions to deliver in a certain area, are critical in this sense and can help to prevent situations stock-outs or over ordering.
+
+Data from inventory management can also serve to quantitatively monitor the delivery of relief supplies. Increased or decreased demand patterns contrasted with expected consumption can provide information on the humanitarian situation or outline changes in the management of a particular activity.
+
+Coordination should especially be used during the beginning or ending of projects. Particular donor requirements related to stock keeping must be communicated, with special attention to specific reporting mechanisms and disposition regulations.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-07:b42d94442014e74a70d9271a&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 325,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 94,
+    &quot;char_end&quot;: 343
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:1206114949ae83a5a1b80c49&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 327,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 297
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:7c3249c786d604ad5de7bb76&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 329,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[12]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 244
+  }
+]</pre></details>
+<h2>Which capability is planned rather than implemented?</h2><p>Backend=lexical; variant=160; filters={&quot;source_kind&quot;: &quot;project_design&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>160|CS-P06:9bd4a5fe580f432a05c961f8 ? score 0.1923</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Failure behavior
+
+Missing/corrupt indexes, unsupported filters, missing evidence, contradictions and provider failures need explicit states. Without an approved provider, return retrieval evidence and generation-unavailable status rather than a canned answer.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:d1b31cf1ba9d42f4df4bc405&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 11,
+      &quot;line_end&quot;: 11
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 241
+  }
+]</pre></details>
+<details><summary>160|CS-P06:946fbc5bf0f946f73d99261b ? score 0.0991</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Planned service layers
+
+Source governance and ingestion precede indexing. Retrieval must work without an LLM. Provider-backed answer generation is a separate, explicitly enabled stage.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:103f3b59e5627e6f96d5a6e7&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 160
+  }
+]</pre></details>
+<details><summary>160|CS-P05:291a3c4ea56d028241a22c78 ? score 0.0986</summary><p>project_design; review required</p><pre>Title: Hypothetical scenarios and action boundaries
+Scope: Planned project design; not implemented capability
+Section: Hypothetical scenarios and action boundaries / Design status
+
+This note records a required design boundary. It does not claim that the scenario engine, agent workflow or operational action catalog is implemented.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P05:5280f7eb2d8e381a6876202a&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/scenario-boundaries-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 150
+  }
+]</pre></details>
+<h2>Which input fields are used by the shipment-risk model?</h2><p>Backend=dense; variant=220; filters={&quot;source_kind&quot;: &quot;project_record&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|CS-P01:5c3ec972d3d486ffa5f12fc4 ? score 0.6656</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Purpose and inputs
+
+The frozen shipment model estimates the recorded Late_delivery_risk outcome from shipping_mode and scheduled_shipping_days. order_id is an optional locator, not a predictor. Other input values, including recorded outcomes and personal customer fields, are excluded.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:d643085c47c993ac217bba29&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 265
+  }
+]</pre></details>
+<details><summary>220|CS-P01:d8ca6613acea3cab16e0eb47 ? score 0.6093</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Support and exposure
+
+Observed mode/schedule pairs were Standard Class=4, Second Class=2, First Class=1 and Same Day=0 days. Unseen combinations require review in the service. A risk score does not verify disaster exposure or prove that changing mode prevents delay.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:8a3a0a10c62bb6541257ff04&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 11,
+      &quot;line_end&quot;: 11
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 244
+  }
+]</pre></details>
+<details><summary>220|CS-P01:acc26d8833b59b9cdad81918 ? score 0.5775</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Frozen candidate
+
+Shipping-only Logistic Regression, C=0.1, is the frozen candidate. Probability calibration is identity because the proposed sigmoid did not pass the training-side gate.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:28faf3e37314dd8e13125d4e&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 7,
+      &quot;line_end&quot;: 7
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 168
+  }
+]</pre></details>
+<h2>What considerations affect transport mode selection?</h2><p>Backend=dense; variant=220; filters={&quot;source_kind&quot;: &quot;public_operational_guidance&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|LOG-02:f0afd2d7daadc804af26db8b ? score 0.6257</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+
+In emergencies, the criteria of speed and reliability must be examined when considering the choice of mode. Different modes have quite different characteristics and will need to meet the speed/reliability/cost criteria to varying degrees. The appropriate mode must be carefully selected if it is to match all the requirements. Multi-modal solutions may provide the most effective and efficient transport option.
+
+Whilst the physical characteristics of certain goods and supplies may determine a specific mode of transport, most goods will be capable of being moved by a variety of modes. Customer requirements and constraints on the organisation providing the transport must be considered. In humanitarian aid situations, it is often environmental factors, such as the destruction of roads and railways that have a significant impact on mode selection.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:c0afba9ce059951de0b23e21&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 411
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f2620561b4eb927c3d5ae9b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 439
+  }
+]</pre></details>
+<details><summary>220|LOG-02:6cff4106ed269ae21a22d6fe ? score 0.6067</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+Context: Some factors to consider in the rating:
+
+It is important to fully recognise the operational characteristics of the mode or modes that have been selected. It is also necessary to consider the type of vehicle or equipment that will be used within that mode. Prior to making a decision on the mode of transport, it would be useful to create a matrix ranking of influential factors for choosing transport modes. Some factors to consider in the rating:
+
+Required delivery date
+
+Cost of transport service
+
+Reliability and service quality
+
+Shipment size and item type
+
+Anticipated transit time
+
+Number of transshipment points
+
+Range of different services offered by a third-party provider
+
+Modes that realistically cannot be considered should be ruled out of the decision process immediately
+
+Geographical factors should be considered, as they may remove the opportunity to use a particular mode
+
+Lack of appropriate infrastructure may also remove the opportunity to use a particular mode</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:1e89f5cd3024c2841dfc932c&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 406
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:6fb7ca23b2f65b37b0fbf16f&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[1]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 22
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:21bb93dde4f5f1bb7bcf0bfb&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[2]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 25
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:18c964414338f089cd806eb1&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[3]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 31
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:76b7db03c0198529f8984483&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[4]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 27
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2a47df536213e108d85877c0&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[5]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 24
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:55ea391814a85cd415f4e5a5&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[6]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 30
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:9ba07f9b0ff349aae9d984cc&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[7]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 61
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:9d794ae9927b5ee921c29c2c&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[8]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 101
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:8690f94ff8ac6cbd065252cd&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 102
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:8c7e65cb4e5eaabc0493fea3&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 91
+  }
+]</pre></details>
+<details><summary>220|LOG-02:eb197e263637229a8ce5f714 ? score 0.5311</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+Context: The basic modes of transport are:
+
+A mode of transport is the means by which goods and material are transferred from one point to another. The basic modes of transport are:
+
+Air
+
+Sea / Riverway
+
+Road
+
+Rail</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:a36feb450a06e92576afd755&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[7]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 137
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:32c3affc77980da52c4f2cfb&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[1]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 3
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:86867306f403ebdd5818bc01&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[2]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 14
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:e24b017eca5c4587df4dc923&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[3]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 4
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f8500ce01349069cf9546d2&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[4]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 4
+  }
+]</pre></details>
+<h2>How can stock records help identify supply shortages?</h2><p>Backend=dense; variant=220; filters={&quot;document_id&quot;: [&quot;LOG-06&quot;, &quot;LOG-07&quot;]}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|LOG-07:63f63ef20f422f0ba09395c4 ? score 0.5431</summary><p>public_operational_guidance; review required</p><pre>Title: Inventory Control
+Scope: General humanitarian guidance
+Section: Coordination
+
+also help to anticipate intensive use of the inventory, such as during emergency responses or distribution periods. In such situations, extra resources such as increased labour or extended working hours can be made available.
+
+Potential spikes or steady increases or reductions of demand should also be prevented through coordination. Operational information such as new activities, an increase in the number of people in need or access restrictions to deliver in a certain area, are critical in this sense and can help to prevent situations stock-outs or over ordering.
+
+Data from inventory management can also serve to quantitatively monitor the delivery of relief supplies. Increased or decreased demand patterns contrasted with expected consumption can provide information on the humanitarian situation or outline changes in the management of a particular activity.
+
+Coordination should especially be used during the beginning or ending of projects. Particular donor requirements related to stock keeping must be communicated, with special attention to specific reporting mechanisms and disposition regulations.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-07:a533d126f4c2c2e749bd1d02&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 323,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 39,
+    &quot;char_end&quot;: 264
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:b42d94442014e74a70d9271a&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 325,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 343
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:1206114949ae83a5a1b80c49&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 327,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 297
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:7c3249c786d604ad5de7bb76&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 329,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[12]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 244
+  }
+]</pre></details>
+<details><summary>220|LOG-06:25f34274cd682a43d905b7b1 ? score 0.5106</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Inventory Levels
+Scope: General humanitarian guidance
+
+Keeping inventory levels optimal at all times is achieved when demand is fulfilled on time while resources such as time, space, effort, and expenditures are efficiently managed. Deciding what is the appropriate inventory level requires a good knowledge of demand patterns (forecast) and supply capacity (scheduling) - both are necessary to decide when to order and the period to be covered.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-06:b413722c3f8eb5d2e996579b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 285,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 390
+  }
+]</pre></details>
+<details><summary>220|LOG-07:b06c1af2ce4d66b31690838d ? score 0.4888</summary><p>public_operational_guidance; review required</p><pre>Title: Inventory Control
+Scope: General humanitarian guidance
+Section: Coordination
+
+Inventory management is central for timely implementation of humanitarian relief operations. For a successful and valuable stock keeping, inventory activities must be synchronised with other activities from stakeholders external to the storage facility: suppliers, transporters, clients, other departments, and others. Key information must be regularly gathered and delivered from and to relevant stakeholders.
+
+Inventory management should support the ordering process, providing information on stocks levels, expiry dates, consumption rates, etc. Monitoring past consumption can help to estimate future needs.
+
+Transit inventories should also be closely followed. This can be done by gathering information from suppliers or supply chain managers on the current status of local, national and international orders. Tracking in transit inventory will allow planners to properly prepare a given storage facility for shipment reception or to alert clients on the imminent delivery of a pending request or a back-order.
+
+Whenever possible, coordination should also help to anticipate intensive use of the inventory, such as during emergency responses or distribution periods. In such situations, extra resources such as increased labour or </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-07:81c2ebe1ce9bf82421511bde&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 317,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[6]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 410
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:885ce4c1c09c13baa1f80f46&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 319,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[7]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 198
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:fa1dad844b31862910ea06b6&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 321,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[8]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 402
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:a533d126f4c2c2e749bd1d02&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 323,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 219
+  }
+]</pre></details>
+<h2>Which capability is planned rather than implemented?</h2><p>Backend=dense; variant=220; filters={&quot;source_kind&quot;: &quot;project_design&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|CS-P06:3735a4625772f459fdcc41d8 ? score 0.5238</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Failure behavior
+
+Missing/corrupt indexes, unsupported filters, missing evidence, contradictions and provider failures need explicit states. Without an approved provider, return retrieval evidence and generation-unavailable status rather than a canned answer.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:d1b31cf1ba9d42f4df4bc405&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 11,
+      &quot;line_end&quot;: 11
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 241
+  }
+]</pre></details>
+<details><summary>220|CS-P06:5864d61aea0369e9a57db5c5 ? score 0.4789</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Rights and versions
+
+Public readability alone is not approval to copy or redistribute a document. Record publisher, title, revision, access date, permission/license basis and locators before ingestion. Unclear permissions keep a source out of the production index.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:3d46eb0cf74aecd18d1cd0dc&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 7,
+      &quot;line_end&quot;: 7
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 243
+  }
+]</pre></details>
+<details><summary>220|CS-P06:352568bdd53579fb2d180ded ? score 0.4777</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Status
+
+Semantic embeddings, FAISS, LangChain integration, provider-backed generation and reviewed retrieval/answer results are not claimed by this foundation note.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:6a4b650e57ca4f214c357f46&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 13,
+      &quot;line_end&quot;: 13
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 156
+  }
+]</pre></details>
+<h2>Which input fields are used by the shipment-risk model?</h2><p>Backend=lexical; variant=220; filters={&quot;source_kind&quot;: &quot;project_record&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|CS-P01:5c3ec972d3d486ffa5f12fc4 ? score 0.2636</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Purpose and inputs
+
+The frozen shipment model estimates the recorded Late_delivery_risk outcome from shipping_mode and scheduled_shipping_days. order_id is an optional locator, not a predictor. Other input values, including recorded outcomes and personal customer fields, are excluded.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:d643085c47c993ac217bba29&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 265
+  }
+]</pre></details>
+<details><summary>220|CS-P01:b2e8c81c82acc60274f96ee3 ? score 0.1732</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Prediction-time boundary
+
+The feature cutoff is order creation, under the recorded feature-availability assumption. This is a historical shipment-risk classification task, not a delivery-time forecast or a causal intervention model.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:84c3ff4faacc8678afa28842&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 5,
+      &quot;line_end&quot;: 5
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 206
+  }
+]</pre></details>
+<details><summary>220|CS-P01:acc26d8833b59b9cdad81918 ? score 0.1315</summary><p>project_record; review required</p><pre>Title: Shipment-risk interpretation
+Scope: Internal project record
+Section: Shipment-risk interpretation / Frozen candidate
+
+Shipping-only Logistic Regression, C=0.1, is the frozen candidate. Probability calibration is identity because the proposed sigmoid did not pass the training-side gate.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P01:28faf3e37314dd8e13125d4e&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/shipment-risk-reference.md&quot;,
+      &quot;line_start&quot;: 7,
+      &quot;line_end&quot;: 7
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 168
+  }
+]</pre></details>
+<h2>What considerations affect transport mode selection?</h2><p>Backend=lexical; variant=220; filters={&quot;source_kind&quot;: &quot;public_operational_guidance&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|LOG-02:f0afd2d7daadc804af26db8b ? score 0.1583</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+
+In emergencies, the criteria of speed and reliability must be examined when considering the choice of mode. Different modes have quite different characteristics and will need to meet the speed/reliability/cost criteria to varying degrees. The appropriate mode must be carefully selected if it is to match all the requirements. Multi-modal solutions may provide the most effective and efficient transport option.
+
+Whilst the physical characteristics of certain goods and supplies may determine a specific mode of transport, most goods will be capable of being moved by a variety of modes. Customer requirements and constraints on the organisation providing the transport must be considered. In humanitarian aid situations, it is often environmental factors, such as the destruction of roads and railways that have a significant impact on mode selection.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:c0afba9ce059951de0b23e21&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 411
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f2620561b4eb927c3d5ae9b&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 439
+  }
+]</pre></details>
+<details><summary>220|LOG-03:ad7f045528db00a6c6d53b32 ? score 0.1547</summary><p>public_operational_guidance; review required</p><pre>Title: Road Transport Arrangements
+Scope: General humanitarian guidance
+Section: Third-Party Transport
+Context: Considerations for both third-party and self-managed cargo transport:
+
+Considerations for both third-party and self-managed cargo transport:</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-03:1fc5486fde3e1c18b5c8f5da&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/road-transport-arrangements.html&quot;,
+      &quot;source_line&quot;: 471,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/road-transport-arrangements&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 69
+  }
+]</pre></details>
+<details><summary>220|LOG-02:eb197e263637229a8ce5f714 ? score 0.1137</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Transport
+Scope: General humanitarian guidance
+Section: Mode of Transport
+Context: The basic modes of transport are:
+
+A mode of transport is the means by which goods and material are transferred from one point to another. The basic modes of transport are:
+
+Air
+
+Sea / Riverway
+
+Road
+
+Rail</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-02:a36feb450a06e92576afd755&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[7]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 137
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:32c3affc77980da52c4f2cfb&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[1]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 3
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:86867306f403ebdd5818bc01&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[2]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 14
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:e24b017eca5c4587df4dc923&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[3]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 4
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-02:2f8500ce01349069cf9546d2&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-transport.html&quot;,
+      &quot;source_line&quot;: 466,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ol[1]/li[4]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-transport&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 4
+  }
+]</pre></details>
+<h2>How can stock records help identify supply shortages?</h2><p>Backend=lexical; variant=220; filters={&quot;document_id&quot;: [&quot;LOG-06&quot;, &quot;LOG-07&quot;]}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|LOG-06:4363e273b85d1b636dc7bbe6 ? score 0.0933</summary><p>public_operational_guidance; review required</p><pre>Title: Managing Inventory Levels
+Scope: General humanitarian guidance
+Section: The Order Cycle
+
+Despite keeping a buffer stock, &quot;stock-outs&quot; may occur. Stock-outs are defined as stock of one or more items being fully depleted. Stock-outs occur when anticipated orders are long-overdue, when actual lead times are longer than expected lead times, or when consumption is significantly increased. To prevent stock-outs from occurring, a safety stock should be maintained. “Safety Stock” is a quantity of extra stock that is kept to mitigate risk of stock-outs caused by uncertainties in supply and demand. Common examples uncertainties in relief operations might include access constraints, harsh climate events, or increased needs due to changing social conditions. Awareness changing situations and the associated potential supply chain bottlenecks can help planners design a safety stock appropriate to the operational context.
+
+Once buffer stock and safety stock levels are defined, a “reorder level” should be established. Reorder level (or Re-Order Point - ROP) is the minimum stock level of any given item before another order </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-06:26dcf9b7823289901b56fc62&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 307,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 831
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-06:8bf11f412ccbe133dd428a30&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/managing-inventory-levels.html&quot;,
+      &quot;source_line&quot;: 311,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[13]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/managing-inventory-levels&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 202
+  }
+]</pre></details>
+<details><summary>220|LOG-07:63f63ef20f422f0ba09395c4 ? score 0.0665</summary><p>public_operational_guidance; review required</p><pre>Title: Inventory Control
+Scope: General humanitarian guidance
+Section: Coordination
+
+also help to anticipate intensive use of the inventory, such as during emergency responses or distribution periods. In such situations, extra resources such as increased labour or extended working hours can be made available.
+
+Potential spikes or steady increases or reductions of demand should also be prevented through coordination. Operational information such as new activities, an increase in the number of people in need or access restrictions to deliver in a certain area, are critical in this sense and can help to prevent situations stock-outs or over ordering.
+
+Data from inventory management can also serve to quantitatively monitor the delivery of relief supplies. Increased or decreased demand patterns contrasted with expected consumption can provide information on the humanitarian situation or outline changes in the management of a particular activity.
+
+Coordination should especially be used during the beginning or ending of projects. Particular donor requirements related to stock keeping must be communicated, with special attention to specific reporting mechanisms and disposition regulations.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-07:a533d126f4c2c2e749bd1d02&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 323,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 39,
+    &quot;char_end&quot;: 264
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:b42d94442014e74a70d9271a&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 325,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[10]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 343
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:1206114949ae83a5a1b80c49&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 327,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 297
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:7c3249c786d604ad5de7bb76&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 329,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[12]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 244
+  }
+]</pre></details>
+<details><summary>220|LOG-07:b06c1af2ce4d66b31690838d ? score 0.0646</summary><p>public_operational_guidance; review required</p><pre>Title: Inventory Control
+Scope: General humanitarian guidance
+Section: Coordination
+
+Inventory management is central for timely implementation of humanitarian relief operations. For a successful and valuable stock keeping, inventory activities must be synchronised with other activities from stakeholders external to the storage facility: suppliers, transporters, clients, other departments, and others. Key information must be regularly gathered and delivered from and to relevant stakeholders.
+
+Inventory management should support the ordering process, providing information on stocks levels, expiry dates, consumption rates, etc. Monitoring past consumption can help to estimate future needs.
+
+Transit inventories should also be closely followed. This can be done by gathering information from suppliers or supply chain managers on the current status of local, national and international orders. Tracking in transit inventory will allow planners to properly prepare a given storage facility for shipment reception or to alert clients on the imminent delivery of a pending request or a back-order.
+
+Whenever possible, coordination should also help to anticipate intensive use of the inventory, such as during emergency responses or distribution periods. In such situations, extra resources such as increased labour or </pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;LOG-07:81c2ebe1ce9bf82421511bde&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 317,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[6]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 410
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:885ce4c1c09c13baa1f80f46&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 319,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[7]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 198
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:fa1dad844b31862910ea06b6&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 321,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[8]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 402
+  },
+  {
+    &quot;block_id&quot;: &quot;LOG-07:a533d126f4c2c2e749bd1d02&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;html&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/public/log/inventory-control.html&quot;,
+      &quot;source_line&quot;: 323,
+      &quot;dom_path&quot;: &quot;/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]&quot;,
+      &quot;anchor&quot;: null,
+      &quot;url&quot;: &quot;https://log.logcluster.org/en/inventory-control&quot;
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 219
+  }
+]</pre></details>
+<h2>Which capability is planned rather than implemented?</h2><p>Backend=lexical; variant=220; filters={&quot;source_kind&quot;: &quot;project_design&quot;}; status=review_required</p>
+<p>Retrieval state: candidate_evidence; answer generation unavailable.</p>
+<details><summary>220|CS-P06:3735a4625772f459fdcc41d8 ? score 0.1896</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Failure behavior
+
+Missing/corrupt indexes, unsupported filters, missing evidence, contradictions and provider failures need explicit states. Without an approved provider, return retrieval evidence and generation-unavailable status rather than a canned answer.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:d1b31cf1ba9d42f4df4bc405&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 11,
+      &quot;line_end&quot;: 11
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 241
+  }
+]</pre></details>
+<details><summary>220|CS-P06:71e7b0c5cbc71744722c4b7d ? score 0.0955</summary><p>project_design; review required</p><pre>Title: Knowledge-service scope and evaluation
+Scope: Planned project design; not implemented capability
+Section: Knowledge-service scope and evaluation / Planned service layers
+
+Source governance and ingestion precede indexing. Retrieval must work without an LLM. Provider-backed answer generation is a separate, explicitly enabled stage.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P06:103f3b59e5627e6f96d5a6e7&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/knowledge-scope-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 160
+  }
+]</pre></details>
+<details><summary>220|CS-P05:0b74b30018fcfc6a84730636 ? score 0.0950</summary><p>project_design; review required</p><pre>Title: Hypothetical scenarios and action boundaries
+Scope: Planned project design; not implemented capability
+Section: Hypothetical scenarios and action boundaries / Design status
+
+This note records a required design boundary. It does not claim that the scenario engine, agent workflow or operational action catalog is implemented.</pre><pre>[
+  {
+    &quot;block_id&quot;: &quot;CS-P05:5280f7eb2d8e381a6876202a&quot;,
+    &quot;source_locator&quot;: {
+      &quot;format&quot;: &quot;markdown&quot;,
+      &quot;source_path&quot;: &quot;knowledge/sources/project/scenario-boundaries-reference.md&quot;,
+      &quot;line_start&quot;: 3,
+      &quot;line_end&quot;: 3
+    },
+    &quot;char_start&quot;: 0,
+    &quot;char_end&quot;: 150
+  }
+]</pre></details>
+<h2>Flood preparedness reference</h2><p>Backend=dense; variant=160; filters={&quot;document_id&quot;: &quot;IFRC-02&quot;}; status=review_required</p>
+<p>Retrieval state: no_matching_documents; answer generation unavailable.</p>
+<h2>zzzxqvnotinvocabulary</h2><p>Backend=lexical; variant=160; filters={}; status=review_required</p>
+<p>Retrieval state: no_lexical_match; answer generation unavailable.</p>
+<h2>Local operational guidance</h2><p>Backend=dense; variant=160; filters={&quot;geography&quot;: &quot;Nepal&quot;}; status=invalid_input</p>
+<pre>{
+  &quot;code&quot;: &quot;INPUT_FILTER&quot;,
+  &quot;message&quot;: &quot;Only document_id/source_kind filters are supported&quot;,
+  &quot;fields&quot;: []
+}</pre>
+<h2>LangChain reuse check</h2><pre>{
+  &quot;same_citations_as_direct_service&quot;: true,
+  &quot;citations&quot;: [
+    &quot;160|CS-P01:6feaedcb1eab5b0c211e19bd&quot;,
+    &quot;160|CS-P01:c7425e952786e720653da2d8&quot;,
+    &quot;160|CS-P01:2b63dde1a41fc7aeb64a6314&quot;
+  ],
+  &quot;structural_citations_valid&quot;: true,
+  &quot;semantic_support_verified&quot;: false,
+  &quot;claim_completeness_verified&quot;: false
+}</pre><h2>Benchmark coverage</h2><p>40 draft questions remain unscored: 20 have potential source content, eight external-guidance cases lack current supporting content, eight are negative/tool cases and four need conflict/policy review. None has expert-reviewed gold.</p><h2>Health and provenance</h2><pre>{
+  &quot;status&quot;: &quot;ready_research_only&quot;,
+  &quot;variants&quot;: [
+    160,
+    220
+  ],
+  &quot;cached_variants&quot;: [
+    160,
+    220
+  ],
+  &quot;encoder_loaded&quot;: true,
+  &quot;generation_enabled&quot;: false
+}</pre></main></html>

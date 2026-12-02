@@ -1,0 +1,16 @@
+{
+  "candidate": {
+    "id": "shipping_only_lr_0.1",
+    "group": "shipping_only",
+    "kind": "logistic_regression",
+    "C": 0.1
+  },
+  "status": "success",
+  "macro_f1": 0.6910658591055074,
+  "balanced_accuracy": 0.7116217563185891,
+  "log_loss": 0.5678238283780301,
+  "dimension": 2,
+  "fit_seconds": 0.10252740001305938,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

@@ -1,0 +1,31 @@
+{
+  "dataset_id": "india_nepal",
+  "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+  "source_revision": "1",
+  "published_license": "CC BY 4.0",
+  "license_basis": "Published dataset landing page verified during access review",
+  "schema_version": 1,
+  "status": "downloaded_and_integrity_verified",
+  "created_at_utc": "2026-11-09T16:34:19.326692+00:00",
+  "files": [
+    {
+      "file": "data/raw/india_nepal/dataset.zip",
+      "bytes": 2618917,
+      "sha256": "17f7ee65d3f7b1151cc4affdc1527d5d598725ba01b3d0f955c5440dd39f501d",
+      "upstream_sha256": "17f7ee65d3f7b1151cc4affdc1527d5d598725ba01b3d0f955c5440dd39f501d",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://data.mendeley.com/public-files/datasets/psv6b4zy9f/files/370fd0d5-b2f2-4c74-9583-bec1abebcec9/file_downloaded",
+      "resolved_download_url_without_query": "https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/58bfe932-6ff0-4b9f-9f46-72e4d4acc798",
+      "acquired_at_utc": "2026-11-09T16:34:17.281977+00:00",
+      "verified_at_utc": "2026-11-09T16:34:19.326656+00:00"
+    }
+  ],
+  "file_count": 1,
+  "total_bytes": 2618917,
+  "archive_extracted": false,
+  "limitations": [
+    "Integrity verification does not validate labels, licensing interpretations, or model suitability.",
+    "No preprocessing, model training, or archive extraction performed."
+  ]
+}

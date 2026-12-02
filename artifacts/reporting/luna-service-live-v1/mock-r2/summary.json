@@ -1,0 +1,44 @@
+{
+  "mode": "mock",
+  "created_at_utc": "2026-11-26T11:56:52.804321+00:00",
+  "reserved_attempts": 3,
+  "completed": 3,
+  "maximum_attempts": 3,
+  "automatic_retries": 0,
+  "conservative_allowance_usd": 0.03,
+  "reported_cost_observations": 3,
+  "reported_cost_usd_sum": 0,
+  "human_review_completed": false,
+  "semantic_quality_established": false,
+  "application_generation_enabled": false,
+  "expected_state_matches": 3,
+  "cases": [
+    {
+      "case_id": "L01",
+      "state": "draft_requires_review",
+      "failure_code": null,
+      "seconds": 7.142,
+      "reported_cost_usd": 0,
+      "expected_state_match": true,
+      "numerical_snapshots_unchanged": null
+    },
+    {
+      "case_id": "L02",
+      "state": "abstained",
+      "failure_code": null,
+      "seconds": 0.019,
+      "reported_cost_usd": 0,
+      "expected_state_match": true,
+      "numerical_snapshots_unchanged": null
+    },
+    {
+      "case_id": "L03",
+      "state": "draft_requires_review",
+      "failure_code": null,
+      "seconds": 0.018,
+      "reported_cost_usd": 0,
+      "expected_state_match": true,
+      "numerical_snapshots_unchanged": true
+    }
+  ]
+}

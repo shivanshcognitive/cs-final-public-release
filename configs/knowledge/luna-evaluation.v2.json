@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "model": "openai/gpt-6-luna",
+  "source_prepared": "artifacts/reporting/free-comparison-v1/prepared.json",
+  "source_sha256": "85473fc1b8044417e06e2c728f3359bf1377222eec3b2bbdef6d781368158b3e",
+  "max_requests": 12,
+  "max_output_tokens": 2048,
+  "timeout_seconds": 60,
+  "automatic_retries": 0,
+  "minimum_spacing_seconds": 6,
+  "reasoning_enabled": false,
+  "allow_data_collection": false,
+  "public_synthetic_only": true,
+  "paid_fallbacks": false,
+  "budget_usd": 0.5,
+  "per_request_reservation_usd": 0.01,
+  "reasoning_effort": "none",
+  "provider_only": [
+    "openai"
+  ],
+  "max_price_per_million": {
+    "prompt": 0.1,
+    "completion": 0.5,
+    "request": 0
+  },
+  "stop_on_provider_failure": true,
+  "continue_after_validation_rejection": true,
+  "evaluation_version": 2,
+  "prompt_revision": "explicit-abstention-contiguous-quotes-number-support-v2",
+  "preserved_v1_sha256": {
+    "configs/knowledge/luna-evaluation.v1.json": "0bf9ae20feca5581c02b2cb3f4b642436cab5bd99942b81e831839cad6bccbfb",
+    "scripts/evaluate_luna.py": "6b7b09bfb677f77d8a1ef79158e3b2ba7fa24365f90e8907b2673c801f3295fa",
+    "tests/test_luna_evaluation.py": "f5cc7df0af0a765950b3458c4365f15e7ccd0a0e8d7a108fa2550e287e5995bf",
+    "artifacts/reporting/luna-evaluation-v1/prepared.json": "ab689a837631e5cc12bca7fca49baeff4728aeb15ef190b8d56b83fb71d35bc9",
+    "artifacts/reporting/luna-evaluation-v1/binding.json": "7fb933b8cc1c87e61a64a28db4149452e9dc6cc05fffaea412e88665d504489e",
+    "artifacts/reporting/luna-evaluation-v1/live-journal.jsonl": "7a7632c485a41873785c20688db529247aaa19059ae0bc7a540efbc6cf315501",
+    "artifacts/reporting/luna-evaluation-v1/live-summary.json": "d671b6cf3cdad16df86ee4f6b28b86dc15568eb4b215d4236548ddb4553a0f50",
+    "src/chainshield/knowledge/providers.py": "eac10df82dfa8633fe3f8d1504a169e32a28e8957e86f6dd40d55b96409b17df",
+    "src/chainshield/knowledge/synthesis.py": "04b979ad6a4450e939f2ed41fee5977f15e5eba14969061cc432be10573832da",
+    "src/chainshield/knowledge/generation.py": "87cf53f75ff2be983ee78b4e76270ea69338684a53d41d11fbd50e2fe9a0ac6a",
+    "src/chainshield/services/reporting.py": "0b2b6a0de55a9a1f8b6fe92d9b01d29ca50befe3023de87696496e2d06ebd70a"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "generated_utc": "2026-12-02T11:48:49.969164+00:00",
+  "feature": "admin-chat-v1",
+  "public_package_tests": 214,
+  "public_additional_policy_auth_tests": 41,
+  "full_workspace_legacy_dashboard_tests": 15,
+  "total_selected_passing_tests": 270,
+  "failures": 0,
+  "errors": 0,
+  "real_service_chat_prompts": 8,
+  "actual_integrity_bound_entry_passed": true,
+  "main_investigation_isolated": true,
+  "live_provider_calls": 0,
+  "hosted_acceptance": false,
+  "arbitrary_model_compatibility_verified": false,
+  "models_retrained": false,
+  "submitted_report_artifacts_modified": false,
+  "original_contributor_files_modified": false,
+  "legacy_test_scope_note": "Optional legacy test requires old examples omitted from minimal distribution; validated in full workspace. Supported packaged reviewer/value suite and retained policy/auth suite passed with development asset reads blocked."
+}

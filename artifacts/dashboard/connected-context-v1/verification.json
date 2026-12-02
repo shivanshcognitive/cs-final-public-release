@@ -1,0 +1,125 @@
+{
+  "status": "locally_verified_not_published",
+  "regression_tests": {
+    "tests_run": 613,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 119.259,
+    "external_connections_blocked": true,
+    "paid_calls": 0,
+    "modules": [
+      "test_dashboard_context",
+      "test_runtime_release",
+      "test_dashboard_continuity",
+      "test_dashboard_reports",
+      "test_dashboard_auth",
+      "test_dashboard_session",
+      "test_dashboard_release",
+      "test_agent_missions",
+      "test_dashboard_v4",
+      "test_dashboard_v3",
+      "test_dashboard_v2",
+      "test_dashboard",
+      "test_agent_workflow",
+      "test_luna_service_live_runner",
+      "test_luna_service",
+      "test_quote_resolution",
+      "test_luna_acceptance",
+      "test_luna_evaluation_v2",
+      "test_luna_evaluation",
+      "test_ling_evaluation",
+      "test_super_vl_evaluation",
+      "test_liquid_compatibility",
+      "test_gpt4omini_liquid_evaluation",
+      "test_provider_diagnostics",
+      "test_free_generation_evaluation",
+      "test_grounded_synthesis",
+      "test_grounded_reporting",
+      "test_application_services",
+      "test_scenario_service",
+      "test_knowledge_retrieval",
+      "test_knowledge_expanded_retrieval",
+      "test_hybrid_retrieval",
+      "test_reserved_retrieval"
+    ]
+  },
+  "actual_model_ui": {
+    "actual_models_and_index": true,
+    "orders_scored": 24,
+    "messages_classified": 12,
+    "order_A": "59395",
+    "order_B": "60230",
+    "type_eligible_india_message_count": 4,
+    "order_specific_selection_restored": true,
+    "unassociated_order_shows_no_invented_incident": true,
+    "bidirectional_agent_source_context": true,
+    "fresh_plan_approval_required": true,
+    "actual_agent_mission_completed": true,
+    "shipment_predictions_unchanged": true,
+    "associations_exported_with_original_source_records": true,
+    "all_report_formats_created": true,
+    "shipping_profiles": [
+      {
+        "order_id": "59395",
+        "late_risk_probability": 0.38309247737582797
+      },
+      {
+        "order_id": "60230",
+        "late_risk_probability": 0.9521542262235982
+      },
+      {
+        "order_id": "59415",
+        "late_risk_probability": 0.7679683756346161
+      },
+      {
+        "order_id": "61067",
+        "late_risk_probability": 0.4512521166652234
+      }
+    ],
+    "exceptions": 0,
+    "ui_errors": 0,
+    "external_connections_blocked": true,
+    "paid_calls": 0
+  },
+  "historical_versions_1_to_4_and_frozen_live_bindings_preserved": true,
+  "source_records_and_model_assets_changed": false,
+  "new_dependencies": 0,
+  "retraining": false,
+  "provider_calls": 0,
+  "git_changes_performed": false,
+  "published": false,
+  "new_behavior": [
+    "order-specific message inspection and associations",
+    "explicit library versus associated scope",
+    "bidirectional Agent workspace defaults",
+    "new approval after association change",
+    "four genuine shipping profiles surfaced first"
+  ],
+  "previous_host_commit": "57b080abb9a7f6394eadd09b5a4006704ea290fe",
+  "host_url": "https://showtime-ai.streamlit.app/",
+  "hosted_patch_acceptance": false,
+  "sha256": {
+    "src/chainshield/dashboard/release/context.py": "ac0276e2efab2590a0b673b0305e0876ad50095ff2d78b77893ba74bfdd2f2b4",
+    "src/chainshield/dashboard/release/app.py": "cac07c5d31621ff5738ea55615240625023aa3da30a41fcb67c6892851915be9",
+    "tests/test_dashboard_context.py": "d4f13d6cee926d9ff58d7d9bd3ad545e7fdc07d569c44bd4258295ff2279a879",
+    "tests/test_dashboard_release.py": "140fec0e3a8b1f344c453610fe6330a6fc15da2d3936fe2d9991ed10440ceb82",
+    "docs/deployment/connected-investigation.md": "420d857c98edeedba6ea4ee46a2364f3a4b76d5ff510a8c10dee099a235e1490"
+  },
+  "readme_preservation": {
+    "original_bytes": 8820,
+    "original_sha256": "49736d090ce79bffaac21002142f4dadb421bfe16a565cceb8982cb9ab9b3f24",
+    "original_prefix_preserved": true
+  },
+  "initial_verification_findings": [
+    "Disabled-button UI test changed to direct server permission assertion",
+    "Widget defaults no longer compete with saved Session State",
+    "Actual walkthrough corrected to accept four type-eligible India-Nepal messages rather than assuming two"
+  ],
+  "remaining": [
+    "manual reviewed commit/push",
+    "repeat Linux workflow for new commit",
+    "hosted order/message round-trip acceptance",
+    "final repository/build per user direction"
+  ]
+}

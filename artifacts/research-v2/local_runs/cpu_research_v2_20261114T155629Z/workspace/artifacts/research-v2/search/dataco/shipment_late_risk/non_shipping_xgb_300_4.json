@@ -1,0 +1,17 @@
+{
+  "candidate": {
+    "id": "non_shipping_xgb_300_4",
+    "group": "non_shipping",
+    "kind": "xgboost",
+    "n_estimators": 300,
+    "max_depth": 4
+  },
+  "status": "success",
+  "macro_f1": 0.4955471949404965,
+  "balanced_accuracy": 0.5261113251117382,
+  "log_loss": 0.6885702610015869,
+  "dimension": 16,
+  "fit_seconds": 1.3393025999539532,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

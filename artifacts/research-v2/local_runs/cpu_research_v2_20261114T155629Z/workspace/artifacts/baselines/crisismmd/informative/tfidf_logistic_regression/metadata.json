@@ -1,0 +1,73 @@
+{
+  "dataset": "crisismmd",
+  "task": "informative",
+  "view": "shared",
+  "model_name": "tfidf_logistic_regression",
+  "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+  "classes": [
+    "informative",
+    "not_informative"
+  ],
+  "seed": 42,
+  "config_sha256": "657bcfd9d2363507c0d155cfdb4a6b74e7e1f287d33e5d4874c02484e15702b9",
+  "source_quality_sha256": "3d8850005b29a4cacfb504618f02ffe6138852196fc376e387bddfc534ff755c",
+  "test_evaluated": false,
+  "training_config": {
+    "tasks": [
+      {
+        "dataset": "india_nepal",
+        "task": "disaster_relevance",
+        "positive_label": "disaster"
+      },
+      {
+        "dataset": "india_nepal",
+        "task": "disaster_type",
+        "positive_label": "earthquake"
+      },
+      {
+        "dataset": "india_nepal",
+        "task": "humanitarian_information"
+      },
+      {
+        "dataset": "crisismmd",
+        "task": "informative",
+        "view": "shared",
+        "positive_label": "informative"
+      },
+      {
+        "dataset": "crisismmd",
+        "task": "humanitarian",
+        "view": "shared"
+      }
+    ],
+    "tfidf": {
+      "max_features": 30000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true,
+      "strip_accents": "unicode"
+    },
+    "logistic": {
+      "C": 1,
+      "max_iter": 1000,
+      "class_weight": "balanced"
+    }
+  },
+  "vocabulary_size": 15042,
+  "probability_calibrated": false,
+  "artifact_sha256": "95c549cd08913d1a27df0a9e0a7b7a437d18cd17001e165f12891742a473a9fa",
+  "libraries": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  },
+  "prediction_files": {
+    "dev_predictions.csv": "2d9bd1b3fa51630d8993486dd2f01d762cc3ff6b6646cf09adf099410c0a39ab"
+  },
+  "trusted_artifact_policy": "Load only these locally trained files after hash verification."
+}

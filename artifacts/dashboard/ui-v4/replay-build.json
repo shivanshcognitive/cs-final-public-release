@@ -1,0 +1,33 @@
+{
+  "bundle": "data/demo/dataset-replay.v1.json",
+  "sha256": "01155af19d2fd756a620acfbc9831216cf847daac23515daba81805ace5b139a",
+  "source_files": {
+    "dataco": {
+      "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/dataco/canonical.csv",
+      "sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+      "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+      "revision": "5",
+      "published_license": "CC BY 4.0"
+    },
+    "india_nepal": {
+      "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/india_nepal/canonical.csv",
+      "sha256": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+      "source_url": "https://data.mendeley.com/datasets/psv6b4zy9f/1",
+      "revision": "1",
+      "published_license": "CC BY 4.0"
+    },
+    "crisismmd": {
+      "path": "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/data/processed/research-v2/paired_v2/control/crisismmd/canonical.csv",
+      "sha256": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+      "revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+      "published_license": "CC BY-NC-SA 4.0"
+    }
+  },
+  "orders": 24,
+  "signals": 12,
+  "partition": "dev",
+  "selection_uses_predictions": false,
+  "training_performed": false,
+  "human_publication_review_completed": false
+}

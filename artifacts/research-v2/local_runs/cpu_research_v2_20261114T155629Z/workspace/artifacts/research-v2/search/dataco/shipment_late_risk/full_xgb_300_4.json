@@ -1,0 +1,17 @@
+{
+  "candidate": {
+    "id": "full_xgb_300_4",
+    "group": "full",
+    "kind": "xgboost",
+    "n_estimators": 300,
+    "max_depth": 4
+  },
+  "status": "success",
+  "macro_f1": 0.6899478510366996,
+  "balanced_accuracy": 0.708825623023114,
+  "log_loss": 0.5567901730537415,
+  "dimension": 18,
+  "fit_seconds": 1.5099836000008509,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

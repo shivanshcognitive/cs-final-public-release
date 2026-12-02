@@ -1,0 +1,144 @@
+{
+  "method": "sigmoid_ovr",
+  "parameters": [
+    {
+      "index": 1,
+      "coefficient": 4.719613841598453,
+      "intercept": -0.20668581556047563
+    }
+  ],
+  "classes": [
+    "earthquake",
+    "flood"
+  ],
+  "fit_partition": "training_out_of_fold_only",
+  "oof_records": 12369,
+  "training_records": 12369,
+  "folds": [
+    {
+      "fold": 1,
+      "training": 8246,
+      "heldout": 4123,
+      "training_ids_sha256": "69b01ce654e323294fb41557604fe4a879e7c9d6a6bafed63d16d754a0a55867",
+      "heldout_ids_sha256": "5e7dca57e9d68ff3215a471e1b05b93737e1d81f4ea403b93590eea5d7635dd2"
+    },
+    {
+      "fold": 2,
+      "training": 8246,
+      "heldout": 4123,
+      "training_ids_sha256": "990cce16d094645f12bb4e9a38076e318f51597897bc4779f1576a8a0b81f2e1",
+      "heldout_ids_sha256": "732c564ae845a97f31683e7b4a8b273e2f251348a70248f03b18a44a78af6ba8"
+    },
+    {
+      "fold": 3,
+      "training": 8246,
+      "heldout": 4123,
+      "training_ids_sha256": "497045b76a6a6191c33e4607026bff1e069f5c553295690adaa3843ade4e0f94",
+      "heldout_ids_sha256": "695513b862fc6a1bf8318036a0b91804728bde11821157e7b7db7335d01a8c62"
+    }
+  ],
+  "gate": {
+    "accepted": true,
+    "raw": {
+      "records": 2375,
+      "classes": [
+        "earthquake",
+        "flood"
+      ],
+      "accuracy": 0.9970526315789474,
+      "macro_f1": 0.9969215955856143,
+      "log_loss": 0.09811195875132334,
+      "multiclass_brier": 0.028184921790166097,
+      "classification_report": {
+        "earthquake": {
+          "precision": 0.9965132496513249,
+          "recall": 0.9986023759608665,
+          "f1-score": 0.9975567190226876,
+          "support": 1431.0
+        },
+        "flood": {
+          "precision": 0.997874601487779,
+          "recall": 0.9947033898305084,
+          "f1-score": 0.9962864721485412,
+          "support": 944.0
+        },
+        "accuracy": 0.9970526315789474,
+        "macro avg": {
+          "precision": 0.9971939255695519,
+          "recall": 0.9966528828956875,
+          "f1-score": 0.9969215955856143,
+          "support": 2375.0
+        },
+        "weighted avg": {
+          "precision": 0.9970543511812671,
+          "recall": 0.9970526315789474,
+          "f1-score": 0.9970518293177637,
+          "support": 2375.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1429,
+          2
+        ],
+        [
+          5,
+          939
+        ]
+      ],
+      "roc_auc": 0.9999378175745302,
+      "brier": 0.014092460895083049
+    },
+    "proposed": {
+      "records": 2375,
+      "classes": [
+        "earthquake",
+        "flood"
+      ],
+      "accuracy": 0.9970526315789474,
+      "macro_f1": 0.9969215955856143,
+      "log_loss": 0.008408419145369427,
+      "multiclass_brier": 0.004427607647815585,
+      "classification_report": {
+        "earthquake": {
+          "precision": 0.9965132496513249,
+          "recall": 0.9986023759608665,
+          "f1-score": 0.9975567190226876,
+          "support": 1431.0
+        },
+        "flood": {
+          "precision": 0.997874601487779,
+          "recall": 0.9947033898305084,
+          "f1-score": 0.9962864721485412,
+          "support": 944.0
+        },
+        "accuracy": 0.9970526315789474,
+        "macro avg": {
+          "precision": 0.9971939255695519,
+          "recall": 0.9966528828956875,
+          "f1-score": 0.9969215955856143,
+          "support": 2375.0
+        },
+        "weighted avg": {
+          "precision": 0.9970543511812671,
+          "recall": 0.9970526315789474,
+          "f1-score": 0.9970518293177637,
+          "support": 2375.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1429,
+          2
+        ],
+        [
+          5,
+          939
+        ]
+      ],
+      "roc_auc": 0.9999378175745302,
+      "brier": 0.0022138038239077925
+    },
+    "interpretation": "Training-side calibration diagnostic, not final performance; cross-fitted prediction dependencies remain"
+  }
+}

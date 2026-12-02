@@ -1,0 +1,9 @@
+{
+ "schema_version":1,"status":"implementation_candidate_not_hosted_accepted",
+ "catalog":"data/reviewer/catalog.sqlite3","manifest":"data/reviewer/manifest.json",
+ "max_selected_orders":20,"max_selected_incidents":4,"max_agent_steps":6,
+ "max_session_provider_attempts":12,"max_request_cost_usd":0.01,
+ "live_evaluated_orchestration_models":[],"guidance_evaluated_model":"openai/gpt-6-luna",
+ "existing_frozen_models_changed":false,"historical_final_tests_are_new_unseen_tests":false,
+ "persistence":"session memory plus operator downloads and validated history uploads"
+}

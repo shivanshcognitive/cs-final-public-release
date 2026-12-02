@@ -1,0 +1,10 @@
+{
+  "tests": 15,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "scope": "Full development workspace; legacy examples required, intentionally omitted from minimal public package",
+  "external_network_blocked": true,
+  "live_provider_calls": 0,
+  "seconds": 13.845098799967673
+}

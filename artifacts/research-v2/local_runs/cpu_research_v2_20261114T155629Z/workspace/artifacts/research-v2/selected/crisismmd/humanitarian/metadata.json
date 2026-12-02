@@ -1,0 +1,47 @@
+{
+  "dataset": "crisismmd",
+  "task": "humanitarian",
+  "model_name": "selected_research",
+  "model_version": "research-v2/crisismmd/humanitarian",
+  "classes": [
+    "affected_individuals",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "rescue_volunteering_or_donation_effort",
+    "vehicle_damage"
+  ],
+  "candidate": {
+    "id": "control_tfidf_unigram_0.5",
+    "variant": "control",
+    "kind": "tfidf",
+    "C": 0.5,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "representation": "tfidf_unigram",
+    "vectorizer": "tfidf"
+  },
+  "preprocessing_variant": "control",
+  "config_sha256": "cb3b2c8f75b15b588596891057e48e4fb1b02619b289b9b1b5e13b33c9a2c430",
+  "source_quality_sha256": "3d8850005b29a4cacfb504618f02ffe6138852196fc376e387bddfc534ff755c",
+  "feature_spec": null,
+  "threshold": 0.5,
+  "test_evaluated": false,
+  "probability_calibrated": false,
+  "artifact_sha256": "1b36ff64be3cef11e8b4c25e9980575dae45894231a7bce36312a6876d34d7e5",
+  "libraries": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  },
+  "prediction_files": {
+    "dev_predictions.csv": "fe6de31a6d4b00cc6fd6cb8e13242a6fa399f46d7732dea2e0a07b039714903e"
+  },
+  "trusted_artifact_policy": "Load only these locally trained files after hash verification."
+}

@@ -1,0 +1,15 @@
+{
+  "candidate_entrypoint": "launch_cloud.py",
+  "modules_loaded_from_candidate": true,
+  "new_manifest_bootstrap_passed": true,
+  "source_mode_analysis_used_fixture_runtime": true,
+  "order_association_and_restore_passed": true,
+  "different_order_has_no_invented_message": true,
+  "frozen_models_checked_in_separate_actual_model_walkthrough": true,
+  "exceptions": 0,
+  "ui_errors": 0,
+  "external_connections_blocked": true,
+  "paid_calls": 0,
+  "committed": false,
+  "pushed": false
+}

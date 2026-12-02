@@ -1,0 +1,103 @@
+{
+  "status": "batch_1_complete_locally_hosted_acceptance_pending",
+  "regression_tests": {
+    "tests_run": 531,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 79.683,
+    "external_network_blocked": true,
+    "paid_calls": 0,
+    "modules": [
+      "test_dashboard_auth",
+      "test_dashboard_session",
+      "test_dashboard_release",
+      "test_agent_missions",
+      "test_dashboard_v4",
+      "test_dashboard_v3",
+      "test_dashboard_v2",
+      "test_dashboard",
+      "test_agent_workflow",
+      "test_luna_service_live_runner",
+      "test_luna_service",
+      "test_quote_resolution",
+      "test_luna_acceptance",
+      "test_luna_evaluation_v2",
+      "test_luna_evaluation",
+      "test_ling_evaluation",
+      "test_super_vl_evaluation",
+      "test_liquid_compatibility",
+      "test_gpt4omini_liquid_evaluation",
+      "test_provider_diagnostics",
+      "test_free_generation_evaluation",
+      "test_grounded_synthesis",
+      "test_grounded_reporting",
+      "test_application_services",
+      "test_scenario_service",
+      "test_knowledge_retrieval",
+      "test_knowledge_expanded_retrieval",
+      "test_hybrid_retrieval",
+      "test_reserved_retrieval"
+    ]
+  },
+  "actual_ui_journey": {
+    "actual_models_and_index": true,
+    "orders_scored": 24,
+    "messages_analyzed": 12,
+    "actual_agent_mission": true,
+    "mock_provider_requests": 2,
+    "generation_state": "draft_requires_review",
+    "public_evidence_excerpts": 5,
+    "only_question_and_public_evidence_in_provider_packet": true,
+    "investigation_snapshots_unchanged": true,
+    "logout_clears_session": true,
+    "external_connections_blocked": true,
+    "live_calls": 0,
+    "cost_usd": 0
+  },
+  "startup": {
+    "health_http": 200,
+    "root_http": 200,
+    "owned_test_process_stopped": true,
+    "other_servers_unchanged": true,
+    "account_hash_helper_verified_without_writing_credentials": true,
+    "real_credentials_created": false,
+    "live_provider_calls": 0
+  },
+  "sha256": {
+    "app_release.py": "b3373067a24b0970eb4e87eb127c2374fdd53e22d5b80839568fc0cfdd539b38",
+    "configs/deployment/dashboard.release.v1.json": "64fc2514c6ece3c9ce5808fff3511f671f2cdaf69dc8907d4326505407ca9dc9",
+    "scripts/create_account_hash.py": "22f6c5ea118ce9a49bb16e297f75140fa1c304c9edfb374a37f9256405f289ae",
+    "tests/test_dashboard_auth.py": "ce4359c34a10acbf12eb708d16de7a894c53f7e80b01f5d60f35deee0140b4a3",
+    "tests/test_dashboard_session.py": "b049adc6566611d179c346a06300f3522c8c57e6706293722dbb67d990cd6667",
+    "tests/test_dashboard_release.py": "e1d416e0bfca92e679622af8c5fa40fff4f4588ce9943afb73944a17e6f391e9",
+    "docs/deployment/access-and-guidance.md": "1156d16da52c70ce6572e2e18a55da18d76ecc4c078a38d29771451d0b90bf5f",
+    "src/chainshield/dashboard/release/app.py": "990bbd4cbd3afb46e4da09e2acaea32de07af8bfa34b6ed47ae427fadf29a7ca",
+    "src/chainshield/dashboard/release/auth.py": "beafe823bda18bb14e3875b09ec8e13ad56159c4763ea1eb916f88d903cab304",
+    "src/chainshield/dashboard/release/session.py": "e55954faba83fb7cd8d6959a96e263eb73ede87ef2ccacbcaac9316ab34c9ba9",
+    "src/chainshield/dashboard/release/__init__.py": "b4e0484f99d571f544551152dc0f6ae7049ffb77066521f27f4a3cede15d83e1"
+  },
+  "historical_versions_1_to_4_and_live_luna_bindings_preserved": true,
+  "readme_preservation": {
+    "original_bytes": 6957,
+    "original_sha256": "a63493c8cbfdd480d1cbcf677695c7895d4dab9263700f714a36d8de70e86a02",
+    "original_prefix_preserved": true
+  },
+  "credentials_created": false,
+  "real_provider_calls": 0,
+  "cost_usd": 0,
+  "dependencies_installed": 0,
+  "training": false,
+  "public_deployment": false,
+  "known_test_corrections": [
+    "Expiry fixture corrected from 1799 to 1800 seconds after activity refresh",
+    "UI mock transport override corrected; original failure logs retained"
+  ],
+  "remaining": [
+    "real account Secrets setup",
+    "validated investigation export/import/revisions and report exports",
+    "secret/publication scan and runtime Linux closure",
+    "public repository and Community Cloud deployment",
+    "hosted capacity/concurrency/HTTPS/session acceptance",
+    "human semantic and browser review"
+  ]
+}

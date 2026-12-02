@@ -1,0 +1,28 @@
+{
+  "previous_manifest_sha256": "bc22f6be1528621e3a0641593bdd7390a893319571c128ae64129b7212a5f698",
+  "new_manifest_sha256": "1c3f254c073e016e04d460ec9b58f293e9ffdfa21311d986be2bd33869229ada",
+  "hash_verification": {
+    "files_verified": 917,
+    "full_hash_verification": true,
+    "release_id": "chainshield-academic-20261127-rc1"
+  },
+  "copied_files": [
+    "src/chainshield/dashboard/release/context.py",
+    "src/chainshield/dashboard/release/app.py",
+    "tests/test_dashboard_context.py",
+    "tests/test_dashboard_release.py",
+    "docs/deployment/connected-investigation.md",
+    "configs/research-v2/work-register.json",
+    "docs/research-v2/work-register.md",
+    "artifacts/dashboard/connected-context-v1/actual-model-ui-verification.json",
+    "artifacts/dashboard/connected-context-v1/focused-tests.json",
+    "artifacts/dashboard/connected-context-v1/regression-tests.json",
+    "artifacts/dashboard/connected-context-v1/verification.json",
+    "artifacts/dashboard/connected-context-v1/index.html",
+    "artifacts/dashboard/connected-context-v1/publication-scan.json"
+  ],
+  "git_status": " M README.md\n M configs/research-v2/work-register.json\n M docs/research-v2/work-register.md\n M launch_cloud.py\n M runtime-manifest.json\n M src/chainshield/dashboard/release/app.py\n M tests/test_dashboard_release.py\n?? artifacts/dashboard/connected-context-v1/\n?? docs/deployment/connected-investigation.md\n?? src/chainshield/dashboard/release/context.py\n?? tests/test_dashboard_context.py\n",
+  "committed": false,
+  "pushed": false,
+  "frozen_model_index_and_data_entries_unchanged": true
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "protocol_id": "generalization-v1",
+  "seed": 42,
+  "threads": 2,
+  "eligible_original_partitions": [
+    "train",
+    "dev"
+  ],
+  "pool_policy": "Eligible original train and development records only; final test excluded",
+  "hyperparameter_source": "configs/training.json",
+  "hyperparameter_policy": "Frozen TF-IDF/logistic settings; no tuning against holdout results",
+  "source_transfer": {
+    "dataset": "india_nepal",
+    "tasks": [
+      "disaster_relevance",
+      "disaster_type",
+      "humanitarian_information"
+    ],
+    "directions": [
+      {
+        "training_domains": [
+          "original"
+        ],
+        "heldout_domain": "india"
+      },
+      {
+        "training_domains": [
+          "india"
+        ],
+        "heldout_domain": "original"
+      }
+    ]
+  },
+  "event_holdout": {
+    "dataset": "crisismmd",
+    "view": "shared",
+    "tasks": [
+      "informative",
+      "humanitarian"
+    ],
+    "events": [
+      "california_wildfires",
+      "hurricane_harvey",
+      "hurricane_irma",
+      "hurricane_maria",
+      "iraq_iran_earthquake",
+      "mexico_earthquake",
+      "srilanka_floods"
+    ]
+  },
+  "isolation_policy": "Remove training records sharing an exact normalized text key or connected group with held-out records",
+  "template_policy": "Do not automatically remove mechanical template or semantic candidates",
+  "metric_policy": "Report global-class and supported-class macro-F1 plus per-class support",
+  "interpretation": "Development stress validation, not an untouched final test; original development data informed baseline comparisons",
+  "expected_fold_count": 20,
+  "training_config_sha256": "19550fc7839c5873d6fb79e7a46de83470127fb74a6c9fe1bd617102848bc2ed"
+}

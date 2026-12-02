@@ -1,0 +1,138 @@
+{
+  "method": "identity",
+  "reason": "Sigmoid did not pass predeclared training-side heldout gate",
+  "classes": [
+    0,
+    1
+  ],
+  "fit_partition": "training_out_of_fold_only",
+  "oof_records": 27000,
+  "training_records": 45006,
+  "folds": [
+    {
+      "fold": 1,
+      "training": 18006,
+      "heldout": 9064,
+      "training_ids_sha256": "3e15b39430223ae56a53a8abdc024b1dd64d1c610ca917ff6a594177c1e35dc7",
+      "heldout_ids_sha256": "7b11f134e4f50b9f3cc8344994a283f489dadfb286139f395edb54d1bb6f2f24"
+    },
+    {
+      "fold": 2,
+      "training": 27070,
+      "heldout": 8980,
+      "training_ids_sha256": "e18b23f5e9606511ebf94884b1ad955f7f046bf764b2a72596811b8938a47a16",
+      "heldout_ids_sha256": "5b6f7c6b25560f4e8e34a13944ba464dc1ba40a22caf2bd7ad88756cad997626"
+    },
+    {
+      "fold": 3,
+      "training": 36050,
+      "heldout": 8956,
+      "training_ids_sha256": "1716ea9dc18bf240481902d19f6d320f8eff53ba3c7e86882ba99bd566c98ef1",
+      "heldout_ids_sha256": "5e865c6b3c8052f6ca43cbb0cc723a32e4b8858b9f034cd83c5fabae8622fa62"
+    }
+  ],
+  "gate": {
+    "accepted": false,
+    "raw": {
+      "records": 5355,
+      "classes": [
+        0,
+        1
+      ],
+      "accuracy": 0.6946778711484594,
+      "macro_f1": 0.6909773180596831,
+      "log_loss": 0.5684356702254659,
+      "multiclass_brier": 0.39114025617598075,
+      "classification_report": {
+        "0": {
+          "precision": 0.6106069200226886,
+          "recall": 0.891511387163561,
+          "f1-score": 0.7247938057566067,
+          "support": 2415.0
+        },
+        "1": {
+          "precision": 0.8567523236741389,
+          "recall": 0.5329931972789116,
+          "f1-score": 0.6571608303627595,
+          "support": 2940.0
+        },
+        "accuracy": 0.6946778711484594,
+        "macro avg": {
+          "precision": 0.7336796218484137,
+          "recall": 0.7122522922212363,
+          "f1-score": 0.6909773180596831,
+          "support": 5355.0
+        },
+        "weighted avg": {
+          "precision": 0.7457455730077986,
+          "recall": 0.6946778711484594,
+          "f1-score": 0.6876619761286121,
+          "support": 5355.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2153,
+          262
+        ],
+        [
+          1373,
+          1567
+        ]
+      ],
+      "roc_auc": 0.7287153702060535,
+      "brier": 0.19557012808799037
+    },
+    "proposed": {
+      "records": 5355,
+      "classes": [
+        0,
+        1
+      ],
+      "accuracy": 0.6946778711484594,
+      "macro_f1": 0.6909773180596831,
+      "log_loss": 0.5683998158800668,
+      "multiclass_brier": 0.3911069617753998,
+      "classification_report": {
+        "0": {
+          "precision": 0.6106069200226886,
+          "recall": 0.891511387163561,
+          "f1-score": 0.7247938057566067,
+          "support": 2415.0
+        },
+        "1": {
+          "precision": 0.8567523236741389,
+          "recall": 0.5329931972789116,
+          "f1-score": 0.6571608303627595,
+          "support": 2940.0
+        },
+        "accuracy": 0.6946778711484594,
+        "macro avg": {
+          "precision": 0.7336796218484137,
+          "recall": 0.7122522922212363,
+          "f1-score": 0.6909773180596831,
+          "support": 5355.0
+        },
+        "weighted avg": {
+          "precision": 0.7457455730077986,
+          "recall": 0.6946778711484594,
+          "f1-score": 0.6876619761286121,
+          "support": 5355.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2153,
+          262
+        ],
+        [
+          1373,
+          1567
+        ]
+      ],
+      "roc_auc": 0.7287153702060535,
+      "brier": 0.1955534808876999
+    },
+    "interpretation": "Training-side calibration diagnostic, not final performance; cross-fitted prediction dependencies remain"
+  }
+}

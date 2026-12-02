@@ -1,0 +1,10 @@
+{
+  "tests": 41,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "external_network_blocked": true,
+  "development_assets_blocked": true,
+  "live_provider_calls": 0,
+  "seconds": 12.648352199990768
+}

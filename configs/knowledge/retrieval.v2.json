@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "mode": "expanded_provisional_research_retrieval",
+  "variants": [
+    160,
+    220
+  ],
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "output_directory": "artifacts/knowledge/retrieval-v2",
+  "production_approved": false,
+  "generation_enabled": false,
+  "release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+  "input_sha256": {
+    "configs/knowledge/retrieval.v1.json": "4cdbedb067b175f5d31d10629150911858fa443e436f5af5f40fe0d3061f8fdd",
+    "artifacts/knowledge/retrieval-v1/release.json": "58ee0e558b16dd48b3bb94a4bafc3808632290e44e0a3f8893e584617be3c47c",
+    "configs/knowledge/structured-admission.v4.json": "a79ced6a1f53374dde8f673eda3d6ed395654f06cf5fd0032098d414191cce5b",
+    "artifacts/knowledge/admission-v4/completion.json": "86f505125989758cce922504829def03ca16c386f54764fe4f616d052de5d9e5",
+    "artifacts/knowledge/admission-v4/admitted-rows.jsonl": "2427f08d0fd3273a2f15f7bdf71378c2420b277c9fe57d2852a887c92510fde3",
+    "artifacts/knowledge/admission-v4/chunks-160.jsonl": "01abce0e5feeb962ac59177cf08872c6f5a6e003f839a73f5443376d16319c80",
+    "artifacts/knowledge/admission-v4/chunks-220.jsonl": "c4327a5a1418fa0393e0e64e7620265f2b532558f87f1c87ba0f5d50b7ccbd96",
+    "artifacts/knowledge/ingestion-v1/documents.jsonl": "90dc4cda6644184361621edc8b5432a299bf05469fd6013881d3a87e6a47cc27",
+    "knowledge/sources/public/ifrc/pape-key-messages-2018.pdf": "8b90348da213787dbefeaf328944fd9448700c482ac42ed3b742e9d373e25a1f"
+  },
+  "protected_sha256": {
+    "artifacts/research-v2/closeout/freeze.json": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+    "artifacts/knowledge/evaluation-v2/results.json": "18e81c5c0b34abd23d61bfd89b4dcafd55e5db84bbd8ea3db895fbd50ae774b6",
+    "knowledge/evaluation/questions.draft.json": "3dca6e27320cb506fbdde711fb5dfae5862ef5108a203e51f97d779c1df4c597",
+    "knowledge/evaluation/protocol.v2.json": "f41b64adbde6814f0d4eaa69b5b5344037b9f2c0333cd27a1237c3a3f2950bb7",
+    "knowledge/evaluation/annotations.v2.json": "415b6b19d2386b844cc80dff303922831f447732dc3ed1216e77f59c2b1a5a9c"
+  },
+  "expected_counts": {
+    "160": {
+      "base": 156,
+      "added": 21,
+      "total": 177
+    },
+    "220": {
+      "base": 127,
+      "added": 23,
+      "total": 150
+    }
+  },
+  "admitted_document_ids": [
+    "IFRC-02"
+  ],
+  "source_coverage_differs_by_budget": true,
+  "technical_default_variant": 160,
+  "chunk_size_selected_using_development_results": false,
+  "network_requests_allowed_during_build_or_query": false,
+  "default_service_release_changed": false
+}

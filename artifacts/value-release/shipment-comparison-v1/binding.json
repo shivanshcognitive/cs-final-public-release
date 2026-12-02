@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "6885dae20c7cb717807dc49087c66ad74a791324f6aebab3264201a551b478e6",
+  "runner_sha256": "e17c647fed8d4759e00712210e0ad21da3153e4329dcd99f8a0798a5a3870a0d",
+  "source_sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+  "partitions": {
+    "fit": {
+      "records": 27012,
+      "first_date": "2015-01-01T00:00:00",
+      "last_date": "2016-04-16T23:41:00",
+      "ids_sha256": "11aec78ae881b98ca9c638ea65e573b1ba632f19045528f6bc24608c9d461c61"
+    },
+    "calibration": {
+      "records": 8976,
+      "first_date": "2016-04-17T00:02:00",
+      "last_date": "2016-09-21T23:49:00",
+      "ids_sha256": "567ba9f3ebe035779f7e686c11fe2f719c5f8402ae735e9f85ad39b3a6a425a8"
+    },
+    "assessment": {
+      "records": 9018,
+      "first_date": "2016-09-22T00:10:00",
+      "last_date": "2017-02-26T23:56:00",
+      "ids_sha256": "d8880508143eb4cb449504a373586d46618799175d107b9a57725d3f6bf16a02"
+    }
+  },
+  "final_test_used": false,
+  "assessment_limitation": "Subset of historical training data previously used in earlier research; this is a versioned temporal backtest, not untouched independent evidence."
+}

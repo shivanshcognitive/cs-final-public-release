@@ -1,0 +1,67 @@
+{
+  "model_id": "dataco_full_risk_value_v1",
+  "model_version": "value-release/temporal-xgb-v1",
+  "feature_spec": {
+    "categorical_features": [
+      "shipping_mode",
+      "payment_type",
+      "customer_segment",
+      "market",
+      "order_country",
+      "order_region",
+      "order_state"
+    ],
+    "numeric_features": [
+      "item_count",
+      "order_month",
+      "order_weekday",
+      "scheduled_shipping_days",
+      "total_quantity",
+      "order_total",
+      "total_discount",
+      "gross_sales",
+      "category_count",
+      "department_count",
+      "product_count"
+    ],
+    "models": [
+      "majority",
+      "shipping_mode",
+      "logistic_regression",
+      "xgboost"
+    ],
+    "positive_label": 1,
+    "threshold": 0.5,
+    "shipping_mode_smoothing": 10,
+    "logistic": {
+      "C": 1,
+      "max_iter": 1000
+    },
+    "xgboost": {
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1,
+      "tree_method": "hist",
+      "eval_metric": "logloss"
+    }
+  },
+  "records": 65752,
+  "review_confidence": 0.8,
+  "calibration": "identity",
+  "files": {
+    "model.joblib": "910c18ad49d25e2bad49d2271a04bf6124a0a3d6e269252be99f09e56160f029",
+    "features.json.gz": "d54c1a9ec4ba2c0e0d90d549f9867a510bc633e3d2529fe63c36dda963ae49d4"
+  },
+  "expanded_feature_bytes": 29825002,
+  "source_sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+  "comparison_sha256": "06065440edec4fce1c5bb2a8cd5cf65769b34c1b7ee8e7aedab9c78cbeafa752",
+  "training_scope": "First 60% of original training dates; probability calibration chosen on next 20%; temporal assessment on final 20%. No refit after assessment.",
+  "decision": "Use richer candidate for pinned historical records; preserve frozen shipping-profile fallback for incomplete operator inputs.",
+  "evidence": "Improved temporal log-loss and Brier score; essentially unchanged macro-F1. Historical-data backtest, not fresh independent final-test evidence.",
+  "original_freeze_modified": false,
+  "outcome_fields_in_features": false,
+  "exposure": "unknown"
+}

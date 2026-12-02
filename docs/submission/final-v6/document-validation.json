@@ -1,0 +1,30 @@
+{
+  "generated_utc": "2026-12-01T21:17:45.908319+00:00",
+  "pdf_pages": 14,
+  "section_start_pages": {
+    "Cover Page": 1,
+    "Team Contribution Table": 2,
+    "Table of Contents": 3,
+    "Problem Statement": 4,
+    "Objectives": 5,
+    "Proposed Methodology / Solution": 6,
+    "Experiments / Implementation Details": 7,
+    "Results: Frozen Model Evaluation": 8,
+    "Results: Application and Validation": 9,
+    "Concluding Remarks and Dataset Links": 10,
+    "Appendix A: Runtime and Streamlit Flow": 11,
+    "Appendix B: Setup and Modules": 12,
+    "Appendix C: CASE-02 Live Journey": 13,
+    "Appendix D: Local Testing and Handover": 14
+  },
+  "pptx_slides": 14,
+  "docx_and_pptx_zip_xml_valid": true,
+  "sumojit_wording_exact": true,
+  "word_rendered_pagination_verified": false,
+  "powerpoint_visual_rendering_verified": false,
+  "git_actions": 0,
+  "live_network_calls": 0,
+  "hosted_deployment_performed": false,
+  "pptx_relationship_targets_valid": true,
+  "pdf_heading_pages_verified": true
+}

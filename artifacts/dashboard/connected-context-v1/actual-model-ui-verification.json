@@ -1,0 +1,38 @@
+{
+  "actual_models_and_index": true,
+  "orders_scored": 24,
+  "messages_classified": 12,
+  "order_A": "59395",
+  "order_B": "60230",
+  "type_eligible_india_message_count": 4,
+  "order_specific_selection_restored": true,
+  "unassociated_order_shows_no_invented_incident": true,
+  "bidirectional_agent_source_context": true,
+  "fresh_plan_approval_required": true,
+  "actual_agent_mission_completed": true,
+  "shipment_predictions_unchanged": true,
+  "associations_exported_with_original_source_records": true,
+  "all_report_formats_created": true,
+  "shipping_profiles": [
+    {
+      "order_id": "59395",
+      "late_risk_probability": 0.38309247737582797
+    },
+    {
+      "order_id": "60230",
+      "late_risk_probability": 0.9521542262235982
+    },
+    {
+      "order_id": "59415",
+      "late_risk_probability": 0.7679683756346161
+    },
+    {
+      "order_id": "61067",
+      "late_risk_probability": 0.4512521166652234
+    }
+  ],
+  "exceptions": 0,
+  "ui_errors": 0,
+  "external_connections_blocked": true,
+  "paid_calls": 0
+}

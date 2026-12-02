@@ -1,0 +1,286 @@
+{
+  "root": "C:\\DevTools\\Codex\\workspace\\project-2",
+  "platform": "win32",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "model_health": {
+    "status": "ready",
+    "models": [
+      {
+        "model_id": "dataco_risk",
+        "status": "ready"
+      },
+      {
+        "model_id": "india_nepal_relevance",
+        "status": "ready"
+      },
+      {
+        "model_id": "india_nepal_type",
+        "status": "ready"
+      },
+      {
+        "model_id": "india_nepal_humanitarian",
+        "status": "ready"
+      },
+      {
+        "model_id": "crisismmd_screening",
+        "status": "ready"
+      },
+      {
+        "model_id": "crisismmd_humanitarian",
+        "status": "ready"
+      }
+    ],
+    "cached_models": 6,
+    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+    "verification": "Full hash verification"
+  },
+  "knowledge_health": {
+    "status": "ready_research_only",
+    "variants": [
+      160,
+      220
+    ],
+    "cached_variants": [
+      160,
+      220
+    ],
+    "encoder_loaded": true,
+    "generation_enabled": false
+  },
+  "overview": {
+    "metrics": [
+      {
+        "Dataset / task": "DataCo / late-delivery risk",
+        "Final macro-F1": 0.6887612269967335,
+        "Final accuracy": 0.6917740336967294,
+        "Records": 11099,
+        "Calibration": "identity"
+      },
+      {
+        "Dataset / task": "India-Nepal / disaster relevance",
+        "Final macro-F1": 0.8801068648555062,
+        "Final accuracy": 0.8818536979657821,
+        "Records": 7423,
+        "Calibration": "sigmoid_ovr"
+      },
+      {
+        "Dataset / task": "India-Nepal / flood-earthquake type",
+        "Final macro-F1": 0.9980391503971645,
+        "Final accuracy": 0.9981132075471698,
+        "Records": 2650,
+        "Calibration": "sigmoid_ovr"
+      },
+      {
+        "Dataset / task": "India-Nepal / humanitarian information",
+        "Final macro-F1": 0.8719637350854079,
+        "Final accuracy": 0.8878923766816144,
+        "Records": 3345,
+        "Calibration": "sigmoid_ovr"
+      },
+      {
+        "Dataset / task": "CrisisMMD / informative screening",
+        "Final macro-F1": 0.7428461755262035,
+        "Final accuracy": 0.7835946924004825,
+        "Records": 4145,
+        "Calibration": "sigmoid_ovr"
+      },
+      {
+        "Dataset / task": "CrisisMMD / humanitarian category",
+        "Final macro-F1": 0.4722260392653764,
+        "Final accuracy": 0.6079613992762364,
+        "Records": 4145,
+        "Calibration": "sigmoid_ovr"
+      }
+    ],
+    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+    "summary_sha256": "5622daebe3ed12b6fd3bca5066abdd6acc709816889a73a8cbf447cdf9d14af7",
+    "review_policy": {
+      "confidence_threshold": 0.8,
+      "unknown_domain": "review_required",
+      "unsupported_type": "review_required; do not force flood/earthquake",
+      "screening": "Never hard-drop reports",
+      "incident_truth": "unverified",
+      "shipment_exposure": "unknown unless independently supported or user-supplied/hypothetical explicitly recorded",
+      "decision_policy": "Preserve raw-model class decisions; use calibrated probability of that class for confidence. Any raw/calibrated argmax disagreement requires review."
+    }
+  },
+  "read_files": [
+    "artifacts/knowledge/ingestion-v1/review-decisions.v1.json",
+    "artifacts/knowledge/retrieval-v2/160/blocks.jsonl",
+    "artifacts/knowledge/retrieval-v2/160/chunks.jsonl",
+    "artifacts/knowledge/retrieval-v2/160/dense.faiss",
+    "artifacts/knowledge/retrieval-v2/160/documents.jsonl",
+    "artifacts/knowledge/retrieval-v2/160/lexical.json",
+    "artifacts/knowledge/retrieval-v2/160/lexical.npz",
+    "artifacts/knowledge/retrieval-v2/160/manifest.json",
+    "artifacts/knowledge/retrieval-v2/160/vectors.npy",
+    "artifacts/knowledge/retrieval-v2/220/blocks.jsonl",
+    "artifacts/knowledge/retrieval-v2/220/chunks.jsonl",
+    "artifacts/knowledge/retrieval-v2/220/dense.faiss",
+    "artifacts/knowledge/retrieval-v2/220/documents.jsonl",
+    "artifacts/knowledge/retrieval-v2/220/lexical.json",
+    "artifacts/knowledge/retrieval-v2/220/lexical.npz",
+    "artifacts/knowledge/retrieval-v2/220/manifest.json",
+    "artifacts/knowledge/retrieval-v2/220/vectors.npy",
+    "artifacts/knowledge/retrieval-v2/release.json",
+    "artifacts/research-v2/closeout/final-test-summary.json",
+    "artifacts/research-v2/closeout/freeze.json",
+    "artifacts/research-v2/closeout/models/crisismmd_humanitarian/calibration.json",
+    "artifacts/research-v2/closeout/models/crisismmd_screening/calibration.json",
+    "artifacts/research-v2/closeout/models/dataco_risk/calibration.json",
+    "artifacts/research-v2/closeout/models/india_nepal_humanitarian/calibration.json",
+    "artifacts/research-v2/closeout/models/india_nepal_relevance/calibration.json",
+    "artifacts/research-v2/closeout/models/india_nepal_type/calibration.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/crisismmd/informative/tfidf_logistic_regression/metadata.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/crisismmd/informative/tfidf_logistic_regression/model.joblib",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/india_nepal/disaster_relevance/tfidf_logistic_regression/metadata.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/india_nepal/disaster_relevance/tfidf_logistic_regression/model.joblib",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/india_nepal/disaster_type/tfidf_logistic_regression/metadata.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/india_nepal/disaster_type/tfidf_logistic_regression/model.joblib",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/india_nepal/humanitarian_information/tfidf_logistic_regression/metadata.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/baselines/india_nepal/humanitarian_information/tfidf_logistic_regression/model.joblib",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/research-v2/selected/crisismmd/humanitarian/metadata.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/research-v2/selected/crisismmd/humanitarian/model.joblib",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/research-v2/selected/dataco/shipment_late_risk/metadata.json",
+    "artifacts/research-v2/local_runs/cpu_research_v2_20261114T155629Z/workspace/artifacts/research-v2/selected/dataco/shipment_late_risk/model.joblib",
+    "configs/agents/workflow.v1.json",
+    "configs/demo/operations.v1.json",
+    "configs/deployment/dashboard.v1.json",
+    "configs/deployment/dashboard.v4.json",
+    "configs/knowledge/embedding-acquisition.v1.json",
+    "configs/knowledge/retrieval-improvement.v1.json",
+    "configs/knowledge/retrieval.v2.json",
+    "configs/research-v2/deployment-registry.json",
+    "configs/scenarios/action-catalog.v1.json",
+    "data/demo/dataset-replay.v1.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/acquisition.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/model.safetensors",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt",
+    "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+    "src/chainshield/__init__.py",
+    "src/chainshield/agents/__init__.py",
+    "src/chainshield/agents/missions.py",
+    "src/chainshield/agents/schemas.py",
+    "src/chainshield/agents/tools.py",
+    "src/chainshield/agents/workflow.py",
+    "src/chainshield/contracts.py",
+    "src/chainshield/dashboard/__init__.py",
+    "src/chainshield/dashboard/controller.py",
+    "src/chainshield/dashboard/release/__init__.py",
+    "src/chainshield/dashboard/release/continuity.py",
+    "src/chainshield/dashboard/release/reports.py",
+    "src/chainshield/dashboard/v3/__init__.py",
+    "src/chainshield/dashboard/v3/operations.py",
+    "src/chainshield/dashboard/v4/__init__.py",
+    "src/chainshield/dashboard/v4/catalog.py",
+    "src/chainshield/knowledge/__init__.py",
+    "src/chainshield/knowledge/chunking.py",
+    "src/chainshield/knowledge/embeddings.py",
+    "src/chainshield/knowledge/expanded_index.py",
+    "src/chainshield/knowledge/generation.py",
+    "src/chainshield/knowledge/hybrid_retrieval.py",
+    "src/chainshield/knowledge/indexing.py",
+    "src/chainshield/knowledge/ingestion.py",
+    "src/chainshield/knowledge/retrieval.py",
+    "src/chainshield/knowledge/schemas.py",
+    "src/chainshield/knowledge/service.py",
+    "src/chainshield/knowledge/synthesis.py",
+    "src/chainshield/ml/__init__.py",
+    "src/chainshield/ml/features.py",
+    "src/chainshield/services/__init__.py",
+    "src/chainshield/services/calibration.py",
+    "src/chainshield/services/guidance.py",
+    "src/chainshield/services/incidents.py",
+    "src/chainshield/services/models.py",
+    "src/chainshield/services/reporting.py",
+    "src/chainshield/services/scenarios.py",
+    "src/chainshield/services/shipment.py",
+    "src/chainshield/services/types.py",
+    "src/chainshield/services/validation.py"
+  ],
+  "stages": [
+    {
+      "stage": "runtime_imports",
+      "elapsed_seconds": 9.716,
+      "cpu_seconds": 8.25,
+      "rss_bytes": 490315776,
+      "peak_rss_bytes": 490315776,
+      "private_bytes": 1458810880,
+      "peak_commit_bytes": 1458810880
+    },
+    {
+      "stage": "six_frozen_models",
+      "elapsed_seconds": 11.172,
+      "cpu_seconds": 9.609,
+      "rss_bytes": 629846016,
+      "peak_rss_bytes": 633556992,
+      "private_bytes": 3644059648,
+      "peak_commit_bytes": 3676528640
+    },
+    {
+      "stage": "all_four_missions_Dataset replay",
+      "elapsed_seconds": 12.422,
+      "cpu_seconds": 11.297,
+      "rss_bytes": 641839104,
+      "peak_rss_bytes": 646254592,
+      "private_bytes": 3651141632,
+      "peak_commit_bytes": 3676528640
+    },
+    {
+      "stage": "all_four_missions_Hypothetical sandbox",
+      "elapsed_seconds": 13.379,
+      "cpu_seconds": 12.703,
+      "rss_bytes": 642002944,
+      "peak_rss_bytes": 646254592,
+      "private_bytes": 3652190208,
+      "peak_commit_bytes": 3676528640
+    },
+    {
+      "stage": "reports_and_revision",
+      "elapsed_seconds": 14.924,
+      "cpu_seconds": 14.344,
+      "rss_bytes": 661921792,
+      "peak_rss_bytes": 742379520,
+      "private_bytes": 3670454272,
+      "peak_commit_bytes": 3751796736
+    },
+    {
+      "stage": "three_parallel_keyfree_service_calls",
+      "elapsed_seconds": 15.001,
+      "cpu_seconds": 14.484,
+      "rss_bytes": 663830528,
+      "peak_rss_bytes": 742379520,
+      "private_bytes": 3675426816,
+      "peak_commit_bytes": 3751796736
+    }
+  ],
+  "parallel_service_results": [
+    {
+      "shipment_ok": true,
+      "knowledge_ok": true,
+      "risk": 0.38309247737582797
+    },
+    {
+      "shipment_ok": true,
+      "knowledge_ok": true,
+      "risk": 0.38309247737582797
+    },
+    {
+      "shipment_ok": true,
+      "knowledge_ok": true,
+      "risk": 0.38309247737582797
+    }
+  ],
+  "network_blocked": true,
+  "provider_calls": 0,
+  "scope": "Service resource profile, not browser/concurrent-session or Linux hosting certification"
+}

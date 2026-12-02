@@ -1,0 +1,16 @@
+{
+  "release_id": "chainshield-value-release-20261129-v1",
+  "verified_utc": "2026-12-02T11:19:59.058138+00:00",
+  "manifest_sha256": "c92a12d32da18c5325e33167ba7eea40dab232c77feba6c63a40b0ba313a8e55",
+  "seconds": 11.002245199983008,
+  "real_login_form": true,
+  "account_secrets": "synthetic accounts in AppTest memory only; no owner account file read or copied",
+  "all_workspaces_rendered": true,
+  "actual_authenticated_shipment_prediction": true,
+  "session_key_configuration_without_request": true,
+  "logout_closed_provider_and_cleared_case": true,
+  "external_network_blocked": true,
+  "development_assets_blocked": true,
+  "live_provider_calls": 0,
+  "hosted_acceptance": false
+}

@@ -1,0 +1,20 @@
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets*
+.env
+.env.*
+!.env.example
+.tmp/
+.release-checks/
+data/reviewer/*.sqlite3
+data/reviewer/*.expanding
+data/reviewer/*.building.sqlite3
+data/reviewer/reviewer-test-*/
+*.reviewer.json
+*.chainshield.json
+!/artifacts/dashboard/release-batch-2/example-investigation.chainshield.json
+
+# Browser-downloaded chat transcripts are personal session exports.
+chainshield-admin-chat*.json

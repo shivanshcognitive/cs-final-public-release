@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-15T17:37:40.045849+00:00",
+  "protocol_id": "research-closeout-v1",
+  "models": [
+    {
+      "id": "dataco_risk",
+      "dataset": "dataco",
+      "task": "shipment_late_risk",
+      "artifact": "artifacts/research-v2/selected/dataco/shipment_late_risk",
+      "positive_label": 1,
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\dataco\\shipment_late_risk\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\dataco_risk\\calibration.json"
+    },
+    {
+      "id": "india_nepal_relevance",
+      "dataset": "india_nepal",
+      "task": "disaster_relevance",
+      "artifact": "artifacts/baselines/india_nepal/disaster_relevance/tfidf_logistic_regression",
+      "positive_label": "disaster",
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_relevance\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\india_nepal_relevance\\calibration.json"
+    },
+    {
+      "id": "india_nepal_type",
+      "dataset": "india_nepal",
+      "task": "disaster_type",
+      "artifact": "artifacts/baselines/india_nepal/disaster_type/tfidf_logistic_regression",
+      "positive_label": "earthquake",
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_type\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\india_nepal_type\\calibration.json"
+    },
+    {
+      "id": "india_nepal_humanitarian",
+      "dataset": "india_nepal",
+      "task": "humanitarian_information",
+      "artifact": "artifacts/baselines/india_nepal/humanitarian_information/tfidf_logistic_regression",
+      "always_review_labels": [
+        "food_and_medicine"
+      ],
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\humanitarian_information\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\india_nepal_humanitarian\\calibration.json"
+    },
+    {
+      "id": "crisismmd_screening",
+      "dataset": "crisismmd",
+      "task": "informative",
+      "artifact": "artifacts/baselines/crisismmd/informative/tfidf_logistic_regression",
+      "positive_label": "informative",
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\crisismmd\\informative\\tfidf_logistic_regression\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\crisismmd_screening\\calibration.json"
+    },
+    {
+      "id": "crisismmd_humanitarian",
+      "dataset": "crisismmd",
+      "task": "humanitarian",
+      "artifact": "artifacts/research-v2/selected/crisismmd/humanitarian",
+      "always_review_labels": [
+        "missing_or_found_people",
+        "vehicle_damage"
+      ],
+      "additional_domain_check": true,
+      "model_path": "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\crisismmd\\humanitarian\\model.joblib",
+      "calibration_path": "artifacts\\research-v2\\closeout\\models\\crisismmd_humanitarian\\calibration.json"
+    }
+  ],
+  "file_sha256": {
+    "artifacts\\research-v2\\closeout\\protocol.json": "d75c402e8e7f75dec0ce0a828b081a9e63958c2dec5e9070310555409258dd9a",
+    "scripts\\research_closeout.py": "e4892327e154f05cef81ce98341aed4b192f52263dafca604710071b61e7991e",
+    "artifacts\\research-v2\\closeout\\models\\dataco_risk\\calibration.json": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+    "artifacts\\research-v2\\closeout\\models\\dataco_risk\\development.json": "ed87249392b2b3da2fb9b6da8b450b28d96155fe5432f6d798e53ed400be19bf",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\dataco\\shipment_late_risk\\model.joblib": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\dataco\\shipment_late_risk\\metadata.json": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\dataco\\shipment_late_risk\\metrics.json": "80108846a9129130f019305f3b60da11cfc5732682c9ef9324aa3872bf1977a6",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\dataco\\shipment_late_risk\\dev_predictions.csv": "e70e866e3d47d219692eed66160c37b7cacee70ce5e230c8a050aae476b5a742",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\data\\processed\\research-v2\\paired_v2\\control\\dataco\\quality.json": "63a467308aadd66734632f178a154e5fd3c848620e3b91ee156cc8a61d24b466",
+    "artifacts\\research-v2\\closeout\\models\\india_nepal_relevance\\calibration.json": "1160766728a6eac112d33821005e4a74a6f3fab3eb46a6b85467dd78bad2c43b",
+    "artifacts\\research-v2\\closeout\\models\\india_nepal_relevance\\development.json": "99748a60030f6c6559a7f826831afcd04349bf6e345e5bba563597e2fd01ee9f",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_relevance\\tfidf_logistic_regression\\model.joblib": "f42188251b3189599af7e1a1b0ca8090208ede41e6df22408dbaba681e0c9c59",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_relevance\\tfidf_logistic_regression\\metadata.json": "5aae214f084e302597d0ef8bfe36da6bbba6ab9cfc2d6d2578630cced1f3aa2c",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_relevance\\tfidf_logistic_regression\\metrics.json": "b51c5616858be0448c867e630d2474234c52e3227fa2c56563270fdbdedc7658",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_relevance\\tfidf_logistic_regression\\dev_predictions.csv": "2ad741ba3f42612fa4e9c09cb4d6ab3489f0075e1c0084963a0b68b9b958e89f",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\data\\processed\\research-v2\\paired_v2\\control\\india_nepal\\quality.json": "c750b2c8efd25e1a2f663f3b1054be4d97bd97b82ff721df78ad6db1ff52dd45",
+    "artifacts\\research-v2\\closeout\\models\\india_nepal_type\\calibration.json": "eae7f5f0caf723823cd25a1f59c8b5e698e1c1234f4c4ff540f06f7cdd053cb4",
+    "artifacts\\research-v2\\closeout\\models\\india_nepal_type\\development.json": "e7c8a2d5973318efaf51fb971e33bc7f074080abcf1999e4acdc71b015c7d796",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_type\\tfidf_logistic_regression\\model.joblib": "c83328999bdba6881557ce2ac57e3c7004ddd1df9b81999e4cd093630e1c0773",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_type\\tfidf_logistic_regression\\metadata.json": "3dcfdde732ba54591dc9a37dbe1127bcefb4a05d9088449327e6a4c6b1d3e4e5",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_type\\tfidf_logistic_regression\\metrics.json": "842ad54458ebf5904ddfb27dff805beeb97fc134034c49f76cb8785a05bb4d9e",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\disaster_type\\tfidf_logistic_regression\\dev_predictions.csv": "0aaae088503a59fd55cedb5ac5934d8631d79bf90f989add4cd879b473be93a1",
+    "artifacts\\research-v2\\closeout\\models\\india_nepal_humanitarian\\calibration.json": "2fd8c10c56630c33244f04c74403324c51065e735b23859083471289701df6e8",
+    "artifacts\\research-v2\\closeout\\models\\india_nepal_humanitarian\\development.json": "f5c50e72bc0ac33c4b138bbb579d04144dc3a92d3b85eb6734eed6a5a2c65ab4",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\humanitarian_information\\tfidf_logistic_regression\\model.joblib": "7c180e51c1be9432f1dce7fc1769c3cab8ca3919fd5db716001833ab21ca523e",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\humanitarian_information\\tfidf_logistic_regression\\metadata.json": "5c994439261c0f9e7dd4e3a6af66cd584352f3c88265d954c8e1b23e0986620d",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\humanitarian_information\\tfidf_logistic_regression\\metrics.json": "5f4c7248243f51408c442f2ed09057bfec5b9dd022d584a6b5ab8fac83669015",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\india_nepal\\humanitarian_information\\tfidf_logistic_regression\\dev_predictions.csv": "89f0c6bd3e1dd597086ea9b4062994d9cfe7f55b232221f0ba2d572297919217",
+    "artifacts\\research-v2\\closeout\\models\\crisismmd_screening\\calibration.json": "e7ff7f8df978d5573eb1b13c2b3bd9076a51ab93a44273f80c38224b5ff8eb2c",
+    "artifacts\\research-v2\\closeout\\models\\crisismmd_screening\\cascade.json": "8efa3c3450ae8fe85f1e908a990cc7344f02d5bc7a906b27d9fcd2279a39e9f3",
+    "artifacts\\research-v2\\closeout\\models\\crisismmd_screening\\development.json": "39d9f5569a3e53ebfbf01595d5bd4d011f240b72fcec16e763ed6e09779dc0cc",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\crisismmd\\informative\\tfidf_logistic_regression\\model.joblib": "95c549cd08913d1a27df0a9e0a7b7a437d18cd17001e165f12891742a473a9fa",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\crisismmd\\informative\\tfidf_logistic_regression\\metadata.json": "acdb80778083715e186110f06ea864445236b2e12338cc5cf8f117c01dd8cfe3",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\crisismmd\\informative\\tfidf_logistic_regression\\metrics.json": "840dab202834b048d0b1b883c478941e621ea065ea766bf05144bf4feffdcf45",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\baselines\\crisismmd\\informative\\tfidf_logistic_regression\\dev_predictions.csv": "2d9bd1b3fa51630d8993486dd2f01d762cc3ff6b6646cf09adf099410c0a39ab",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\data\\processed\\research-v2\\paired_v2\\control\\crisismmd\\quality.json": "3d8850005b29a4cacfb504618f02ffe6138852196fc376e387bddfc534ff755c",
+    "artifacts\\research-v2\\closeout\\models\\crisismmd_humanitarian\\calibration.json": "5b08bb1a6f7fef0be75c63cace690ccea77bcfafb28135f27db6df393507a214",
+    "artifacts\\research-v2\\closeout\\models\\crisismmd_humanitarian\\development.json": "879eea4615406f9a164a16c58e317b5049e089a8f64ac783d065879fa7e28fe0",
+    "artifacts\\research-v2\\closeout\\models\\crisismmd_humanitarian\\domain.json": "8fa765b4a805ec5f0a7ede3e0afe1fb878db0a57738c0c7ab864ed98ae5a77d8",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\crisismmd\\humanitarian\\model.joblib": "1b36ff64be3cef11e8b4c25e9980575dae45894231a7bce36312a6876d34d7e5",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\crisismmd\\humanitarian\\metadata.json": "3a8d4a349865a39cd44543f7108369e3c862e4372641d467846f9dec9950a081",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\crisismmd\\humanitarian\\metrics.json": "53faf5bf986c7602bb0fc27f0f2b51925940b86b00527da2c3954b95bbe42d41",
+    "artifacts\\research-v2\\local_runs\\cpu_research_v2_20261114T155629Z\\workspace\\artifacts\\research-v2\\selected\\crisismmd\\humanitarian\\dev_predictions.csv": "fe6de31a6d4b00cc6fd6cb8e13242a6fa399f46d7732dea2e0a07b039714903e"
+  },
+  "review_policy": {
+    "confidence_threshold": 0.8,
+    "unknown_domain": "review_required",
+    "unsupported_type": "review_required; do not force flood/earthquake",
+    "screening": "Never hard-drop reports",
+    "incident_truth": "unverified",
+    "shipment_exposure": "unknown unless independently supported or user-supplied/hypothetical explicitly recorded",
+    "decision_policy": "Preserve raw-model class decisions; use calibrated probability of that class for confidence. Any raw/calibrated argmax disagreement requires review."
+  },
+  "selection_notes": [
+    "Choice made before sealed final-test access using completed development evidence, domain stress and complexity.",
+    "DataCo shipping-only LR retained for simplicity; full LR/XGBoost gains are small/uncertain.",
+    "India-Nepal fixed TF-IDF retained for near-equivalent development performance and already measured domain behavior; source annotation caveat retained.",
+    "CrisisMMD fixed TF-IDF retained for screening; selected unigram TF-IDF humanitarian model retains rare-class predictions and improves development macro-F1, with extra fixed-setting event checks.",
+    "DistilBERT remains a research/inspection alternative, not an automatic deployed replacement.",
+    "Additional selected-humanitarian domain checks are descriptive development diagnostics and do not tune its settings.",
+    "No full neural retraining, no data or label changes, no test-driven tuning."
+  ],
+  "approval": "User approved research closeout including targeted fits, freeze and sealed final evaluation",
+  "test_results_seen_before_freeze": false,
+  "change_policy": "No tuning, calibration changes, relabeling or replacement based on final-test outcomes"
+}

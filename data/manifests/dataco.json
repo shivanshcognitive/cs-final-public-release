@@ -1,0 +1,43 @@
+{
+  "dataset_id": "dataco",
+  "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+  "source_revision": "5",
+  "published_license": "CC BY 4.0",
+  "license_basis": "Published dataset landing page verified during access review",
+  "schema_version": 1,
+  "status": "downloaded_and_integrity_verified",
+  "created_at_utc": "2026-11-09T16:34:17.279587+00:00",
+  "files": [
+    {
+      "file": "data/raw/dataco/DataCoSupplyChainDataset.csv",
+      "bytes": 95910149,
+      "sha256": "fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6",
+      "upstream_sha256": "fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://data.mendeley.com/public-files/datasets/8gx2fvg2k6/files/72784be5-36d3-44fe-b75d-0edbf1999f65/file_downloaded",
+      "resolved_download_url_without_query": "https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/b60060a2-e731-4745-8d51-3db158a1add7",
+      "acquired_at_utc": "2026-11-09T16:31:18.760390+00:00",
+      "verified_at_utc": "2026-11-09T16:34:15.957115+00:00"
+    },
+    {
+      "file": "data/raw/dataco/DescriptionDataCoSupplyChain.csv",
+      "bytes": 3444,
+      "sha256": "9828e34669bd6d77e3b4463364cc44a5d52446b5e246fc258758cfe592566c4b",
+      "upstream_sha256": "9828e34669bd6d77e3b4463364cc44a5d52446b5e246fc258758cfe592566c4b",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://data.mendeley.com/public-files/datasets/8gx2fvg2k6/files/29dc7b05-dda6-4834-8354-5b5cc44430df/file_downloaded",
+      "resolved_download_url_without_query": "https://prod-dcd-datasets-public-files-eu-west-1.s3.eu-west-1.amazonaws.com/41f6e634-778c-412e-b5fe-c23de6fb5679",
+      "acquired_at_utc": "2026-11-09T16:34:15.957883+00:00",
+      "verified_at_utc": "2026-11-09T16:34:17.279547+00:00"
+    }
+  ],
+  "file_count": 2,
+  "total_bytes": 95913593,
+  "archive_extracted": null,
+  "limitations": [
+    "Integrity verification does not validate labels, licensing interpretations, or model suitability.",
+    "No preprocessing, model training, or archive extraction performed."
+  ]
+}

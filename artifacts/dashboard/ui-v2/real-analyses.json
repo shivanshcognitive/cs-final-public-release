@@ -1,0 +1,1813 @@
+{
+  "checks": {
+    "comparison_four_profiles": true,
+    "comparison_no_benefit_claim": true,
+    "historical_outcomes_separate": true,
+    "invalid_numeric_row_retained": true,
+    "unknown_shipping_mode_requires_review": true,
+    "four_incident_messages_retained": true,
+    "unsupported_type_not_forced": true,
+    "six_frozen_scorecard_tasks": true
+  },
+  "comparison": {
+    "service": "shipping_comparison",
+    "status": "review_required",
+    "error": null,
+    "result": {
+      "original_input": {
+        "order_id": "SYNTHETIC-COMPARE",
+        "recorded_outcome": 1,
+        "order_date": "2016-01-01"
+      },
+      "rows": [
+        {
+          "reference": "First Class",
+          "inputs": {
+            "order_id": "SYNTHETIC-COMPARE",
+            "shipping_mode": "First Class",
+            "scheduled_shipping_days": 1
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "ea382261-df9a-4618-a919-312553081b7b",
+            "status": "ok",
+            "result": {
+              "model_id": "dataco_risk",
+              "dataset": "dataco",
+              "task": "shipment_late_risk",
+              "status": "predicted",
+              "label": 1,
+              "raw_label": 1,
+              "confidence": 0.9521542262235982,
+              "classes": [
+                0,
+                1
+              ],
+              "raw_probabilities": {
+                "0": 0.04784577377640176,
+                "1": 0.9521542262235982
+              },
+              "calibrated_probabilities": {
+                "0": 0.04784577377640176,
+                "1": 0.9521542262235982
+              },
+              "calibration_method": "identity",
+              "reason_codes": [],
+              "warnings": [],
+              "model_version": "research-v2/dataco/shipment_late_risk",
+              "provenance": {
+                "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                "model_sha256": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+                "metadata_sha256": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+                "calibration_sha256": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+                "model_version": "research-v2/dataco/shipment_late_risk",
+                "artifact_origin": "application-owned locally trained model",
+                "domain_eligibility": "user_supplied",
+                "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+              },
+              "explanation": {
+                "available": true,
+                "explained_class": 1,
+                "unit": "log_odds",
+                "intercept": 0.42442490424216023,
+                "linear_score": 2.9907442323400493,
+                "terms": [
+                  {
+                    "feature": "categorical__shipping_mode_First Class",
+                    "transformed_value": 1.0,
+                    "coefficient": 1.9911225470230534,
+                    "contribution": 1.9911225470230534
+                  },
+                  {
+                    "feature": "numeric__scheduled_shipping_days",
+                    "transformed_value": -1.410885272311624,
+                    "coefficient": -0.4076850133479818,
+                    "contribution": 0.5751967810748354
+                  }
+                ],
+                "unshown_contribution": 0.0,
+                "known_feature_count": 2,
+                "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+              },
+              "details": {
+                "order_id": "SYNTHETIC-COMPARE",
+                "target": "Late_delivery_risk",
+                "prediction_cutoff": "order_creation",
+                "model_inputs": {
+                  "scheduled_shipping_days": 1.0,
+                  "shipping_mode": "First Class"
+                },
+                "ignored_input_fields": [],
+                "meaning": "Historical recorded shipment-delay risk; not a verified disaster-exposure or intervention-benefit estimate",
+                "verification_status": "unverified_report",
+                "shipment_exposure": "unknown",
+                "late_risk_probability": 0.9521542262235982
+              }
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "Second Class",
+          "inputs": {
+            "order_id": "SYNTHETIC-COMPARE",
+            "shipping_mode": "Second Class",
+            "scheduled_shipping_days": 2
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "1cef9d30-c0a5-4d5e-940b-13616f64eb05",
+            "status": "review_required",
+            "result": {
+              "model_id": "dataco_risk",
+              "dataset": "dataco",
+              "task": "shipment_late_risk",
+              "status": "review_required",
+              "label": null,
+              "raw_label": 1,
+              "confidence": 0.7679683756346161,
+              "classes": [
+                0,
+                1
+              ],
+              "raw_probabilities": {
+                "0": 0.23203162436538394,
+                "1": 0.7679683756346161
+              },
+              "calibrated_probabilities": {
+                "0": 0.23203162436538394,
+                "1": 0.7679683756346161
+              },
+              "calibration_method": "identity",
+              "reason_codes": [
+                "LOW_CONFIDENCE"
+              ],
+              "warnings": [],
+              "model_version": "research-v2/dataco/shipment_late_risk",
+              "provenance": {
+                "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                "model_sha256": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+                "metadata_sha256": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+                "calibration_sha256": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+                "model_version": "research-v2/dataco/shipment_late_risk",
+                "artifact_origin": "application-owned locally trained model",
+                "domain_eligibility": "user_supplied",
+                "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+              },
+              "explanation": {
+                "available": true,
+                "explained_class": 1,
+                "unit": "log_odds",
+                "intercept": 0.42442490424216023,
+                "linear_score": 1.1968748804443168,
+                "terms": [
+                  {
+                    "feature": "categorical__shipping_mode_Second Class",
+                    "transformed_value": 1.0,
+                    "coefficient": 0.4941532126639534,
+                    "contribution": 0.4941532126639534
+                  },
+                  {
+                    "feature": "numeric__scheduled_shipping_days",
+                    "transformed_value": -0.6826269164342849,
+                    "coefficient": -0.4076850133479818,
+                    "contribution": 0.2782967635382031
+                  }
+                ],
+                "unshown_contribution": 0.0,
+                "known_feature_count": 2,
+                "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+              },
+              "details": {
+                "order_id": "SYNTHETIC-COMPARE",
+                "target": "Late_delivery_risk",
+                "prediction_cutoff": "order_creation",
+                "model_inputs": {
+                  "scheduled_shipping_days": 2.0,
+                  "shipping_mode": "Second Class"
+                },
+                "ignored_input_fields": [],
+                "meaning": "Historical recorded shipment-delay risk; not a verified disaster-exposure or intervention-benefit estimate",
+                "verification_status": "unverified_report",
+                "shipment_exposure": "unknown",
+                "late_risk_probability": 0.7679683756346161
+              }
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "Standard Class",
+          "inputs": {
+            "order_id": "SYNTHETIC-COMPARE",
+            "shipping_mode": "Standard Class",
+            "scheduled_shipping_days": 4
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "dd65f8cf-d61d-40c2-9970-b8f36aac92f7",
+            "status": "review_required",
+            "result": {
+              "model_id": "dataco_risk",
+              "dataset": "dataco",
+              "task": "shipment_late_risk",
+              "status": "review_required",
+              "label": null,
+              "raw_label": 0,
+              "confidence": 0.616907522624172,
+              "classes": [
+                0,
+                1
+              ],
+              "raw_probabilities": {
+                "0": 0.616907522624172,
+                "1": 0.38309247737582797
+              },
+              "calibrated_probabilities": {
+                "0": 0.616907522624172,
+                "1": 0.38309247737582797
+              },
+              "calibration_method": "identity",
+              "reason_codes": [
+                "LOW_CONFIDENCE"
+              ],
+              "warnings": [],
+              "model_version": "research-v2/dataco/shipment_late_risk",
+              "provenance": {
+                "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                "model_sha256": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+                "metadata_sha256": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+                "calibration_sha256": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+                "model_version": "research-v2/dataco/shipment_late_risk",
+                "artifact_origin": "application-owned locally trained model",
+                "domain_eligibility": "user_supplied",
+                "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+              },
+              "explanation": {
+                "available": true,
+                "explained_class": 1,
+                "unit": "log_odds",
+                "intercept": 0.42442490424216023,
+                "linear_score": -0.47644271505284014,
+                "terms": [
+                  {
+                    "feature": "categorical__shipping_mode_Standard Class",
+                    "transformed_value": 1.0,
+                    "coefficient": -0.5853643477599388,
+                    "contribution": -0.5853643477599388
+                  },
+                  {
+                    "feature": "numeric__scheduled_shipping_days",
+                    "transformed_value": 0.7738897953203935,
+                    "coefficient": -0.4076850133479818,
+                    "contribution": -0.3155032715350615
+                  }
+                ],
+                "unshown_contribution": 0.0,
+                "known_feature_count": 2,
+                "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+              },
+              "details": {
+                "order_id": "SYNTHETIC-COMPARE",
+                "target": "Late_delivery_risk",
+                "prediction_cutoff": "order_creation",
+                "model_inputs": {
+                  "scheduled_shipping_days": 4.0,
+                  "shipping_mode": "Standard Class"
+                },
+                "ignored_input_fields": [],
+                "meaning": "Historical recorded shipment-delay risk; not a verified disaster-exposure or intervention-benefit estimate",
+                "verification_status": "unverified_report",
+                "shipment_exposure": "unknown",
+                "late_risk_probability": 0.38309247737582797
+              }
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "Same Day",
+          "inputs": {
+            "order_id": "SYNTHETIC-COMPARE",
+            "shipping_mode": "Same Day",
+            "scheduled_shipping_days": 0
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "f73ec3d3-c1ea-4abe-87aa-3b25a3d94c33",
+            "status": "review_required",
+            "result": {
+              "model_id": "dataco_risk",
+              "dataset": "dataco",
+              "task": "shipment_late_risk",
+              "status": "review_required",
+              "label": null,
+              "raw_label": 0,
+              "confidence": 0.5487478833347765,
+              "classes": [
+                0,
+                1
+              ],
+              "raw_probabilities": {
+                "0": 0.5487478833347765,
+                "1": 0.4512521166652234
+              },
+              "calibrated_probabilities": {
+                "0": 0.5487478833347765,
+                "1": 0.4512521166652234
+              },
+              "calibration_method": "identity",
+              "reason_codes": [
+                "LOW_CONFIDENCE"
+              ],
+              "warnings": [],
+              "model_version": "research-v2/dataco/shipment_late_risk",
+              "provenance": {
+                "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                "model_sha256": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+                "metadata_sha256": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+                "calibration_sha256": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+                "model_version": "research-v2/dataco/shipment_late_risk",
+                "artifact_origin": "application-owned locally trained model",
+                "domain_eligibility": "user_supplied",
+                "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+              },
+              "explanation": {
+                "available": true,
+                "explained_class": 1,
+                "unit": "log_odds",
+                "intercept": 0.42442490424216023,
+                "linear_score": -0.19561290682629845,
+                "terms": [
+                  {
+                    "feature": "categorical__shipping_mode_Same Day",
+                    "transformed_value": 1.0,
+                    "coefficient": -1.4921346096799264,
+                    "contribution": -1.4921346096799264
+                  },
+                  {
+                    "feature": "numeric__scheduled_shipping_days",
+                    "transformed_value": -2.1391436281889633,
+                    "coefficient": -0.4076850133479818,
+                    "contribution": 0.8720967986114677
+                  }
+                ],
+                "unshown_contribution": 0.0,
+                "known_feature_count": 2,
+                "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+              },
+              "details": {
+                "order_id": "SYNTHETIC-COMPARE",
+                "target": "Late_delivery_risk",
+                "prediction_cutoff": "order_creation",
+                "model_inputs": {
+                  "scheduled_shipping_days": 0.0,
+                  "shipping_mode": "Same Day"
+                },
+                "ignored_input_fields": [],
+                "meaning": "Historical recorded shipment-delay risk; not a verified disaster-exposure or intervention-benefit estimate",
+                "verification_status": "unverified_report",
+                "shipment_exposure": "unknown",
+                "late_risk_probability": 0.4512521166652234
+              }
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        }
+      ],
+      "hypothetical": true,
+      "changed_fields": [
+        "shipping_mode",
+        "scheduled_shipping_days"
+      ],
+      "benefit_estimated": false,
+      "recommendation_made": false,
+      "interpretation": "Model estimates at different supported feature combinations, not the effect of switching service or a recommended carrier option"
+    }
+  },
+  "shipment_batch": {
+    "service": "shipment_batch",
+    "status": "review_required",
+    "error": null,
+    "result": {
+      "rows": [
+        {
+          "reference": "A",
+          "inputs": {
+            "order_id": "A",
+            "shipping_mode": "First Class",
+            "scheduled_shipping_days": "1"
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "3c7ec986-4eaf-4a38-973c-0c8a1a1d4167",
+            "status": "ok",
+            "result": {
+              "model_id": "dataco_risk",
+              "dataset": "dataco",
+              "task": "shipment_late_risk",
+              "status": "predicted",
+              "label": 1,
+              "raw_label": 1,
+              "confidence": 0.9521542262235982,
+              "classes": [
+                0,
+                1
+              ],
+              "raw_probabilities": {
+                "0": 0.04784577377640176,
+                "1": 0.9521542262235982
+              },
+              "calibrated_probabilities": {
+                "0": 0.04784577377640176,
+                "1": 0.9521542262235982
+              },
+              "calibration_method": "identity",
+              "reason_codes": [],
+              "warnings": [],
+              "model_version": "research-v2/dataco/shipment_late_risk",
+              "provenance": {
+                "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                "model_sha256": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+                "metadata_sha256": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+                "calibration_sha256": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+                "model_version": "research-v2/dataco/shipment_late_risk",
+                "artifact_origin": "application-owned locally trained model",
+                "domain_eligibility": "user_supplied",
+                "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+              },
+              "explanation": {
+                "available": true,
+                "explained_class": 1,
+                "unit": "log_odds",
+                "intercept": 0.42442490424216023,
+                "linear_score": 2.9907442323400493,
+                "terms": [
+                  {
+                    "feature": "categorical__shipping_mode_First Class",
+                    "transformed_value": 1.0,
+                    "coefficient": 1.9911225470230534,
+                    "contribution": 1.9911225470230534
+                  },
+                  {
+                    "feature": "numeric__scheduled_shipping_days",
+                    "transformed_value": -1.410885272311624,
+                    "coefficient": -0.4076850133479818,
+                    "contribution": 0.5751967810748354
+                  }
+                ],
+                "unshown_contribution": 0.0,
+                "known_feature_count": 2,
+                "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+              },
+              "details": {
+                "order_id": "A",
+                "target": "Late_delivery_risk",
+                "prediction_cutoff": "order_creation",
+                "model_inputs": {
+                  "scheduled_shipping_days": 1.0,
+                  "shipping_mode": "First Class"
+                },
+                "ignored_input_fields": [],
+                "meaning": "Historical recorded shipment-delay risk; not a verified disaster-exposure or intervention-benefit estimate",
+                "verification_status": "unverified_report",
+                "shipment_exposure": "unknown",
+                "late_risk_probability": 0.9521542262235982
+              }
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "B",
+          "inputs": {
+            "order_id": "B",
+            "shipping_mode": "Standard Class",
+            "scheduled_shipping_days": "NaN"
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "c41e1d95-a764-44d5-ab5e-a2b5aabe8253",
+            "status": "invalid_input",
+            "result": null,
+            "error": {
+              "code": "INPUT_INVALID",
+              "message": "Shipment numeric field must be finite and nonnegative",
+              "fields": [
+                "scheduled_shipping_days"
+              ]
+            },
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "C",
+          "inputs": {
+            "order_id": "C",
+            "shipping_mode": "UNKNOWN MODE",
+            "scheduled_shipping_days": "4"
+          },
+          "response": {
+            "service": "shipment_risk",
+            "request_id": "3bfe11f9-8917-4d6c-ab05-c52a3bd18166",
+            "status": "review_required",
+            "result": {
+              "model_id": "dataco_risk",
+              "dataset": "dataco",
+              "task": "shipment_late_risk",
+              "status": "review_required",
+              "label": null,
+              "raw_label": 1,
+              "confidence": 0.527203518458028,
+              "classes": [
+                0,
+                1
+              ],
+              "raw_probabilities": {
+                "0": 0.47279648154197196,
+                "1": 0.527203518458028
+              },
+              "calibrated_probabilities": {
+                "0": 0.47279648154197196,
+                "1": 0.527203518458028
+              },
+              "calibration_method": "identity",
+              "reason_codes": [
+                "UNSEEN_SHIPPING_MODE",
+                "LOW_CONFIDENCE"
+              ],
+              "warnings": [],
+              "model_version": "research-v2/dataco/shipment_late_risk",
+              "provenance": {
+                "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                "model_sha256": "2d1f0417ea90441e95e3d13f738bd627547a374752b15bb86277c9414dd084c2",
+                "metadata_sha256": "579dc2e4ab8959e8a55359311518342f3d926bd88a812a7d3889cf2872b99798",
+                "calibration_sha256": "fe8f064796ba15195e7c27eaad8bff16d5064664c706bd7f98276df7eaaf43da",
+                "model_version": "research-v2/dataco/shipment_late_risk",
+                "artifact_origin": "application-owned locally trained model",
+                "domain_eligibility": "user_supplied",
+                "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+              },
+              "explanation": {
+                "available": true,
+                "explained_class": 1,
+                "unit": "log_odds",
+                "intercept": 0.42442490424216023,
+                "linear_score": 0.1089216327070987,
+                "terms": [
+                  {
+                    "feature": "numeric__scheduled_shipping_days",
+                    "transformed_value": 0.7738897953203935,
+                    "coefficient": -0.4076850133479818,
+                    "contribution": -0.3155032715350615
+                  }
+                ],
+                "unshown_contribution": 0.0,
+                "known_feature_count": 1,
+                "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+              },
+              "details": {
+                "order_id": "C",
+                "target": "Late_delivery_risk",
+                "prediction_cutoff": "order_creation",
+                "model_inputs": {
+                  "scheduled_shipping_days": 4.0,
+                  "shipping_mode": "UNKNOWN MODE"
+                },
+                "ignored_input_fields": [],
+                "meaning": "Historical recorded shipment-delay risk; not a verified disaster-exposure or intervention-benefit estimate",
+                "verification_status": "unverified_report",
+                "shipment_exposure": "unknown",
+                "late_risk_probability": 0.527203518458028
+              }
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        }
+      ],
+      "count": 3,
+      "eligibility": "user_supplied",
+      "historical_risk_only": true
+    }
+  },
+  "incident_batch": {
+    "service": "incident_batch",
+    "status": "review_required",
+    "error": null,
+    "result": {
+      "rows": [
+        {
+          "reference": "A",
+          "inputs": {
+            "incident_id": "A",
+            "dataset": "india_nepal",
+            "text": "Flood rescue volunteers need water and food."
+          },
+          "response": {
+            "service": "incident_analysis",
+            "request_id": "1537c58d-3078-4f00-ac2c-d375ca26ed6a",
+            "status": "ok",
+            "result": {
+              "incident_id": "1537c58d-3078-4f00-ac2c-d375ca26ed6a",
+              "dataset": "india_nepal",
+              "tasks": {
+                "india_nepal_relevance": {
+                  "model_id": "india_nepal_relevance",
+                  "dataset": "india_nepal",
+                  "task": "disaster_relevance",
+                  "status": "predicted",
+                  "label": "disaster",
+                  "raw_label": "disaster",
+                  "confidence": 0.9980853386143218,
+                  "classes": [
+                    "disaster",
+                    "non_disaster"
+                  ],
+                  "raw_probabilities": {
+                    "disaster": 0.9820551351546355,
+                    "non_disaster": 0.01794486484536449
+                  },
+                  "calibrated_probabilities": {
+                    "disaster": 0.9980853386143218,
+                    "non_disaster": 0.0019146613856781552
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "f42188251b3189599af7e1a1b0ca8090208ede41e6df22408dbaba681e0c9c59",
+                    "metadata_sha256": "5aae214f084e302597d0ef8bfe36da6bbba6ab9cfc2d6d2578630cced1f3aa2c",
+                    "calibration_sha256": "1160766728a6eac112d33821005e4a74a6f3fab3eb46a6b85467dd78bad2c43b",
+                    "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "disaster",
+                    "unit": "log_odds",
+                    "intercept": -0.5437132111798907,
+                    "linear_score": 4.00234345958989,
+                    "terms": [
+                      {
+                        "feature": "flood",
+                        "transformed_value": 0.1633121763951004,
+                        "coefficient": 8.913378433031761,
+                        "contribution": 1.4556632309315667
+                      },
+                      {
+                        "feature": "water",
+                        "transformed_value": 0.20960068278699803,
+                        "coefficient": 4.617004788631516,
+                        "contribution": 0.9677273561280053
+                      },
+                      {
+                        "feature": "rescue",
+                        "transformed_value": 0.23064607706214396,
+                        "coefficient": 3.345516513927926,
+                        "contribution": 0.7716302596840956
+                      },
+                      {
+                        "feature": "food",
+                        "transformed_value": 0.24009543343158263,
+                        "coefficient": 3.0760784540895747,
+                        "contribution": 0.7385523897041891
+                      },
+                      {
+                        "feature": "volunteers",
+                        "transformed_value": 0.32522040477225894,
+                        "coefficient": 0.8112515387282045,
+                        "contribution": 0.26383555379730456
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.20661338912298138,
+                        "coefficient": 1.214095873935627,
+                        "contribution": 0.25084846323406784
+                      },
+                      {
+                        "feature": "flood rescue",
+                        "transformed_value": 0.29810827462337014,
+                        "coefficient": 0.38929622913745243,
+                        "contribution": 0.1160524271855501
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.1406876298427196,
+                        "coefficient": 0.772248634709419,
+                        "contribution": 0.10864583006654431
+                      },
+                      {
+                        "feature": "water and",
+                        "transformed_value": 0.40418586306393023,
+                        "coefficient": -0.2345445540509037,
+                        "contribution": -0.09479959300600914
+                      },
+                      {
+                        "feature": "and food",
+                        "transformed_value": 0.43473387227862537,
+                        "coefficient": -0.14469814756351992,
+                        "contribution": -0.06290518600183295
+                      }
+                    ],
+                    "unshown_contribution": 0.030805939046299358,
+                    "known_feature_count": 11,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 11,
+                    "text_characters": 44,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                },
+                "india_nepal_type": {
+                  "model_id": "india_nepal_type",
+                  "dataset": "india_nepal",
+                  "task": "disaster_type",
+                  "status": "predicted",
+                  "label": "flood",
+                  "raw_label": "flood",
+                  "confidence": 0.9999987897651669,
+                  "classes": [
+                    "earthquake",
+                    "flood"
+                  ],
+                  "raw_probabilities": {
+                    "earthquake": 0.050660640702270054,
+                    "flood": 0.94933935929773
+                  },
+                  "calibrated_probabilities": {
+                    "earthquake": 1.2102348331266555e-06,
+                    "flood": 0.9999987897651669
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/india_nepal/disaster_type/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "c83328999bdba6881557ce2ac57e3c7004ddd1df9b81999e4cd093630e1c0773",
+                    "metadata_sha256": "3dcfdde732ba54591dc9a37dbe1127bcefb4a05d9088449327e6a4c6b1d3e4e5",
+                    "calibration_sha256": "eae7f5f0caf723823cd25a1f59c8b5e698e1c1234f4c4ff540f06f7cdd053cb4",
+                    "model_version": "research-v2-fixed-control/india_nepal/disaster_type/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "flood",
+                    "unit": "log_odds",
+                    "intercept": -0.6306180831130818,
+                    "linear_score": 2.9306170398212785,
+                    "terms": [
+                      {
+                        "feature": "flood",
+                        "transformed_value": 0.12681840059150387,
+                        "coefficient": 15.550801511000847,
+                        "contribution": 1.972127775541069
+                      },
+                      {
+                        "feature": "water",
+                        "transformed_value": 0.19672167303445218,
+                        "coefficient": 4.575535565895727,
+                        "contribution": 0.9001070115516463
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.19393666237351725,
+                        "coefficient": 2.8281373620320784,
+                        "contribution": 0.548479520726345
+                      },
+                      {
+                        "feature": "flood rescue",
+                        "transformed_value": 0.2996788023550862,
+                        "coefficient": 1.2648451170321064,
+                        "contribution": 0.3790472698368605
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.2171901529358798,
+                        "coefficient": -0.9431128542192762,
+                        "contribution": -0.2048348250436787
+                      },
+                      {
+                        "feature": "rescue",
+                        "transformed_value": 0.2289185072542829,
+                        "coefficient": -0.8235582622144866,
+                        "contribution": -0.18852772802307155
+                      },
+                      {
+                        "feature": "food",
+                        "transformed_value": 0.2432611062188973,
+                        "coefficient": 0.5144814714399648,
+                        "contribution": 0.12515333187161184
+                      },
+                      {
+                        "feature": "volunteers",
+                        "transformed_value": 0.4445980095138386,
+                        "coefficient": 0.12294990824259147,
+                        "contribution": 0.05466328447456527
+                      },
+                      {
+                        "feature": "need water",
+                        "transformed_value": 0.48030212454143456,
+                        "coefficient": -0.08195444825418513,
+                        "contribution": -0.03936289561210618
+                      },
+                      {
+                        "feature": "water and",
+                        "transformed_value": 0.48030212454143456,
+                        "coefficient": 0.029944438877612823,
+                        "contribution": 0.014382377611118569
+                      }
+                    ],
+                    "unshown_contribution": 4.440892098500626e-16,
+                    "known_feature_count": 10,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 10,
+                    "text_characters": 44,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                },
+                "india_nepal_humanitarian": {
+                  "model_id": "india_nepal_humanitarian",
+                  "dataset": "india_nepal",
+                  "task": "humanitarian_information",
+                  "status": "predicted",
+                  "label": "donations_and_volunteering",
+                  "raw_label": "donations_and_volunteering",
+                  "confidence": 0.879420156029902,
+                  "classes": [
+                    "donations_and_volunteering",
+                    "food_and_medicine",
+                    "infrastructure_and_utilities",
+                    "other_useful_information",
+                    "sympathy_and_support"
+                  ],
+                  "raw_probabilities": {
+                    "donations_and_volunteering": 0.791956826414925,
+                    "food_and_medicine": 0.07764654069089698,
+                    "infrastructure_and_utilities": 0.016098923569879152,
+                    "other_useful_information": 0.0958972638687837,
+                    "sympathy_and_support": 0.018400445455515196
+                  },
+                  "calibrated_probabilities": {
+                    "donations_and_volunteering": 0.879420156029902,
+                    "food_and_medicine": 0.015510240488097276,
+                    "infrastructure_and_utilities": 0.0007366316063154101,
+                    "other_useful_information": 0.10274534844256815,
+                    "sympathy_and_support": 0.001587623433117263
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "7c180e51c1be9432f1dce7fc1769c3cab8ca3919fd5db716001833ab21ca523e",
+                    "metadata_sha256": "5c994439261c0f9e7dd4e3a6af66cd584352f3c88265d954c8e1b23e0986620d",
+                    "calibration_sha256": "2fd8c10c56630c33244f04c74403324c51065e735b23859083471289701df6e8",
+                    "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "donations_and_volunteering",
+                    "unit": "class_logit",
+                    "intercept": -0.2060040595615052,
+                    "linear_score": 2.418291155865221,
+                    "terms": [
+                      {
+                        "feature": "food",
+                        "transformed_value": 0.31125259460516536,
+                        "coefficient": 3.5338807891446486,
+                        "contribution": 1.0999295646466212
+                      },
+                      {
+                        "feature": "rescue",
+                        "transformed_value": 0.28721920889244934,
+                        "coefficient": 2.503182423637831,
+                        "contribution": 0.7189620754307418
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.29951285554371776,
+                        "coefficient": 1.7623651499221031,
+                        "contribution": 0.5278510185639014
+                      },
+                      {
+                        "feature": "flood",
+                        "transformed_value": 0.19052166423478997,
+                        "coefficient": 0.6694194177662978,
+                        "contribution": 0.12753890154391917
+                      },
+                      {
+                        "feature": "flood rescue",
+                        "transformed_value": 0.3510478998081923,
+                        "coefficient": 0.24710633294131668,
+                        "contribution": 0.08674615920835314
+                      },
+                      {
+                        "feature": "need water",
+                        "transformed_value": 0.6475400548831546,
+                        "coefficient": 0.1142873972271612,
+                        "contribution": 0.07400566747292886
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.2843566160528257,
+                        "coefficient": -0.11497903132763611,
+                        "contribution": -0.03269504826535844
+                      },
+                      {
+                        "feature": "water",
+                        "transformed_value": 0.2668689893658806,
+                        "coefficient": 0.08227586456482672,
+                        "contribution": 0.021956876825619375
+                      }
+                    ],
+                    "unshown_contribution": 0.0,
+                    "known_feature_count": 8,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 8,
+                    "text_characters": 44,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                }
+              },
+              "task_errors": [],
+              "review_needed": false,
+              "screening_suppressed": false,
+              "retained": true,
+              "verification_status": "unverified_report",
+              "shipment_exposure": "unknown",
+              "conflicts": [],
+              "execution_trace": [
+                {
+                  "model_id": "india_nepal_relevance",
+                  "status": "ok",
+                  "model_executed": true
+                },
+                {
+                  "model_id": "india_nepal_type",
+                  "status": "ok",
+                  "model_executed": true
+                },
+                {
+                  "model_id": "india_nepal_humanitarian",
+                  "status": "ok",
+                  "model_executed": true
+                }
+              ],
+              "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "B",
+          "inputs": {
+            "incident_id": "B",
+            "dataset": "crisismmd",
+            "text": "Earthquake survivors need shelter."
+          },
+          "response": {
+            "service": "incident_analysis",
+            "request_id": "f46f424d-b3f2-44bf-b497-be7d32cd7c52",
+            "status": "ok",
+            "result": {
+              "incident_id": "f46f424d-b3f2-44bf-b497-be7d32cd7c52",
+              "dataset": "crisismmd",
+              "tasks": {
+                "crisismmd_screening": {
+                  "model_id": "crisismmd_screening",
+                  "dataset": "crisismmd",
+                  "task": "informative",
+                  "status": "predicted",
+                  "label": "informative",
+                  "raw_label": "informative",
+                  "confidence": 0.9738802592455832,
+                  "classes": [
+                    "informative",
+                    "not_informative"
+                  ],
+                  "raw_probabilities": {
+                    "informative": 0.878336187539926,
+                    "not_informative": 0.121663812460074
+                  },
+                  "calibrated_probabilities": {
+                    "informative": 0.9738802592455832,
+                    "not_informative": 0.026119740754416858
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "95c549cd08913d1a27df0a9e0a7b7a437d18cd17001e165f12891742a473a9fa",
+                    "metadata_sha256": "acdb80778083715e186110f06ea864445236b2e12338cc5cf8f117c01dd8cfe3",
+                    "calibration_sha256": "e7ff7f8df978d5573eb1b13c2b3bd9076a51ab93a44273f80c38224b5ff8eb2c",
+                    "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "informative",
+                    "unit": "log_odds",
+                    "intercept": 0.09987858135255293,
+                    "linear_score": 1.9767678164662048,
+                    "terms": [
+                      {
+                        "feature": "shelter",
+                        "transformed_value": 0.48763337106060456,
+                        "coefficient": 1.2695454658135183,
+                        "contribution": 0.6190727352093515
+                      },
+                      {
+                        "feature": "survivors",
+                        "transformed_value": 0.4521370737429498,
+                        "coefficient": 1.2340064942724804,
+                        "contribution": 0.5579400853001555
+                      },
+                      {
+                        "feature": "earthquake",
+                        "transformed_value": 0.2614543459746065,
+                        "coefficient": 1.4856448106181779,
+                        "contribution": 0.38842829231074383
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.4110716058933143,
+                        "coefficient": 0.49666461383859106,
+                        "contribution": 0.20416472040101244
+                      },
+                      {
+                        "feature": "earthquake survivors",
+                        "transformed_value": 0.5660808438505187,
+                        "coefficient": 0.18951957667855368,
+                        "contribution": 0.10728340189238876
+                      }
+                    ],
+                    "unshown_contribution": 0.0,
+                    "known_feature_count": 5,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 5,
+                    "text_characters": 34,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                },
+                "crisismmd_humanitarian": {
+                  "model_id": "crisismmd_humanitarian",
+                  "dataset": "crisismmd",
+                  "task": "humanitarian",
+                  "status": "predicted",
+                  "label": "affected_individuals",
+                  "raw_label": "affected_individuals",
+                  "confidence": 0.9617587823700939,
+                  "classes": [
+                    "affected_individuals",
+                    "infrastructure_and_utility_damage",
+                    "injured_or_dead_people",
+                    "missing_or_found_people",
+                    "not_humanitarian",
+                    "other_relevant_information",
+                    "rescue_volunteering_or_donation_effort",
+                    "vehicle_damage"
+                  ],
+                  "raw_probabilities": {
+                    "affected_individuals": 0.8191148990779359,
+                    "infrastructure_and_utility_damage": 0.012337368005445158,
+                    "injured_or_dead_people": 0.02427906600124017,
+                    "missing_or_found_people": 0.007153060536702985,
+                    "not_humanitarian": 0.023404457170877916,
+                    "other_relevant_information": 0.03043881967431971,
+                    "rescue_volunteering_or_donation_effort": 0.07677028460798604,
+                    "vehicle_damage": 0.006502044925492124
+                  },
+                  "calibrated_probabilities": {
+                    "affected_individuals": 0.9617587823700939,
+                    "infrastructure_and_utility_damage": 9.719450660674583e-05,
+                    "injured_or_dead_people": 0.0003254026939298818,
+                    "missing_or_found_people": 0.0001660002631699086,
+                    "not_humanitarian": 0.00470954977998903,
+                    "other_relevant_information": 0.01111282024560514,
+                    "rescue_volunteering_or_donation_effort": 0.02175307266331628,
+                    "vehicle_damage": 7.717747728911815e-05
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [],
+                  "warnings": [],
+                  "model_version": "research-v2/crisismmd/humanitarian",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "1b36ff64be3cef11e8b4c25e9980575dae45894231a7bce36312a6876d34d7e5",
+                    "metadata_sha256": "3a8d4a349865a39cd44543f7108369e3c862e4372641d467846f9dec9950a081",
+                    "calibration_sha256": "5b08bb1a6f7fef0be75c63cace690ccea77bcfafb28135f27db6df393507a214",
+                    "model_version": "research-v2/crisismmd/humanitarian",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "affected_individuals",
+                    "unit": "class_logit",
+                    "intercept": 0.19363537050538063,
+                    "linear_score": 3.3132754287207042,
+                    "terms": [
+                      {
+                        "feature": "survivors",
+                        "transformed_value": 0.5484772506106808,
+                        "coefficient": 2.4010524612362785,
+                        "contribution": 1.3169226525108821
+                      },
+                      {
+                        "feature": "shelter",
+                        "transformed_value": 0.5915370054732406,
+                        "coefficient": 1.684142120690382,
+                        "contribution": 0.9962323868645415
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.49866166102685805,
+                        "coefficient": 1.7256102066717518,
+                        "contribution": 0.8604956519438356
+                      },
+                      {
+                        "feature": "earthquake",
+                        "transformed_value": 0.31716434941562216,
+                        "coefficient": -0.17029225763693479,
+                        "contribution": -0.05401063310393594
+                      }
+                    ],
+                    "unshown_contribution": 4.440892098500626e-16,
+                    "known_feature_count": 4,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 4,
+                    "text_characters": 34,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                }
+              },
+              "task_errors": [],
+              "review_needed": false,
+              "screening_suppressed": false,
+              "retained": true,
+              "verification_status": "unverified_report",
+              "shipment_exposure": "unknown",
+              "conflicts": [],
+              "execution_trace": [
+                {
+                  "model_id": "crisismmd_screening",
+                  "status": "ok",
+                  "model_executed": true
+                },
+                {
+                  "model_id": "crisismmd_humanitarian",
+                  "status": "ok",
+                  "model_executed": true
+                }
+              ],
+              "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "C",
+          "inputs": {
+            "incident_id": "C",
+            "dataset": "india_nepal",
+            "text": "Hurricane winds damaged houses and families need shelter."
+          },
+          "response": {
+            "service": "incident_analysis",
+            "request_id": "fe263495-772f-4476-be2b-22278ef96058",
+            "status": "review_required",
+            "result": {
+              "incident_id": "fe263495-772f-4476-be2b-22278ef96058",
+              "dataset": "india_nepal",
+              "tasks": {
+                "india_nepal_relevance": {
+                  "model_id": "india_nepal_relevance",
+                  "dataset": "india_nepal",
+                  "task": "disaster_relevance",
+                  "status": "predicted",
+                  "label": "disaster",
+                  "raw_label": "disaster",
+                  "confidence": 0.981015732865035,
+                  "classes": [
+                    "disaster",
+                    "non_disaster"
+                  ],
+                  "raw_probabilities": {
+                    "disaster": 0.9225151244270091,
+                    "non_disaster": 0.07748487557299093
+                  },
+                  "calibrated_probabilities": {
+                    "disaster": 0.981015732865035,
+                    "non_disaster": 0.018984267134965056
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "f42188251b3189599af7e1a1b0ca8090208ede41e6df22408dbaba681e0c9c59",
+                    "metadata_sha256": "5aae214f084e302597d0ef8bfe36da6bbba6ab9cfc2d6d2578630cced1f3aa2c",
+                    "calibration_sha256": "1160766728a6eac112d33821005e4a74a6f3fab3eb46a6b85467dd78bad2c43b",
+                    "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "disaster",
+                    "unit": "log_odds",
+                    "intercept": -0.5437132111798907,
+                    "linear_score": 2.4770210074057033,
+                    "terms": [
+                      {
+                        "feature": "hurricane",
+                        "transformed_value": 0.23610900871527066,
+                        "coefficient": 3.3934003462411018,
+                        "contribution": 0.8012123919250428
+                      },
+                      {
+                        "feature": "damaged",
+                        "transformed_value": 0.27144313277686033,
+                        "coefficient": 2.1012441143475056,
+                        "contribution": 0.5703682851274262
+                      },
+                      {
+                        "feature": "shelter",
+                        "transformed_value": 0.25660473638560066,
+                        "coefficient": 2.1419813572270527,
+                        "contribution": 0.5496425615141189
+                      },
+                      {
+                        "feature": "winds",
+                        "transformed_value": 0.26715947746287905,
+                        "coefficient": 1.5185036125234566,
+                        "contribution": 0.4056826316472608
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.19888302652550188,
+                        "coefficient": 1.214095873935627,
+                        "contribution": 0.24146306190044167
+                      },
+                      {
+                        "feature": "houses",
+                        "transformed_value": 0.310314516827061,
+                        "coefficient": 0.4928280990278299,
+                        "contribution": 0.15293171342862003
+                      },
+                      {
+                        "feature": "houses and",
+                        "transformed_value": 0.40419445889097194,
+                        "coefficient": 0.29052009121950967,
+                        "contribution": 0.11742661106742552
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.13542385484594602,
+                        "coefficient": 0.772248634709419,
+                        "contribution": 0.10458088701186834
+                      },
+                      {
+                        "feature": "need shelter",
+                        "transformed_value": 0.4401389898027478,
+                        "coefficient": 0.1527620356270728,
+                        "contribution": 0.06723652804111119
+                      },
+                      {
+                        "feature": "families",
+                        "transformed_value": 0.27170910571189066,
+                        "coefficient": 0.10344701102050569,
+                        "contribution": 0.028107494852949697
+                      }
+                    ],
+                    "unshown_contribution": -0.01791794793067103,
+                    "known_feature_count": 11,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 11,
+                    "text_characters": 57,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                },
+                "india_nepal_type": {
+                  "model_id": "india_nepal_type",
+                  "dataset": "india_nepal",
+                  "task": "disaster_type",
+                  "status": "review_required",
+                  "label": null,
+                  "raw_label": null,
+                  "confidence": null,
+                  "classes": [
+                    "earthquake",
+                    "flood"
+                  ],
+                  "raw_probabilities": {},
+                  "calibrated_probabilities": {},
+                  "calibration_method": "",
+                  "reason_codes": [
+                    "TYPE_SCOPE_REQUIRES_REVIEW"
+                  ],
+                  "warnings": [
+                    "No flood/earthquake prediction was forced. Hazard-word guarding is conservative and does not verify an event."
+                  ],
+                  "model_version": "",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "domain_eligibility": "user_supplied",
+                    "type_eligibility": "unconfirmed_or_unsupported"
+                  },
+                  "explanation": {},
+                  "details": {
+                    "disaster_type_hint": null,
+                    "model_executed": false
+                  }
+                },
+                "india_nepal_humanitarian": {
+                  "model_id": "india_nepal_humanitarian",
+                  "dataset": "india_nepal",
+                  "task": "humanitarian_information",
+                  "status": "review_required",
+                  "label": null,
+                  "raw_label": "infrastructure_and_utilities",
+                  "confidence": 0.4891337935803901,
+                  "classes": [
+                    "donations_and_volunteering",
+                    "food_and_medicine",
+                    "infrastructure_and_utilities",
+                    "other_useful_information",
+                    "sympathy_and_support"
+                  ],
+                  "raw_probabilities": {
+                    "donations_and_volunteering": 0.09453349257947243,
+                    "food_and_medicine": 0.398767779125805,
+                    "infrastructure_and_utilities": 0.4516143394037056,
+                    "other_useful_information": 0.029876274724843752,
+                    "sympathy_and_support": 0.025208114166173187
+                  },
+                  "calibrated_probabilities": {
+                    "donations_and_volunteering": 0.03811090661644615,
+                    "food_and_medicine": 0.45097930662129904,
+                    "infrastructure_and_utilities": 0.4891337935803901,
+                    "other_useful_information": 0.018170321617804457,
+                    "sympathy_and_support": 0.0036056715640601644
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [
+                    "LOW_CONFIDENCE"
+                  ],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "7c180e51c1be9432f1dce7fc1769c3cab8ca3919fd5db716001833ab21ca523e",
+                    "metadata_sha256": "5c994439261c0f9e7dd4e3a6af66cd584352f3c88265d954c8e1b23e0986620d",
+                    "calibration_sha256": "2fd8c10c56630c33244f04c74403324c51065e735b23859083471289701df6e8",
+                    "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "infrastructure_and_utilities",
+                    "unit": "class_logit",
+                    "intercept": -0.18873016230252676,
+                    "linear_score": 1.457950058940676,
+                    "terms": [
+                      {
+                        "feature": "damaged",
+                        "transformed_value": 0.6277334905732455,
+                        "coefficient": 3.3616203086890053,
+                        "contribution": 2.1102016503552603
+                      },
+                      {
+                        "feature": "need",
+                        "transformed_value": 0.4094193196152974,
+                        "coefficient": -1.7453543149587452,
+                        "contribution": -0.7145817761180329
+                      },
+                      {
+                        "feature": "shelter",
+                        "transformed_value": 0.5359455566380205,
+                        "coefficient": 0.44379098728302613,
+                        "contribution": 0.2378478077103381
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.3887014868230358,
+                        "coefficient": 0.03399148123570884,
+                        "contribution": 0.013212539295637347
+                      }
+                    ],
+                    "unshown_contribution": 0.0,
+                    "known_feature_count": 4,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 4,
+                    "text_characters": 57,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                }
+              },
+              "task_errors": [],
+              "review_needed": true,
+              "screening_suppressed": false,
+              "retained": true,
+              "verification_status": "unverified_report",
+              "shipment_exposure": "unknown",
+              "conflicts": [],
+              "execution_trace": [
+                {
+                  "model_id": "india_nepal_relevance",
+                  "status": "ok",
+                  "model_executed": true
+                },
+                {
+                  "model_id": "india_nepal_type",
+                  "status": "review_required",
+                  "model_executed": false
+                },
+                {
+                  "model_id": "india_nepal_humanitarian",
+                  "status": "review_required",
+                  "model_executed": true
+                }
+              ],
+              "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        },
+        {
+          "reference": "D",
+          "inputs": {
+            "incident_id": "D",
+            "dataset": "crisismmd",
+            "text": "Enjoying music and dinner with friends."
+          },
+          "response": {
+            "service": "incident_analysis",
+            "request_id": "a21f28e3-e05a-420f-845e-dcc57d0f724a",
+            "status": "review_required",
+            "result": {
+              "incident_id": "a21f28e3-e05a-420f-845e-dcc57d0f724a",
+              "dataset": "crisismmd",
+              "tasks": {
+                "crisismmd_screening": {
+                  "model_id": "crisismmd_screening",
+                  "dataset": "crisismmd",
+                  "task": "informative",
+                  "status": "review_required",
+                  "label": null,
+                  "raw_label": "not_informative",
+                  "confidence": 0.7877180975018135,
+                  "classes": [
+                    "informative",
+                    "not_informative"
+                  ],
+                  "raw_probabilities": {
+                    "informative": 0.2057670705871547,
+                    "not_informative": 0.7942329294128453
+                  },
+                  "calibrated_probabilities": {
+                    "informative": 0.21228190249818646,
+                    "not_informative": 0.7877180975018135
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [
+                    "LOW_CONFIDENCE"
+                  ],
+                  "warnings": [],
+                  "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "95c549cd08913d1a27df0a9e0a7b7a437d18cd17001e165f12891742a473a9fa",
+                    "metadata_sha256": "acdb80778083715e186110f06ea864445236b2e12338cc5cf8f117c01dd8cfe3",
+                    "calibration_sha256": "e7ff7f8df978d5573eb1b13c2b3bd9076a51ab93a44273f80c38224b5ff8eb2c",
+                    "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "not_informative",
+                    "unit": "log_odds",
+                    "intercept": -0.09987858135255293,
+                    "linear_score": 1.3506319764734893,
+                    "terms": [
+                      {
+                        "feature": "music",
+                        "transformed_value": 0.461537076343105,
+                        "coefficient": 1.249388533203181,
+                        "contribution": 0.5766391308311966
+                      },
+                      {
+                        "feature": "dinner",
+                        "transformed_value": 0.48426628937561,
+                        "coefficient": 0.6557580395515868,
+                        "contribution": 0.3175615125418715
+                      },
+                      {
+                        "feature": "friends",
+                        "transformed_value": 0.4186933769751751,
+                        "coefficient": 0.5274142671822374,
+                        "contribution": 0.22082486059141823
+                      },
+                      {
+                        "feature": "enjoying",
+                        "transformed_value": 0.5343902044204294,
+                        "coefficient": 0.38008666043805067,
+                        "contribution": 0.20311458816896824
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.19103992066182018,
+                        "coefficient": 0.45862927268813136,
+                        "contribution": 0.08761649986752891
+                      },
+                      {
+                        "feature": "with",
+                        "transformed_value": 0.23472622849860122,
+                        "coefficient": 0.1906645291040647,
+                        "contribution": 0.044753965825058896
+                      }
+                    ],
+                    "unshown_contribution": 0.0,
+                    "known_feature_count": 6,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 6,
+                    "text_characters": 39,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                },
+                "crisismmd_humanitarian": {
+                  "model_id": "crisismmd_humanitarian",
+                  "dataset": "crisismmd",
+                  "task": "humanitarian",
+                  "status": "review_required",
+                  "label": null,
+                  "raw_label": "not_humanitarian",
+                  "confidence": 0.7250671860441289,
+                  "classes": [
+                    "affected_individuals",
+                    "infrastructure_and_utility_damage",
+                    "injured_or_dead_people",
+                    "missing_or_found_people",
+                    "not_humanitarian",
+                    "other_relevant_information",
+                    "rescue_volunteering_or_donation_effort",
+                    "vehicle_damage"
+                  ],
+                  "raw_probabilities": {
+                    "affected_individuals": 0.12885577223609956,
+                    "infrastructure_and_utility_damage": 0.09679770688611851,
+                    "injured_or_dead_people": 0.04442266358011892,
+                    "missing_or_found_people": 0.020128147422868288,
+                    "not_humanitarian": 0.4130234019482858,
+                    "other_relevant_information": 0.1145112658424754,
+                    "rescue_volunteering_or_donation_effort": 0.140590937634621,
+                    "vehicle_damage": 0.041670104449412534
+                  },
+                  "calibrated_probabilities": {
+                    "affected_individuals": 0.02296561687298457,
+                    "infrastructure_and_utility_damage": 0.014432824413815793,
+                    "injured_or_dead_people": 0.0014260115735877331,
+                    "missing_or_found_people": 0.0009442770825159095,
+                    "not_humanitarian": 0.7250671860441289,
+                    "other_relevant_information": 0.1437154259481889,
+                    "rescue_volunteering_or_donation_effort": 0.08850028328160069,
+                    "vehicle_damage": 0.0029483747831775607
+                  },
+                  "calibration_method": "sigmoid_ovr",
+                  "reason_codes": [
+                    "LOW_CONFIDENCE"
+                  ],
+                  "warnings": [],
+                  "model_version": "research-v2/crisismmd/humanitarian",
+                  "provenance": {
+                    "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                    "model_sha256": "1b36ff64be3cef11e8b4c25e9980575dae45894231a7bce36312a6876d34d7e5",
+                    "metadata_sha256": "3a8d4a349865a39cd44543f7108369e3c862e4372641d467846f9dec9950a081",
+                    "calibration_sha256": "5b08bb1a6f7fef0be75c63cace690ccea77bcfafb28135f27db6df393507a214",
+                    "model_version": "research-v2/crisismmd/humanitarian",
+                    "artifact_origin": "application-owned locally trained model",
+                    "domain_eligibility": "user_supplied",
+                    "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                  },
+                  "explanation": {
+                    "available": true,
+                    "explained_class": "not_humanitarian",
+                    "unit": "class_logit",
+                    "intercept": 1.0575535775243239,
+                    "linear_score": 1.565129009318563,
+                    "terms": [
+                      {
+                        "feature": "music",
+                        "transformed_value": 0.461537076343105,
+                        "coefficient": 0.46267895210190646,
+                        "contribution": 0.2135434908386054
+                      },
+                      {
+                        "feature": "dinner",
+                        "transformed_value": 0.48426628937561,
+                        "coefficient": 0.19594425295432202,
+                        "contribution": 0.09488919630266543
+                      },
+                      {
+                        "feature": "enjoying",
+                        "transformed_value": 0.5343902044204294,
+                        "coefficient": 0.16303510071680463,
+                        "contribution": 0.08712436079975852
+                      },
+                      {
+                        "feature": "and",
+                        "transformed_value": 0.19103992066182018,
+                        "coefficient": 0.45250218920123986,
+                        "contribution": 0.08644598232430481
+                      },
+                      {
+                        "feature": "friends",
+                        "transformed_value": 0.4186933769751751,
+                        "coefficient": 0.1858852604969821,
+                        "contribution": 0.07782892744739155
+                      },
+                      {
+                        "feature": "with",
+                        "transformed_value": 0.23472622849860122,
+                        "coefficient": -0.22262755318286834,
+                        "contribution": -0.05225652591848645
+                      }
+                    ],
+                    "unshown_contribution": 0.0,
+                    "known_feature_count": 6,
+                    "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                  },
+                  "details": {
+                    "known_feature_count": 6,
+                    "text_characters": 39,
+                    "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                    "model_executed": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown"
+                  }
+                }
+              },
+              "task_errors": [],
+              "review_needed": true,
+              "screening_suppressed": false,
+              "retained": true,
+              "verification_status": "unverified_report",
+              "shipment_exposure": "unknown",
+              "conflicts": [],
+              "execution_trace": [
+                {
+                  "model_id": "crisismmd_screening",
+                  "status": "review_required",
+                  "model_executed": true
+                },
+                {
+                  "model_id": "crisismmd_humanitarian",
+                  "status": "review_required",
+                  "model_executed": true
+                }
+              ],
+              "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+            },
+            "error": null,
+            "schema_version": "1.0"
+          }
+        }
+      ],
+      "count": 4,
+      "taxonomies_merged": false,
+      "eligibility": "user_supplied"
+    }
+  },
+  "queues": {
+    "shipments": [
+      {
+        "Reference": "A",
+        "Dataset": "dataco",
+        "Queue": "Accepted model output",
+        "Late-risk estimate": 0.9521542262235982,
+        "Raw suggestion": "1",
+        "Error": ""
+      },
+      {
+        "Reference": "B",
+        "Dataset": "dataco",
+        "Queue": "Failed",
+        "Late-risk estimate": null,
+        "Raw suggestion": "",
+        "Error": "INPUT_INVALID"
+      },
+      {
+        "Reference": "C",
+        "Dataset": "dataco",
+        "Queue": "Review required",
+        "Late-risk estimate": 0.527203518458028,
+        "Raw suggestion": "1",
+        "Error": ""
+      }
+    ],
+    "incidents": [
+      {
+        "Reference": "A",
+        "Dataset": "india_nepal",
+        "Queue": "Accepted model output",
+        "Late-risk estimate": null,
+        "Raw suggestion": "relevance: disaster; type: flood; humanitarian: donations_and_volunteering",
+        "Error": ""
+      },
+      {
+        "Reference": "B",
+        "Dataset": "crisismmd",
+        "Queue": "Accepted model output",
+        "Late-risk estimate": null,
+        "Raw suggestion": "screening: informative; humanitarian: affected_individuals",
+        "Error": ""
+      },
+      {
+        "Reference": "C",
+        "Dataset": "india_nepal",
+        "Queue": "Review required",
+        "Late-risk estimate": null,
+        "Raw suggestion": "relevance: disaster; type: None; humanitarian: infrastructure_and_utilities",
+        "Error": ""
+      },
+      {
+        "Reference": "D",
+        "Dataset": "crisismmd",
+        "Queue": "Review required",
+        "Late-risk estimate": null,
+        "Raw suggestion": "screening: not_informative; humanitarian: not_humanitarian",
+        "Error": ""
+      }
+    ]
+  }
+}

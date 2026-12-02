@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>ChainShield Version 4 review guide</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:17px/1.65 system-ui;background:#f4f7fb;color:#17283d}pre{white-space:pre-wrap;background:white;border:1px solid #ccd6e2;padding:28px;border-radius:14px}a{color:#1259aa}</style><h1>ChainShield Version 4</h1><p>Dataset replay + hypothetical sandbox + bounded agent missions.</p><pre># ChainShield Version 4: source-connected agent workspace
+
+Version 4 is a separate local-review application. Versions 1, 2 and 3 remain available for comparison. The interface uses existing frozen models, shared services, pinned retrieval assets and actual LangGraph execution; no training or provider call is needed for this review.
+
+## Stop the old version and launch Version 4
+
+Press **Ctrl+C** in the PowerShell terminal running the old app. Wait for the prompt, then paste this entire block:
+
+```powershell
+Set-Location -LiteralPath &#x27;C:\DevTools\Codex\workspace\project-2&#x27;
+.\.venv-rag\Scripts\python.exe -B -m streamlit run app_v4.py --server.address 127.0.0.1 --server.headless true -- --local-review
+```
+
+Open **http://127.0.0.1:8501**. Closing the browser alone does not stop the server. Keep the terminal open. To compare alongside another running version, insert `--server.port 8504` before `-- --local-review` and open http://127.0.0.1:8504. Our temporary startup test server has already stopped; it did not stop your existing app.
+
+## Two explicit source modes
+
+**Dataset replay** is the default: 24 actual DataCo development orders plus six India-Nepal and six CrisisMMD development text records. The sample is fixed by record identifiers, not selected for attractive predictions. Each record retains source provenance and original dates/text/annotations. Shipment inputs contain only the identifier, shipping mode and scheduled days required by the frozen runtime model. Historical outcomes and text annotations are compared only after inference. These selected-example comparisons are not a new accuracy estimate or final-test evaluation.
+
+**Hypothetical sandbox** retains the 24 invented orders and eight invented messages used in Version 3. It permits explicit scenario exploration. Synthetic records have no invented ground-truth outcomes. Each mode has its own session board, estimates and investigations. Switching modes preserves each board during that live session.
+
+The dataset replay is a demonstration sample, not a complete operational shipping feed. Source records across datasets do not establish a real business association. Original order dates are not shifted into disaster timelines. Hypothetical overrides remain separate; annotations never become exposure verification.
+
+## Connected review flow
+
+1. In **Mission control**, confirm the declared input suitability and click **Analyze this source mode**. Replay runs 24 shipment calls, 12 text-analysis calls and one guidance retrieval. Navigation does not repeat these computations.
+2. In **Source portfolio**, inspect model-derived charts, the selected order, original source metadata, text records and post-inference reference comparisons. Empty/uncomputed states remain explicit. Model review flags are not confirmed delayed shipments.
+3. In **Agent workspace**, select an objective, optional India-Nepal and CrisisMMD records, a guidance question and hypothetical planning assumptions. Associations remain hypothetical. Review the exact plan and tool inputs, then tick **Approve this exact agent plan** and run it.
+4. Inspect the briefing, next review actions, service outputs, probabilities, explanations, retrieved evidence, constraint results, reference comparisons and execution trace. Different objectives invoke different tool sets.
+5. In **Evidence &amp; provenance**, inspect sources and bookmark evidence for the selected order. Return to the workspace: the last executed record selections and planning context are restored, but a fresh plan approval is required after leaving the page. Add a review handover with an explicit user note.
+6. In **Research &amp; audit**, inspect the saved frozen final-test results and model limitations separately from selected-example replay diagnostics.
+
+## Four bounded agent objectives
+
+| Objective | Tool routing |
+|---|---|
+| Shipment investigation | Shipment model, selected incident models, retrieval and optional hypothetical constraints; combined report and integrity checks. |
+| Signal triage | Selected text records, retrieval and reporting; omits shipment inference and scenario planning. |
+| Response feasibility | Hypothetical constraints plus optional retrieval and report; omits shipment/text inference. |
+| Prediction audit | Shipment and/or selected text predictions, reference comparisons and integrity reporting; omits retrieval and scenario planning. |
+
+A real five-step LangGraph supervisor confirms the approved plan, executes the existing service workflow, checks integrity and compares references, prepares a deterministic briefing, then proposes review tasks. The underlying shared workflow retains its six-step trace. This planner is bounded and rule-based; it is not unrestricted LLM autonomy. No carrier message, purchase, approval or other external action executes. The frontend does not duplicate inference logic.
+
+Changes to plan inputs require a new approval. Missions are bound to the source manifest, source mode and selected order. Three mission records per order are retained with a bounded session size. Switching records does not rewrite original portfolio estimates. Hypothetical costs are synthetic INR assumptions, not vendor quotes or predicted benefits.
+
+## Data provenance and restrictions
+
+The bundle `data/demo/dataset-replay.v1.json` contains source-file hashes, prepared-row identifiers, partition and attribution metadata. Its SHA is pinned in `configs/deployment/dashboard.v4.json`. The builder is `scripts/build_dataset_replay.py`; it consumes prepared local development records at build time. The app reads the frozen small bundle and does not require those full training tables at runtime.
+
+DataCo and India-Nepal metadata report CC BY 4.0. CrisisMMD metadata reports CC BY-NC-SA 4.0; preserve attribution and the noncommercial/share-alike restrictions. This academic review does not certify commercial use or complete publication clearance. Names, customer addresses and direct tweet IDs are omitted. Selected text excludes account handles; original CrisisMMD t.co links remain as text so inference inputs are not rewritten. Images and linked pages are not fetched. Source annotations describe dataset judgments, not independently verified events.
+
+## Verification and remaining delivery work
+
+487 regression tests passed. After the final table-format adjustment, all 26 focused mission/Version 4 tests passed. Eight actual-service missions covered four objectives in both modes with unchanged portfolio predictions. The actual-model UI journey scored 24 orders and 12 messages, rendered eight portfolio charts, retained selected context, isolated modes and required renewed approval after navigation. Loopback health and root HTTP responses were both 200; only the owned test process was stopped.
+
+External requests were blocked during service and primary regression checks. No packages were installed, models trained, or paid generation calls made. The actual UI journey preceded a final display-only conversion of mixed numeric/text labels; the focused tests cover the resulting code. Existing embedding API deprecation and bare Streamlit test-context warnings remain informational. A mixed-label Arrow conversion warning was corrected in the display layer.
+
+Verification files are in `artifacts/dashboard/ui-v4/`. Old UI and live Luna binding hashes remain unchanged. Human visual/semantic acceptance remains open. This version intentionally retains the local-review gate: login/roles, session-only provider-key UI, investigation download/re-upload, application report exports, Linux/runtime packaging and public GitHub/Streamlit hosted acceptance are still tracked delivery work. Live written Luna guidance is not connected to this Version 4 interface yet; retrieval, predictions and deterministic agent briefings work without it.
+
+Session changes are temporary. They can be lost on server restart, browser-session expiry or cache/session reset. Persistent download/re-upload continuity is a subsequent delivery task, not an implemented promise in Version 4.
+</pre></html>

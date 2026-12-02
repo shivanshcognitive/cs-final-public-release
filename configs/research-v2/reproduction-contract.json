@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "role": "Expected semantic digests only; no local paths, data, model files or runtime dependency",
+  "reference": {
+    "dataco": {
+      "canonical_semantic_sha256": "43fa2ad26ba100004b27b2f25e72da9a43500b58e649a4a959bb1d64c995f907",
+      "final_test_identity_label_sha256": "78693994b459830a0266e652d67236ada04373e92d45c2c500b0c0bf970bce09"
+    },
+    "india_nepal": {
+      "canonical_semantic_sha256": "8a6d24afa447facedf7c1f85736450ee03b45b2f1589e3a2a0ef990714734c0b",
+      "final_test_identity_label_sha256": "3ef11364fa7ed34be4160ec45754e818310affd16883dbce15810009c76ae8ae"
+    },
+    "crisismmd": {
+      "canonical_semantic_sha256": "a04fd48d48a84daaa1fe797320c01c6d5973f97149a36ad82c25e8d4840d203e",
+      "final_test_identity_label_sha256": "d9fae0bad4b997650be1e9e00bbd11413f9de7989a8487d4434f167d6d5d765b"
+    }
+  }
+}

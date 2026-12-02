@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>ChainShield v2 verification</title><style>body{font:17px/1.65 system-ui;color:#17324f;background:#f4f7fb;max-width:1240px;margin:30px auto;padding:20px}h1{font-size:36px}h2{border-top:1px solid #c9d8e5;padding-top:25px;margin-top:38px}nav{padding:18px;background:#102e46;border-radius:12px}nav a{color:#d9f1f6}a{color:#176b87}pre{background:#102e46;color:#e5f4fa;padding:20px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;background:white;width:100%}td,th{border:1px solid #d5e1eb;padding:13px;text-align:left;vertical-align:top}th{background:#e8f0f7}.hero{padding:28px;background:linear-gradient(120deg,#102e46,#176b87);border-radius:16px;color:white}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin:20px 0}.card{background:white;border:1px solid #d5e1eb;padding:20px;border-radius:12px}.stat{font-size:30px;font-weight:bold}</style><div class="hero"><h1>Version 2 / enriched investigation workspace</h1><p>Seven workspaces, six synthetic demonstration contexts, shared verified models and bounded case history. Local review only.</p></div><div class="grid"><div class="card"><div class="stat">436</div>Passing regression tests</div><div class="card"><div class="stat">13</div>Charts in the actual combined UI check</div><div class="card"><div class="stat">0</div>New dependencies, training or paid calls</div></div><nav><a href="../../../docs/dashboard/local-review-v2.html">Start / review guide</a> | <a href="verification.json">Verification JSON</a> | <a href="real-analyses.json">Real model/batch results</a> | <a href="ui-real-smoke.json">Actual UI case</a> | <a href="server-smoke.json">Startup check</a></nav><h2>Recorded verification</h2><pre>{
+  &quot;tests_run&quot;: 436,
+  &quot;failures&quot;: 0,
+  &quot;errors&quot;: 0,
+  &quot;real_analysis_checks&quot;: {
+    &quot;comparison_four_profiles&quot;: true,
+    &quot;comparison_no_benefit_claim&quot;: true,
+    &quot;historical_outcomes_separate&quot;: true,
+    &quot;invalid_numeric_row_retained&quot;: true,
+    &quot;unknown_shipping_mode_requires_review&quot;: true,
+    &quot;four_incident_messages_retained&quot;: true,
+    &quot;unsupported_type_not_forced&quot;: true,
+    &quot;six_frozen_scorecard_tasks&quot;: true
+  },
+  &quot;real_UI_workflow_charts&quot;: 13,
+  &quot;real_UI_workflow_nodes&quot;: 6,
+  &quot;real_UI_note_and_bookmark_verified&quot;: true,
+  &quot;version_1_and_live_service_bindings_unchanged&quot;: true,
+  &quot;new_dependencies&quot;: 0,
+  &quot;live_calls&quot;: 0,
+  &quot;classifier_training&quot;: false,
+  &quot;cost_usd&quot;: 0
+}</pre><p>Manual browser visual review, authenticated access and public hosting are pending. This page is an evidence summary, not a screenshot or a substitute for the running application.</p>

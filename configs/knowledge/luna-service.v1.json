@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "live_enabled": false,
+  "model": "openai/gpt-6-luna",
+  "max_calls": null,
+  "max_output_tokens": 2048,
+  "max_input_bytes": 40000,
+  "max_response_bytes": 131072,
+  "timeout_seconds": 60,
+  "key_cap_usd": null,
+  "per_request_reservation_usd": 0.0,
+  "automatic_retries": 0,
+  "reasoning_effort": "none",
+  "public_synthetic_only": true
+}

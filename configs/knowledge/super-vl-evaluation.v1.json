@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "source_prepared": "artifacts/reporting/free-comparison-v1/prepared.json",
+  "source_sha256": "85473fc1b8044417e06e2c728f3359bf1377222eec3b2bbdef6d781368158b3e",
+  "max_requests": 12,
+  "max_output_tokens": 2048,
+  "timeout_seconds": 60,
+  "automatic_retries": 0,
+  "minimum_spacing_seconds": 6,
+  "reasoning_enabled": false,
+  "allow_data_collection": true,
+  "public_synthetic_only": true,
+  "paid_fallbacks": false,
+  "stop_on_first_failure": true
+}

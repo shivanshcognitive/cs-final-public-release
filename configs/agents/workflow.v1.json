@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "workflow_version": "bounded-agents-v1",
+  "engine": "langgraph",
+  "langgraph_version": "1.2.24",
+  "max_graph_steps": 10,
+  "max_incidents": 2,
+  "max_request_characters": 100000,
+  "automatic_retries": 0,
+  "checkpointer_enabled": false,
+  "external_tracing_enabled": false,
+  "action_execution_enabled": false,
+  "generation_default": false
+}

@@ -1,0 +1,21 @@
+{
+  "files_in_manifest": 908,
+  "total_candidate_bytes": 292716815,
+  "manifest_sha256": "bc22f6be1528621e3a0641593bdd7390a893319571c128ae64129b7212a5f698",
+  "bootstrap_sha256": "7c03c24e2947e4b06e2fc49ec88aae9c37bd650e1eadfcda239c1bc6e2395d71",
+  "full_final_hash_verification": {
+    "files_verified": 908,
+    "full_hash_verification": true,
+    "release_id": "chainshield-academic-20261127-rc1"
+  },
+  "temporary_preview_repository": "https://github.com/shivanshcognitive/combat01",
+  "final_repository_pending": true,
+  "application_and_asset_bytes_unchanged_after_runtime_checks": true,
+  "final_packaging_tests": {
+    "tests_run": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 2.603
+  }
+}

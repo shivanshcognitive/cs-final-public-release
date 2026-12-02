@@ -1,0 +1,21 @@
+{
+  "entrypoint": "launch_cloud.py",
+  "modules_loaded_from_candidate": true,
+  "integrity_bootstrap_passed": true,
+  "unauthenticated_board_access_blocked": true,
+  "actual_orders_scored": 24,
+  "actual_messages_analyzed": 12,
+  "portfolio_charts": 8,
+  "actual_agent_mission": true,
+  "all_report_download_formats": true,
+  "mock_luna_draft_validated": true,
+  "mock_requests": 2,
+  "logout_cleared_session": true,
+  "external_network_blocked_during_interface_checks": true,
+  "health_http": 200,
+  "root_http": 200,
+  "owned_server_stopped": true,
+  "other_servers_unchanged": true,
+  "provider_live_calls": 0,
+  "linux_execution": false
+}

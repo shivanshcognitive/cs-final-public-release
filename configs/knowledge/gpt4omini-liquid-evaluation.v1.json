@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "openai/gpt-4o-mini",
+      "max_output_tokens": 2048,
+      "timeout_seconds": 30,
+      "allow_data_collection": false
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "max_output_tokens": 8192,
+      "timeout_seconds": 60,
+      "allow_data_collection": true
+    }
+  ],
+  "max_requests_per_model": 12,
+  "max_total_requests": 24,
+  "budget_usd": 0.1,
+  "automatic_retries": 0,
+  "stop_model_on_first_failure": true,
+  "source_prepared": "artifacts/reporting/free-comparison-v1/prepared.json",
+  "source_prepared_sha256": "85473fc1b8044417e06e2c728f3359bf1377222eec3b2bbdef6d781368158b3e",
+  "minimum_spacing_seconds": 6
+}

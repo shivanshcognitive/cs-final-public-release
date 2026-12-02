@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "status": "design_not_installed_not_indexed",
+  "device": "cpu",
+  "knowledge_documents_target": [
+    15,
+    25
+  ],
+  "embedding": {
+    "candidate": "sentence-transformers/all-MiniLM-L6-v2",
+    "candidate_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions_expected": 384,
+    "verified_card_default_wordpieces": 256,
+    "runtime_limit_must_be_checked": true,
+    "initial_chunk_candidates_tokens": [
+      160,
+      220
+    ],
+    "overlap_candidate_tokens": 32,
+    "chunk_rule": "Account for title/section prefix and special tokens; reject truncation before indexing"
+  },
+  "retrieval": {
+    "primary": "FAISS IndexFlatIP with normalized vectors",
+    "lexical_comparator": "TF-IDF retrieval baseline, explicitly not a replacement for semantic retrieval",
+    "top_k": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "default_top_k": 5,
+    "metadata_filters": [
+      "source_kind",
+      "authority",
+      "category",
+      "geography",
+      "dataset_scope",
+      "version"
+    ],
+    "similarity_interpretation": "Uncalibrated relevance score; not factual confidence or claim support"
+  },
+  "evaluation": {
+    "question_count": 40,
+    "draft_development": 28,
+    "draft_heldout": 12,
+    "required_review": "source applicability, rights, relevant source/chunk gold, answer rubric and independent/human review",
+    "retrieval_metrics": [
+      "document and chunk Recall@K",
+      "Hit@K",
+      "MRR",
+      "latency"
+    ],
+    "generation_metrics": [
+      "citation resolution",
+      "reviewed claim support",
+      "completeness",
+      "abstention correctness",
+      "unsupported claims",
+      "provider cost/latency"
+    ],
+    "targets": {
+      "Recall@5": 0.8,
+      "grounded_claim_fraction": 0.9
+    },
+    "targets_achieved": false
+  },
+  "generation": {
+    "provider": null,
+    "enabled": false,
+    "requires": [
+      "Explicit provider/model selection",
+      "Credential configuration without logging secrets",
+      "Approved cost/token limits",
+      "Approved external provider requests"
+    ],
+    "fallback": "Return evidence and generation_unavailable; never substitute canned text for a real generative run"
+  },
+  "immutability": {
+    "raw_supervised_datasets_changed": false,
+    "saved_classifiers_changed": false,
+    "sealed_classifier_test_results_changed": false,
+    "source_index_and_benchmark_freezes_separate": true
+  },
+  "environment": {
+    "new_project_environment": "project-2/.venv-rag",
+    "preserve": ".venv-training and core saved-model serialization versions",
+    "dependency_resolution": "Propose compatible pinned packages in the new environment; stop if frozen ML libraries would change; install only after approval"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "version": "value-release-v1",
+  "status": "implementation_in_progress",
+  "three_values": {
+    "predictive": "Compare simple baselines and full-feature shipment probabilities; retain all six task results and limitations.",
+    "investigation": "Measure source retrieval, tool correctness, clarification, evidence support and bounded agent behavior.",
+    "operational": "Verify first-click results, context switching, associations, constraints, reports, continuation and hosted workflow."
+  },
+  "shipment_protocol": {
+    "source": "existing prepared research-v2 DataCo canonical.csv",
+    "features": "existing order-creation allowlist only",
+    "candidates": [
+      "majority",
+      "shipping_mode",
+      "shipping_only_lr_0.1",
+      "full_xgb_100_3"
+    ],
+    "split": "Original training records split chronologically by whole date into fit 60%, calibration 20%, assessment 20%; final historical train/dev/test membership unchanged.",
+    "calibration": "Choose identity versus sigmoid using a chronological holdout within calibration dates (first half fits, second half compares log loss; improvement must exceed 0.001). Refit chosen sigmoid on all calibration dates. Assessment labels never choose calibration.",
+    "primary": [
+      "log_loss",
+      "brier_score"
+    ],
+    "secondary": [
+      "macro_f1",
+      "roc_auc",
+      "reliability",
+      "within_shipping_profile_probability_range"
+    ],
+    "promotion": "Record paired date-block uncertainty and classification tradeoffs before a deployment decision. No automatic promotion for visual variety.",
+    "historical_final_test": "Previously inspected; any later comparison is reused-test evidence, not fresh unseen evaluation.",
+    "environment": "Existing .venv-training, CPU only"
+  },
+  "reported_issues": [
+    {
+      "id": "UI01",
+      "issue": "First-click classification and shipment result rendering",
+      "status": "fix_implemented_test_pending"
+    },
+    {
+      "id": "UI02",
+      "issue": "India-Nepal/CrisisMMD switching and visible context",
+      "status": "investigating"
+    },
+    {
+      "id": "UI03",
+      "issue": "Order-message association blocked in prior review",
+      "status": "test_pending"
+    },
+    {
+      "id": "UI04",
+      "issue": "Ambiguous step 8C observation: inspect planning, policy retrieval and review stage",
+      "status": "test_pending"
+    },
+    {
+      "id": "UI05",
+      "issue": "Research report selector absent for nested HTML files",
+      "status": "fix_implemented_test_pending"
+    },
+    {
+      "id": "UI06",
+      "issue": "Earlier preview follow-on navigation",
+      "status": "fix_implemented_test_pending"
+    },
+    {
+      "id": "UI07",
+      "issue": "Upload and fresh continuation not operator tested",
+      "status": "test_pending"
+    }
+  ],
+  "remaining": [
+    "CPU shipment comparison and decision",
+    "25?50 varied documented investigation cases without invented exposure",
+    "Three-value evidence views and measurements",
+    "Offline regression and actual asset verification",
+    "Live provider orchestration evaluation with privately supplied capped key",
+    "Independent publication package",
+    "New private repository push",
+    "Separate Streamlit deployment",
+    "Hosted acceptance and reviewer documentation"
+  ],
+  "external_resources": {
+    "new_private_repo": "awaiting URL",
+    "new_streamlit_app": "not deployed",
+    "live_provider_key": "not supplied to this process"
+  },
+  "claims": {
+    "verified_disaster_shipment_link": false,
+    "measured_business_savings": false,
+    "bug_free_guarantee": false
+  }
+}

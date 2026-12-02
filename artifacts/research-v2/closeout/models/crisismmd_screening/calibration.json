@@ -1,0 +1,144 @@
+{
+  "method": "sigmoid_ovr",
+  "parameters": [
+    {
+      "index": 1,
+      "coefficient": 1.4815839538359459,
+      "intercept": -0.6898495024464634
+    }
+  ],
+  "classes": [
+    "informative",
+    "not_informative"
+  ],
+  "fit_partition": "training_out_of_fold_only",
+  "oof_records": 8365,
+  "training_records": 8365,
+  "folds": [
+    {
+      "fold": 1,
+      "training": 5576,
+      "heldout": 2789,
+      "training_ids_sha256": "2e07e9ff934b4b797a3fda4f0a483d09b4ec05d1aa55c302d08f7b13a9f22a8f",
+      "heldout_ids_sha256": "56df280bf9ef9a429bc8ea85219ecddd4de984e9836e72ccb866d7be49d71e83"
+    },
+    {
+      "fold": 2,
+      "training": 5577,
+      "heldout": 2788,
+      "training_ids_sha256": "59d8e2ad6bb9105f4828a0646d7b28b730ef99b94db889c83a382228ecb3805e",
+      "heldout_ids_sha256": "9cad3447c1a351296517e439682f82973ed143ef9576ab33707d311488f1cd8d"
+    },
+    {
+      "fold": 3,
+      "training": 5577,
+      "heldout": 2788,
+      "training_ids_sha256": "534edf267d270394c8b676ed84503d7178c159e0b7664c55995421862e265081",
+      "heldout_ids_sha256": "bc405cb3004d08d0f9efe09e34c4f78f68964f3a237f6edfb19e531181af9f8b"
+    }
+  ],
+  "gate": {
+    "accepted": true,
+    "raw": {
+      "records": 1747,
+      "classes": [
+        "informative",
+        "not_informative"
+      ],
+      "accuracy": 0.7882083571837436,
+      "macro_f1": 0.7444371520748988,
+      "log_loss": 0.4899517641394842,
+      "multiclass_brier": 0.31726327410687105,
+      "classification_report": {
+        "informative": {
+          "precision": 0.8793969849246231,
+          "recall": 0.822884012539185,
+          "f1-score": 0.8502024291497976,
+          "support": 1276.0
+        },
+        "not_informative": {
+          "precision": 0.5913200723327305,
+          "recall": 0.6942675159235668,
+          "f1-score": 0.638671875,
+          "support": 471.0
+        },
+        "accuracy": 0.7882083571837436,
+        "macro avg": {
+          "precision": 0.7353585286286768,
+          "recall": 0.758575764231376,
+          "f1-score": 0.7444371520748988,
+          "support": 1747.0
+        },
+        "weighted avg": {
+          "precision": 0.801729998186912,
+          "recall": 0.7882083571837436,
+          "f1-score": 0.7931727262279002,
+          "support": 1747.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1050,
+          226
+        ],
+        [
+          144,
+          327
+        ]
+      ],
+      "roc_auc": 0.8326228460755147,
+      "brier": 0.15863163705343553
+    },
+    "proposed": {
+      "records": 1747,
+      "classes": [
+        "informative",
+        "not_informative"
+      ],
+      "accuracy": 0.8145392100744133,
+      "macro_f1": 0.7431544518297752,
+      "log_loss": 0.4231427997286173,
+      "multiclass_brier": 0.266482112140993,
+      "classification_report": {
+        "informative": {
+          "precision": 0.8419540229885057,
+          "recall": 0.9184952978056427,
+          "f1-score": 0.8785607196401799,
+          "support": 1276.0
+        },
+        "not_informative": {
+          "precision": 0.7070422535211267,
+          "recall": 0.5329087048832272,
+          "f1-score": 0.6077481840193705,
+          "support": 471.0
+        },
+        "accuracy": 0.8145392100744133,
+        "macro avg": {
+          "precision": 0.7744981382548162,
+          "recall": 0.7257020013444349,
+          "f1-score": 0.7431544518297752,
+          "support": 1747.0
+        },
+        "weighted avg": {
+          "precision": 0.8055811303616394,
+          "recall": 0.8145392100744133,
+          "f1-score": 0.8055482958981071,
+          "support": 1747.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1172,
+          104
+        ],
+        [
+          220,
+          251
+        ]
+      ],
+      "roc_auc": 0.8326228460755147,
+      "brier": 0.1332410560704965
+    },
+    "interpretation": "Training-side calibration diagnostic, not final performance; cross-fitted prediction dependencies remain"
+  }
+}

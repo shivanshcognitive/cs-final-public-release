@@ -1,0 +1,13 @@
+{
+  "release_id": "chainshield-value-release-20261129-v1",
+  "tests": 214,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 49.46452769997995,
+  "network_blocked": true,
+  "development_assets_blocked": true,
+  "live_provider_calls": 0,
+  "verified_utc": "2026-12-02T11:14:20.681178+00:00",
+  "manifest_sha256": "c92a12d32da18c5325e33167ba7eea40dab232c77feba6c63a40b0ba313a8e55"
+}

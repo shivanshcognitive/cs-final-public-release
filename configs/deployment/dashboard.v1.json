@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "stage": "local_review",
+  "generation_enabled": false,
+  "public_access_enabled": false,
+  "authentication_implemented": false,
+  "streamlit_version": "1.67.0",
+  "plotly_version": "6.9.0",
+  "final_summary_sha256": "5622daebe3ed12b6fd3bca5066abdd6acc709816889a73a8cbf447cdf9d14af7"
+}

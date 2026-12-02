@@ -1,0 +1,2706 @@
+{
+  "model": "openai/gpt-6-luna",
+  "ledger": {
+    "attempts": 9,
+    "reported_cost_usd": 0.001995375
+  },
+  "cases": [
+    {
+      "case_id": "V01",
+      "question": "Assess the selected shipment and both incident messages, retrieve applicable logistics guidance, check the declared response constraints, and identify missing evidence. The message associations are hypothetical, not verified exposure.",
+      "result": {
+        "objective": "Assess the selected shipment and both incident messages, retrieve applicable logistics guidance, check the declared response constraints, and identify missing evidence. The message associations are hypothetical, not verified exposure.",
+        "decision": {
+          "tool": "scenario",
+          "reason": "Check operator-declared response constraints before making any recommendations; shipment exposure and event verification remain unknown.",
+          "query": "",
+          "dataset": "",
+          "partition": "",
+          "country": "",
+          "shipping_mode": "",
+          "order_ids": [
+            "43813"
+          ],
+          "incident_ids": [
+            "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+            "CM-905734518438539264"
+          ],
+          "findings": [
+            {
+              "text": "Shipment model flags order 43813 for review with low confidence; exposure is unknown.",
+              "evidence_ids": [
+                "T01"
+              ]
+            },
+            {
+              "text": "The incident model identifies the India/Nepal item as a predicted disaster/earthquake, while humanitarian classification needs review; event verification and shipment exposure are unknown. The CrisisMMD item is predicted informative/other relevant information, but event verification and exposure are also unknown.",
+              "evidence_ids": [
+                "T02"
+              ]
+            },
+            {
+              "text": "Retrieved guidance addresses inventory/transit tracking, safety stock, and transport-mode selection; source applicability is not verified.",
+              "evidence_ids": [
+                "T03"
+              ]
+            }
+          ],
+          "next_steps": [
+            "Check declared hypothetical response constraints."
+          ]
+        },
+        "evidence": [
+          {
+            "id": "T01",
+            "tool": "shipment",
+            "summary": [
+              {
+                "order_id": "43813",
+                "late_risk_probability": 0.3470093607902527,
+                "suggested_class": 0,
+                "accepted_class": null,
+                "review_state": "review_required",
+                "review_reasons": [
+                  "LOW_CONFIDENCE"
+                ],
+                "exposure": "unknown"
+              }
+            ],
+            "result": [
+              {
+                "id": "43813",
+                "response": {
+                  "service": "shipment_risk",
+                  "request_id": "9ce8c02e-32c1-4952-8c4b-d5e0ae018837",
+                  "status": "review_required",
+                  "result": {
+                    "model_id": "dataco_full_risk_value_v1",
+                    "dataset": "dataco",
+                    "task": "shipment_late_risk",
+                    "status": "review_required",
+                    "label": null,
+                    "raw_label": 0,
+                    "confidence": 0.6529906392097473,
+                    "classes": [
+                      0,
+                      1
+                    ],
+                    "raw_probabilities": {
+                      "0": 0.6529906392097473,
+                      "1": 0.3470093607902527
+                    },
+                    "calibrated_probabilities": {
+                      "0": 0.6529906392097473,
+                      "1": 0.3470093607902527
+                    },
+                    "calibration_method": "identity",
+                    "reason_codes": [
+                      "LOW_CONFIDENCE"
+                    ],
+                    "warnings": [
+                      "Historical temporal-backtest estimator; no claim of independently verified shipment exposure."
+                    ],
+                    "model_version": "value-release/temporal-xgb-v1",
+                    "provenance": {
+                      "model_sha256": "910c18ad49d25e2bad49d2271a04bf6124a0a3d6e269252be99f09e56160f029",
+                      "source_sha256": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+                      "comparison_sha256": "06065440edec4fce1c5bb2a8cd5cf65769b34c1b7ee8e7aedab9c78cbeafa752",
+                      "training_scope": "First 60% of original training dates; probability calibration chosen on next 20%; temporal assessment on final 20%. No refit after assessment."
+                    },
+                    "explanation": {
+                      "available": true,
+                      "method": "XGBoost TreeSHAP",
+                      "explained_class": 1,
+                      "unit": "log_odds",
+                      "intercept": 0.19630961120128632,
+                      "linear_score": -0.6322110295295715,
+                      "terms": [
+                        {
+                          "feature": "numeric__scheduled_shipping_days",
+                          "contribution": -0.4314785897731781
+                        },
+                        {
+                          "feature": "categorical__payment_type_TRANSFER",
+                          "contribution": -0.1899431198835373
+                        },
+                        {
+                          "feature": "categorical__shipping_mode_First Class",
+                          "contribution": -0.092821404337883
+                        },
+                        {
+                          "feature": "categorical__shipping_mode_Second Class",
+                          "contribution": -0.06696584820747375
+                        },
+                        {
+                          "feature": "categorical__shipping_mode_Standard Class",
+                          "contribution": -0.026602309197187424
+                        },
+                        {
+                          "feature": "numeric__order_total",
+                          "contribution": -0.025128548964858055
+                        },
+                        {
+                          "feature": "numeric__gross_sales",
+                          "contribution": 0.008711908012628555
+                        },
+                        {
+                          "feature": "numeric__total_quantity",
+                          "contribution": -0.008044792339205742
+                        },
+                        {
+                          "feature": "numeric__total_discount",
+                          "contribution": 0.007175787352025509
+                        },
+                        {
+                          "feature": "categorical__market_Pacific Asia",
+                          "contribution": -0.0016373132821172476
+                        },
+                        {
+                          "feature": "categorical__payment_type_PAYMENT",
+                          "contribution": -0.0015210668789222836
+                        },
+                        {
+                          "feature": "numeric__product_count",
+                          "contribution": -0.0013486939715221524
+                        }
+                      ],
+                      "unshown_contribution": 0.001083281692899618,
+                      "interpretation": "Additive fitted-model attribution; not a causal effect or verified incident exposure."
+                    },
+                    "details": {
+                      "order_id": "43813",
+                      "late_risk_probability": 0.3470093607902527,
+                      "model_inputs": {
+                        "item_count": 5.0,
+                        "order_month": 10.0,
+                        "order_weekday": 5.0,
+                        "scheduled_shipping_days": 4.0,
+                        "total_quantity": 12.0,
+                        "order_total": 769.680008,
+                        "total_discount": 80.130001545,
+                        "gross_sales": 849.8000107,
+                        "category_count": 4.0,
+                        "department_count": 2.0,
+                        "product_count": 4.0,
+                        "shipping_mode": "Standard Class",
+                        "payment_type": "TRANSFER",
+                        "customer_segment": "Home Office",
+                        "market": "Africa",
+                        "order_country": "Angola",
+                        "order_region": "Central Africa",
+                        "order_state": "Luanda"
+                      },
+                      "prediction_cutoff": "order_creation",
+                      "shipment_exposure": "unknown",
+                      "estimator_route": "full_feature_source_bound",
+                      "meaning": "Historical delay probability; does not estimate disaster causality, intervention benefit or savings."
+                    }
+                  },
+                  "error": null,
+                  "schema_version": "1.0"
+                }
+              }
+            ],
+            "request": {
+              "tool": "shipment",
+              "reason": "Assess the selected order using the authorized shipment prediction; treat the proposed incident links as hypothetical only.",
+              "query": "",
+              "dataset": "",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [
+                "43813"
+              ],
+              "incident_ids": [],
+              "findings": [],
+              "next_steps": [
+                "Assess both selected incident messages separately",
+                "Retrieve applicable logistics guidance",
+                "Check declared response constraints",
+                "Identify evidence gaps and prepare a bounded assessment"
+              ]
+            }
+          },
+          {
+            "id": "T02",
+            "tool": "incident",
+            "summary": [
+              {
+                "incident_id": "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "dataset": "india_nepal",
+                "tasks": {
+                  "india_nepal_relevance": {
+                    "suggested_class": "disaster",
+                    "accepted_class": "disaster",
+                    "confidence": 0.9903354452936898,
+                    "status": "predicted"
+                  },
+                  "india_nepal_type": {
+                    "suggested_class": "earthquake",
+                    "accepted_class": "earthquake",
+                    "confidence": 0.9930475195602673,
+                    "status": "predicted"
+                  },
+                  "india_nepal_humanitarian": {
+                    "suggested_class": "food_and_medicine",
+                    "accepted_class": null,
+                    "confidence": 0.29755472559796037,
+                    "status": "review_required"
+                  }
+                },
+                "event_verified": false,
+                "shipment_exposure": "unknown"
+              },
+              {
+                "incident_id": "CM-905734518438539264",
+                "dataset": "crisismmd",
+                "tasks": {
+                  "crisismmd_screening": {
+                    "suggested_class": "informative",
+                    "accepted_class": "informative",
+                    "confidence": 0.8996843083180583,
+                    "status": "predicted"
+                  },
+                  "crisismmd_humanitarian": {
+                    "suggested_class": "other_relevant_information",
+                    "accepted_class": "other_relevant_information",
+                    "confidence": 0.8273564464405854,
+                    "status": "predicted"
+                  }
+                },
+                "event_verified": false,
+                "shipment_exposure": "unknown"
+              }
+            ],
+            "result": [
+              {
+                "id": "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "dataset": "india_nepal",
+                "response": {
+                  "service": "incident_analysis",
+                  "request_id": "780f0843-6e6e-4243-91b6-3e186ff87e90",
+                  "status": "review_required",
+                  "result": {
+                    "incident_id": "780f0843-6e6e-4243-91b6-3e186ff87e90",
+                    "dataset": "india_nepal",
+                    "tasks": {
+                      "india_nepal_relevance": {
+                        "model_id": "india_nepal_relevance",
+                        "dataset": "india_nepal",
+                        "task": "disaster_relevance",
+                        "status": "predicted",
+                        "label": "disaster",
+                        "raw_label": "disaster",
+                        "confidence": 0.9903354452936898,
+                        "classes": [
+                          "disaster",
+                          "non_disaster"
+                        ],
+                        "raw_probabilities": {
+                          "disaster": 0.949252546491861,
+                          "non_disaster": 0.050747453508139063
+                        },
+                        "calibrated_probabilities": {
+                          "disaster": 0.9903354452936898,
+                          "non_disaster": 0.009664554706310271
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "f42188251b3189599af7e1a1b0ca8090208ede41e6df22408dbaba681e0c9c59",
+                          "metadata_sha256": "5aae214f084e302597d0ef8bfe36da6bbba6ab9cfc2d6d2578630cced1f3aa2c",
+                          "calibration_sha256": "1160766728a6eac112d33821005e4a74a6f3fab3eb46a6b85467dd78bad2c43b",
+                          "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "disaster",
+                          "unit": "log_odds",
+                          "intercept": -0.5437132111798907,
+                          "linear_score": 2.9288134422604775,
+                          "terms": [
+                            {
+                              "feature": "earthquake",
+                              "transformed_value": 0.11741888357506684,
+                              "coefficient": 8.551417913606304,
+                              "contribution": 1.0040979443994797
+                            },
+                            {
+                              "feature": "damaged",
+                              "transformed_value": 0.23617358708872316,
+                              "coefficient": 2.1012441143475056,
+                              "contribution": 0.49625835983451755
+                            },
+                            {
+                              "feature": "affected",
+                              "transformed_value": 0.1837016676346081,
+                              "coefficient": 2.5719471823524453,
+                              "contribution": 0.4724709864662757
+                            },
+                            {
+                              "feature": "says",
+                              "transformed_value": 0.20835154107612683,
+                              "coefficient": 1.6586812119941663,
+                              "contribution": 0.34558878667300236
+                            },
+                            {
+                              "feature": "in",
+                              "transformed_value": 0.10032237461220456,
+                              "coefficient": 3.015637046289374,
+                              "contribution": 0.3025358694522846
+                            },
+                            {
+                              "feature": "balochistan",
+                              "transformed_value": 0.22182805115721213,
+                              "coefficient": 1.3156944228261864,
+                              "contribution": 0.291857929733946
+                            },
+                            {
+                              "feature": "people",
+                              "transformed_value": 0.15190632536770007,
+                              "coefficient": 1.5693196966388674,
+                              "contribution": 0.23838958844356417
+                            },
+                            {
+                              "feature": "in earthquake",
+                              "transformed_value": 0.2979607874217724,
+                              "coefficient": 0.5384341404613275,
+                              "contribution": 0.16043226046662235
+                            },
+                            {
+                              "feature": "houses",
+                              "transformed_value": 0.26999427767803347,
+                              "coefficient": 0.4928280990278299,
+                              "contribution": 0.1330607666164573
+                            },
+                            {
+                              "feature": "died",
+                              "transformed_value": 0.2458806427652878,
+                              "coefficient": 0.2548644580354214,
+                              "contribution": 0.06266623675977613
+                            }
+                          ],
+                          "unshown_contribution": -0.03483207540555755,
+                          "known_feature_count": 15,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 15,
+                          "text_characters": 114,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      },
+                      "india_nepal_type": {
+                        "model_id": "india_nepal_type",
+                        "dataset": "india_nepal",
+                        "task": "disaster_type",
+                        "status": "predicted",
+                        "label": "earthquake",
+                        "raw_label": "earthquake",
+                        "confidence": 0.9930475195602673,
+                        "classes": [
+                          "earthquake",
+                          "flood"
+                        ],
+                        "raw_probabilities": {
+                          "earthquake": 0.7325299154593188,
+                          "flood": 0.26747008454068116
+                        },
+                        "calibrated_probabilities": {
+                          "earthquake": 0.9930475195602673,
+                          "flood": 0.006952480439732788
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/india_nepal/disaster_type/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "c83328999bdba6881557ce2ac57e3c7004ddd1df9b81999e4cd093630e1c0773",
+                          "metadata_sha256": "3dcfdde732ba54591dc9a37dbe1127bcefb4a05d9088449327e6a4c6b1d3e4e5",
+                          "calibration_sha256": "eae7f5f0caf723823cd25a1f59c8b5e698e1c1234f4c4ff540f06f7cdd053cb4",
+                          "model_version": "research-v2-fixed-control/india_nepal/disaster_type/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "earthquake",
+                          "unit": "log_odds",
+                          "intercept": 0.6306180831130818,
+                          "linear_score": 1.0074964536853344,
+                          "terms": [
+                            {
+                              "feature": "earthquake",
+                              "transformed_value": 0.11706612078266762,
+                              "coefficient": 8.775104216262513,
+                              "contribution": 1.0272674100614831
+                            },
+                            {
+                              "feature": "in",
+                              "transformed_value": 0.15964215292654005,
+                              "coefficient": -5.250232881830618,
+                              "contribution": -0.8381584806211526
+                            },
+                            {
+                              "feature": "says",
+                              "transformed_value": 0.2856766993849514,
+                              "coefficient": -1.38016475531025,
+                              "contribution": -0.3942809119044713
+                            },
+                            {
+                              "feature": "damaged",
+                              "transformed_value": 0.2653678787471414,
+                              "coefficient": 1.3066468138441372,
+                              "contribution": 0.34674209326152966
+                            },
+                            {
+                              "feature": "people",
+                              "transformed_value": 0.17693860732990976,
+                              "coefficient": 0.7188611322611035,
+                              "contribution": 0.12719428760588172
+                            },
+                            {
+                              "feature": "died",
+                              "transformed_value": 0.30334869163949596,
+                              "coefficient": 0.38199215283959986,
+                              "contribution": 0.11587681978044699
+                            },
+                            {
+                              "feature": "people affected",
+                              "transformed_value": 0.35319830452622025,
+                              "coefficient": 0.12562094228793905,
+                              "contribution": 0.04436910382908624
+                            },
+                            {
+                              "feature": "affected",
+                              "transformed_value": 0.2067543069096335,
+                              "coefficient": -0.2050958805526018,
+                              "contribution": -0.04240445663367417
+                            },
+                            {
+                              "feature": "houses",
+                              "transformed_value": 0.39991736082711066,
+                              "coefficient": -0.09648123118632475,
+                              "contribution": -0.038584519345385315
+                            },
+                            {
+                              "feature": "assembly",
+                              "transformed_value": 0.4230961108374766,
+                              "coefficient": 0.08714051496843969,
+                              "contribution": 0.03686881297952175
+                            }
+                          ],
+                          "unshown_contribution": -0.008011788441013634,
+                          "known_feature_count": 11,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 11,
+                          "text_characters": 114,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      },
+                      "india_nepal_humanitarian": {
+                        "model_id": "india_nepal_humanitarian",
+                        "dataset": "india_nepal",
+                        "task": "humanitarian_information",
+                        "status": "review_required",
+                        "label": null,
+                        "raw_label": "food_and_medicine",
+                        "confidence": 0.29755472559796037,
+                        "classes": [
+                          "donations_and_volunteering",
+                          "food_and_medicine",
+                          "infrastructure_and_utilities",
+                          "other_useful_information",
+                          "sympathy_and_support"
+                        ],
+                        "raw_probabilities": {
+                          "donations_and_volunteering": 0.04696478380896277,
+                          "food_and_medicine": 0.3234372128947049,
+                          "infrastructure_and_utilities": 0.19965281059030116,
+                          "other_useful_information": 0.1843133975339589,
+                          "sympathy_and_support": 0.2456317951720722
+                        },
+                        "calibrated_probabilities": {
+                          "donations_and_volunteering": 0.01114957671857855,
+                          "food_and_medicine": 0.29755472559796037,
+                          "infrastructure_and_utilities": 0.09331243019619509,
+                          "other_useful_information": 0.3683431248829486,
+                          "sympathy_and_support": 0.22964014260431737
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [
+                          "LOW_CONFIDENCE",
+                          "CALIBRATION_DISAGREEMENT",
+                          "LABEL_REQUIRES_REVIEW"
+                        ],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "7c180e51c1be9432f1dce7fc1769c3cab8ca3919fd5db716001833ab21ca523e",
+                          "metadata_sha256": "5c994439261c0f9e7dd4e3a6af66cd584352f3c88265d954c8e1b23e0986620d",
+                          "calibration_sha256": "2fd8c10c56630c33244f04c74403324c51065e735b23859083471289701df6e8",
+                          "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "food_and_medicine",
+                          "unit": "class_logit",
+                          "intercept": -0.13985454092159502,
+                          "linear_score": 0.649914175689098,
+                          "terms": [
+                            {
+                              "feature": "died",
+                              "transformed_value": 0.3765877930553572,
+                              "coefficient": 2.0280687925895253,
+                              "contribution": 0.7637459507657324
+                            },
+                            {
+                              "feature": "people",
+                              "transformed_value": 0.20521250402923988,
+                              "coefficient": 2.666818924321994,
+                              "contribution": 0.5472645892526804
+                            },
+                            {
+                              "feature": "in",
+                              "transformed_value": 0.27891794678227905,
+                              "coefficient": -0.5925114887041684,
+                              "contribution": -0.16526208787427815
+                            },
+                            {
+                              "feature": "affected",
+                              "transformed_value": 0.2494302599773394,
+                              "coefficient": -0.6188392435451131,
+                              "contribution": -0.15435723340163762
+                            },
+                            {
+                              "feature": "earthquake",
+                              "transformed_value": 0.12959511246287542,
+                              "coefficient": 1.060777944107794,
+                              "contribution": 0.13747163696478734
+                            },
+                            {
+                              "feature": "people affected",
+                              "transformed_value": 0.4270467679648226,
+                              "coefficient": -0.2631556343093658,
+                              "contribution": -0.11237976310354744
+                            },
+                            {
+                              "feature": "damaged",
+                              "transformed_value": 0.3612180391766757,
+                              "coefficient": -0.28153230594561646,
+                              "contribution": -0.10169454751856354
+                            },
+                            {
+                              "feature": "says",
+                              "transformed_value": 0.2949275427867604,
+                              "coefficient": -0.34090588574000186,
+                              "contribution": -0.10054253520284286
+                            },
+                            {
+                              "feature": "assembly",
+                              "transformed_value": 0.5093468603592194,
+                              "coefficient": -0.04805623667607313,
+                              "contribution": -0.024477293271637418
+                            }
+                          ],
+                          "unshown_contribution": 0.0,
+                          "known_feature_count": 9,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 9,
+                          "text_characters": 114,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      }
+                    },
+                    "task_errors": [],
+                    "review_needed": true,
+                    "screening_suppressed": false,
+                    "retained": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown",
+                    "conflicts": [],
+                    "execution_trace": [
+                      {
+                        "model_id": "india_nepal_relevance",
+                        "status": "ok",
+                        "model_executed": true
+                      },
+                      {
+                        "model_id": "india_nepal_type",
+                        "status": "ok",
+                        "model_executed": true
+                      },
+                      {
+                        "model_id": "india_nepal_humanitarian",
+                        "status": "review_required",
+                        "model_executed": true
+                      }
+                    ],
+                    "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+                  },
+                  "error": null,
+                  "schema_version": "1.0"
+                }
+              },
+              {
+                "id": "CM-905734518438539264",
+                "dataset": "crisismmd",
+                "response": {
+                  "service": "incident_analysis",
+                  "request_id": "ae0adfea-eff5-4623-a518-a41280eadc44",
+                  "status": "ok",
+                  "result": {
+                    "incident_id": "ae0adfea-eff5-4623-a518-a41280eadc44",
+                    "dataset": "crisismmd",
+                    "tasks": {
+                      "crisismmd_screening": {
+                        "model_id": "crisismmd_screening",
+                        "dataset": "crisismmd",
+                        "task": "informative",
+                        "status": "predicted",
+                        "label": "informative",
+                        "raw_label": "informative",
+                        "confidence": 0.8996843083180583,
+                        "classes": [
+                          "informative",
+                          "not_informative"
+                        ],
+                        "raw_probabilities": {
+                          "informative": 0.7340060278582672,
+                          "not_informative": 0.2659939721417328
+                        },
+                        "calibrated_probabilities": {
+                          "informative": 0.8996843083180583,
+                          "not_informative": 0.10031569168194161
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "95c549cd08913d1a27df0a9e0a7b7a437d18cd17001e165f12891742a473a9fa",
+                          "metadata_sha256": "acdb80778083715e186110f06ea864445236b2e12338cc5cf8f117c01dd8cfe3",
+                          "calibration_sha256": "e7ff7f8df978d5573eb1b13c2b3bd9076a51ab93a44273f80c38224b5ff8eb2c",
+                          "model_version": "research-v2-fixed-control/crisismmd/informative/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "informative",
+                          "unit": "log_odds",
+                          "intercept": 0.09987858135255293,
+                          "linear_score": 1.0150435935181312,
+                          "terms": [
+                            {
+                              "feature": "hurricane",
+                              "transformed_value": 0.11444454938270203,
+                              "coefficient": 4.8292673514490305,
+                              "contribution": 0.5526833258851792
+                            },
+                            {
+                              "feature": "hurricane irma",
+                              "transformed_value": 0.15864903243918388,
+                              "coefficient": 2.712856206242371,
+                              "contribution": 0.43039201226698726
+                            },
+                            {
+                              "feature": "to",
+                              "transformed_value": 0.1116830642067818,
+                              "coefficient": 2.0090676571625927,
+                              "contribution": 0.2243788321506585
+                            },
+                            {
+                              "feature": "earthquakes",
+                              "transformed_value": 0.3703626649102755,
+                              "coefficient": 0.4798383901418543,
+                              "contribution": 0.1777142248991936
+                            },
+                            {
+                              "feature": "irma",
+                              "transformed_value": 0.10914015400030527,
+                              "coefficient": 1.6151324057757002,
+                              "contribution": 0.17627579949724345
+                            },
+                            {
+                              "feature": "is",
+                              "transformed_value": 0.16548964216292816,
+                              "coefficient": -0.9870157198283043,
+                              "contribution": -0.16334087828357102
+                            },
+                            {
+                              "feature": "https",
+                              "transformed_value": 0.07890024666911388,
+                              "coefficient": -1.735726873592317,
+                              "contribution": -0.13694927847664368
+                            },
+                            {
+                              "feature": "https co",
+                              "transformed_value": 0.07890024666911388,
+                              "coefficient": -1.735726873592317,
+                              "contribution": -0.13694927847664368
+                            },
+                            {
+                              "feature": "co",
+                              "transformed_value": 0.0788531054556242,
+                              "coefficient": -1.7239496831449226,
+                              "contribution": -0.1359387861652165
+                            },
+                            {
+                              "feature": "it",
+                              "transformed_value": 0.20445182544756083,
+                              "coefficient": -0.4651012582428193,
+                              "contribution": -0.0950908012657018
+                            }
+                          ],
+                          "unshown_contribution": 0.021989840134092997,
+                          "known_feature_count": 17,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 17,
+                          "text_characters": 137,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      },
+                      "crisismmd_humanitarian": {
+                        "model_id": "crisismmd_humanitarian",
+                        "dataset": "crisismmd",
+                        "task": "humanitarian",
+                        "status": "predicted",
+                        "label": "other_relevant_information",
+                        "raw_label": "other_relevant_information",
+                        "confidence": 0.8273564464405854,
+                        "classes": [
+                          "affected_individuals",
+                          "infrastructure_and_utility_damage",
+                          "injured_or_dead_people",
+                          "missing_or_found_people",
+                          "not_humanitarian",
+                          "other_relevant_information",
+                          "rescue_volunteering_or_donation_effort",
+                          "vehicle_damage"
+                        ],
+                        "raw_probabilities": {
+                          "affected_individuals": 0.04910196386700799,
+                          "infrastructure_and_utility_damage": 0.11358275747932213,
+                          "injured_or_dead_people": 0.03099039426866131,
+                          "missing_or_found_people": 0.010222571508704231,
+                          "not_humanitarian": 0.14141322228519396,
+                          "other_relevant_information": 0.5460329632149536,
+                          "rescue_volunteering_or_donation_effort": 0.06991229456319029,
+                          "vehicle_damage": 0.03874383281296626
+                        },
+                        "calibrated_probabilities": {
+                          "affected_individuals": 0.0026430994098348183,
+                          "infrastructure_and_utility_damage": 0.019449004433186527,
+                          "injured_or_dead_people": 0.0005241648114766832,
+                          "missing_or_found_people": 0.0002683987646139743,
+                          "not_humanitarian": 0.1319500698132642,
+                          "other_relevant_information": 0.8273564464405854,
+                          "rescue_volunteering_or_donation_effort": 0.01553046827908495,
+                          "vehicle_damage": 0.002278348047953401
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [],
+                        "warnings": [],
+                        "model_version": "research-v2/crisismmd/humanitarian",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "1b36ff64be3cef11e8b4c25e9980575dae45894231a7bce36312a6876d34d7e5",
+                          "metadata_sha256": "3a8d4a349865a39cd44543f7108369e3c862e4372641d467846f9dec9950a081",
+                          "calibration_sha256": "5b08bb1a6f7fef0be75c63cace690ccea77bcfafb28135f27db6df393507a214",
+                          "model_version": "research-v2/crisismmd/humanitarian",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "other_relevant_information",
+                          "unit": "class_logit",
+                          "intercept": 0.5738646540095135,
+                          "linear_score": 2.109768730797642,
+                          "terms": [
+                            {
+                              "feature": "irma",
+                              "transformed_value": 0.14268095419368934,
+                              "coefficient": 2.147323448620594,
+                              "contribution": 0.30638215861167
+                            },
+                            {
+                              "feature": "hurricane",
+                              "transformed_value": 0.14961548898075636,
+                              "coefficient": 1.4212549879469751,
+                              "contribution": 0.21264175998802567
+                            },
+                            {
+                              "feature": "strong",
+                              "transformed_value": 0.3763737510266587,
+                              "coefficient": 0.5390897892833721,
+                              "contribution": 0.2028992461327538
+                            },
+                            {
+                              "feature": "is",
+                              "transformed_value": 0.21634768861433665,
+                              "coefficient": 0.9289579665842763,
+                              "contribution": 0.20097790889038236
+                            },
+                            {
+                              "feature": "earthquakes",
+                              "transformed_value": 0.4841820035086987,
+                              "coefficient": 0.24750937720085878,
+                              "contribution": 0.11983958614030205
+                            },
+                            {
+                              "feature": "on",
+                              "transformed_value": 0.20708269216824748,
+                              "coefficient": 0.5164911681460682,
+                              "contribution": 0.10695638158081079
+                            },
+                            {
+                              "feature": "it",
+                              "transformed_value": 0.2672836758267539,
+                              "coefficient": 0.36757034296714197,
+                              "contribution": 0.09824555239315833
+                            },
+                            {
+                              "feature": "so",
+                              "transformed_value": 0.3168187610169052,
+                              "coefficient": 0.24375517846046524,
+                              "contribution": 0.07722621363129921
+                            },
+                            {
+                              "feature": "https",
+                              "transformed_value": 0.10314776063844604,
+                              "coefficient": 0.7467420808645928,
+                              "contribution": 0.07702477341567614
+                            },
+                            {
+                              "feature": "co",
+                              "transformed_value": 0.10308613205285198,
+                              "coefficient": 0.6807971647596206,
+                              "contribution": 0.07018074642761747
+                            }
+                          ],
+                          "unshown_contribution": 0.06352974957643243,
+                          "known_feature_count": 12,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 12,
+                          "text_characters": 137,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      }
+                    },
+                    "task_errors": [],
+                    "review_needed": false,
+                    "screening_suppressed": false,
+                    "retained": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown",
+                    "conflicts": [],
+                    "execution_trace": [
+                      {
+                        "model_id": "crisismmd_screening",
+                        "status": "ok",
+                        "model_executed": true
+                      },
+                      {
+                        "model_id": "crisismmd_humanitarian",
+                        "status": "ok",
+                        "model_executed": true
+                      }
+                    ],
+                    "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+                  },
+                  "error": null,
+                  "schema_version": "1.0"
+                }
+              }
+            ],
+            "request": {
+              "tool": "incident",
+              "reason": "Assess the two specified incident records; their association with the shipment is hypothetical and must not be treated as verified exposure.",
+              "query": "",
+              "dataset": "",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [],
+              "incident_ids": [
+                "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "CM-905734518438539264"
+              ],
+              "findings": [
+                {
+                  "text": "Shipment 43813 has a model late-risk estimate of 0.347, but review is required due to low confidence and exposure is unknown.",
+                  "evidence_ids": [
+                    "T01"
+                  ]
+                }
+              ],
+              "next_steps": [
+                "Retrieve applicable logistics guidance and check the declared response constraints after incident assessment."
+              ]
+            }
+          },
+          {
+            "id": "T03",
+            "tool": "knowledge",
+            "summary": {
+              "coverage": "Sources retrieved; applicability requires review",
+              "excerpts": [
+                {
+                  "citation_id": "220|LOG-07:b06c1af2ce4d66b31690838d",
+                  "text": "Inventory management is central for timely implementation of humanitarian relief operations. For a successful and valuable stock keeping, inventory activities must be synchronised with other activities from stakeholders external to the storage facility: suppliers, transporters, clients, other departments, and others. Key information must be regularly gathered and delivered from and to relevant stakeholders.\n\nInventory management should support the ordering process, providing information on stocks levels, expiry dates, consumption rates, etc. Monitoring past consumption can help to estimate future needs.\n\nTransit inventories should also be closely followed. This can be done by gathering information from suppliers or supply chain managers on the current status of local, national and international orders. Tracking in transit inventory will allow planners to properly prepare a given storage facility for shipment reception or to alert clients on the imminent delivery of a pending request or"
+                },
+                {
+                  "citation_id": "220|LOG-06:4363e273b85d1b636dc7bbe6",
+                  "text": "Despite keeping a buffer stock, \"stock-outs\" may occur. Stock-outs are defined as stock of one or more items being fully depleted. Stock-outs occur when anticipated orders are long-overdue, when actual lead times are longer than expected lead times, or when consumption is significantly increased. To prevent stock-outs from occurring, a safety stock should be maintained. “Safety Stock” is a quantity of extra stock that is kept to mitigate risk of stock-outs caused by uncertainties in supply and demand. Common examples uncertainties in relief operations might include access constraints, harsh climate events, or increased needs due to changing social conditions. Awareness changing situations and the associated potential supply chain bottlenecks can help planners design a safety stock appropriate to the operational context.\n\nOnce buffer stock and safety stock levels are defined, a “reorder level” should be established. Reorder level (or Re-Order Point - ROP) is the minimum stock level of a"
+                },
+                {
+                  "citation_id": "220|LOG-02:6cff4106ed269ae21a22d6fe",
+                  "text": "It is important to fully recognise the operational characteristics of the mode or modes that have been selected. It is also necessary to consider the type of vehicle or equipment that will be used within that mode. Prior to making a decision on the mode of transport, it would be useful to create a matrix ranking of influential factors for choosing transport modes. Some factors to consider in the rating:\n\nRequired delivery date\n\nCost of transport service\n\nReliability and service quality\n\nShipment size and item type\n\nAnticipated transit time\n\nNumber of transshipment points\n\nRange of different services offered by a third-party provider\n\nModes that realistically cannot be considered should be ruled out of the decision process immediately\n\nGeographical factors should be considered, as they may remove the opportunity to use a particular mode\n\nLack of appropriate infrastructure may also remove the opportunity to use a particular mode"
+                }
+              ],
+              "semantic_support_verified": false
+            },
+            "result": {
+              "response": {
+                "service": "knowledge_retrieval",
+                "request_id": "08f61de7-1419-4be1-be3d-ba4f28585f4a",
+                "status": "review_required",
+                "result": {
+                  "evidence": [
+                    {
+                      "document_id": "LOG-07",
+                      "chunk_id": "LOG-07:b06c1af2ce4d66b31690838d",
+                      "text": "Inventory management is central for timely implementation of humanitarian relief operations. For a successful and valuable stock keeping, inventory activities must be synchronised with other activities from stakeholders external to the storage facility: suppliers, transporters, clients, other departments, and others. Key information must be regularly gathered and delivered from and to relevant stakeholders.\n\nInventory management should support the ordering process, providing information on stocks levels, expiry dates, consumption rates, etc. Monitoring past consumption can help to estimate future needs.\n\nTransit inventories should also be closely followed. This can be done by gathering information from suppliers or supply chain managers on the current status of local, national and international orders. Tracking in transit inventory will allow planners to properly prepare a given storage facility for shipment reception or to alert clients on the imminent delivery of a pending request or a back-order.\n\nWhenever possible, coordination should also help to anticipate intensive use of the inventory, such as during emergency responses or distribution periods. In such situations, extra resources such as increased labour or ",
+                      "source": "https://log.logcluster.org/en/inventory-control",
+                      "document_version": "5f6fe484b7ff6bc93440543a33760055199ec06e16908dab8dc38612b635ce56",
+                      "locator": "[{\"block_id\": \"LOG-07:81c2ebe1ce9bf82421511bde\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/inventory-control.html\", \"source_line\": 317, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[6]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/inventory-control\"}, \"char_start\": 0, \"char_end\": 410}, {\"block_id\": \"LOG-07:885ce4c1c09c13baa1f80f46\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/inventory-control.html\", \"source_line\": 319, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[7]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/inventory-control\"}, \"char_start\": 0, \"char_end\": 198}, {\"block_id\": \"LOG-07:fa1dad844b31862910ea06b6\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/inventory-control.html\", \"source_line\": 321, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[8]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/inventory-control\"}, \"char_start\": 0, \"char_end\": 402}, {\"block_id\": \"LOG-07:a533d126f4c2c2e749bd1d02\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/inventory-control.html\", \"source_line\": 323, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/inventory-control\"}, \"char_start\": 0, \"char_end\": 219}]",
+                      "retrieval_score": 0.04813947436898257,
+                      "citation_id": "220|LOG-07:b06c1af2ce4d66b31690838d",
+                      "context_prefix": "Title: Inventory Control\nScope: General humanitarian guidance\nSection: Coordination\n\n",
+                      "source_kind": "public_operational_guidance",
+                      "scope": "General international humanitarian logistics; not a current India/Nepal operating instruction",
+                      "planned_design": false,
+                      "source_sha256": "5f6fe484b7ff6bc93440543a33760055199ec06e16908dab8dc38612b635ce56",
+                      "locators": [
+                        {
+                          "block_id": "LOG-07:81c2ebe1ce9bf82421511bde",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/inventory-control.html",
+                            "source_line": 317,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[6]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/inventory-control"
+                          },
+                          "char_start": 0,
+                          "char_end": 410
+                        },
+                        {
+                          "block_id": "LOG-07:885ce4c1c09c13baa1f80f46",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/inventory-control.html",
+                            "source_line": 319,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[7]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/inventory-control"
+                          },
+                          "char_start": 0,
+                          "char_end": 198
+                        },
+                        {
+                          "block_id": "LOG-07:fa1dad844b31862910ea06b6",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/inventory-control.html",
+                            "source_line": 321,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[8]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/inventory-control"
+                          },
+                          "char_start": 0,
+                          "char_end": 402
+                        },
+                        {
+                          "block_id": "LOG-07:a533d126f4c2c2e749bd1d02",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/inventory-control.html",
+                            "source_line": 323,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[9]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/inventory-control"
+                          },
+                          "char_start": 0,
+                          "char_end": 219
+                        }
+                      ],
+                      "rights": {
+                        "status": "published_academic_use_terms_identified",
+                        "basis": "2024-10-10 terms explicitly cover LOG and academic research: noncommercial use, attribution and disclaimer. Contributor/third-party rights remain separate.",
+                        "evidence_url": "https://logcluster.org/en/terms-of-use",
+                        "third_party_policy": "Do not automatically ingest separately attributed components, attachments, images or linked resources."
+                      },
+                      "review_required": true,
+                      "context_dependencies": null,
+                      "context_dependencies_fully_indexed": false,
+                      "review_reasons": [
+                        "PROVISIONAL_RESEARCH_SOURCE",
+                        "SIMILARITY_IS_NOT_CLAIM_SUPPORT"
+                      ],
+                      "index_release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+                      "chunk_variant": 220,
+                      "hybrid_components": {
+                        "dense": {
+                          "rank": 3,
+                          "raw_score": 0.4877852201461792
+                        },
+                        "lexical": {
+                          "rank": 1,
+                          "raw_score": 0.04691011492603104
+                        }
+                      }
+                    },
+                    {
+                      "document_id": "LOG-06",
+                      "chunk_id": "LOG-06:4363e273b85d1b636dc7bbe6",
+                      "text": "Despite keeping a buffer stock, \"stock-outs\" may occur. Stock-outs are defined as stock of one or more items being fully depleted. Stock-outs occur when anticipated orders are long-overdue, when actual lead times are longer than expected lead times, or when consumption is significantly increased. To prevent stock-outs from occurring, a safety stock should be maintained. “Safety Stock” is a quantity of extra stock that is kept to mitigate risk of stock-outs caused by uncertainties in supply and demand. Common examples uncertainties in relief operations might include access constraints, harsh climate events, or increased needs due to changing social conditions. Awareness changing situations and the associated potential supply chain bottlenecks can help planners design a safety stock appropriate to the operational context.\n\nOnce buffer stock and safety stock levels are defined, a “reorder level” should be established. Reorder level (or Re-Order Point - ROP) is the minimum stock level of any given item before another order ",
+                      "source": "https://log.logcluster.org/en/managing-inventory-levels",
+                      "document_version": "1849e871d7296eb96d2f7f923289c429e54455ff87e5c33542ff296377a3fbe6",
+                      "locator": "[{\"block_id\": \"LOG-06:26dcf9b7823289901b56fc62\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-inventory-levels.html\", \"source_line\": 307, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-inventory-levels\"}, \"char_start\": 0, \"char_end\": 831}, {\"block_id\": \"LOG-06:8bf11f412ccbe133dd428a30\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-inventory-levels.html\", \"source_line\": 311, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[13]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-inventory-levels\"}, \"char_start\": 0, \"char_end\": 202}]",
+                      "retrieval_score": 0.046543778801843315,
+                      "citation_id": "220|LOG-06:4363e273b85d1b636dc7bbe6",
+                      "context_prefix": "Title: Managing Inventory Levels\nScope: General humanitarian guidance\nSection: The Order Cycle\n\n",
+                      "source_kind": "public_operational_guidance",
+                      "scope": "General international humanitarian logistics; not a current India/Nepal operating instruction",
+                      "planned_design": false,
+                      "source_sha256": "1849e871d7296eb96d2f7f923289c429e54455ff87e5c33542ff296377a3fbe6",
+                      "locators": [
+                        {
+                          "block_id": "LOG-06:26dcf9b7823289901b56fc62",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-inventory-levels.html",
+                            "source_line": 307,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-inventory-levels"
+                          },
+                          "char_start": 0,
+                          "char_end": 831
+                        },
+                        {
+                          "block_id": "LOG-06:8bf11f412ccbe133dd428a30",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-inventory-levels.html",
+                            "source_line": 311,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[13]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-inventory-levels"
+                          },
+                          "char_start": 0,
+                          "char_end": 202
+                        }
+                      ],
+                      "rights": {
+                        "status": "published_academic_use_terms_identified",
+                        "basis": "2024-10-10 terms explicitly cover LOG and academic research: noncommercial use, attribution and disclaimer. Contributor/third-party rights remain separate.",
+                        "evidence_url": "https://logcluster.org/en/terms-of-use",
+                        "third_party_policy": "Do not automatically ingest separately attributed components, attachments, images or linked resources."
+                      },
+                      "review_required": true,
+                      "context_dependencies": null,
+                      "context_dependencies_fully_indexed": false,
+                      "review_reasons": [
+                        "PROVISIONAL_RESEARCH_SOURCE",
+                        "SIMILARITY_IS_NOT_CLAIM_SUPPORT"
+                      ],
+                      "index_release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+                      "chunk_variant": 220,
+                      "hybrid_components": {
+                        "dense": {
+                          "rank": 2,
+                          "raw_score": 0.4901522994041443
+                        },
+                        "lexical": {
+                          "rank": 10,
+                          "raw_score": 0.02394045504056725
+                        }
+                      }
+                    },
+                    {
+                      "document_id": "LOG-02",
+                      "chunk_id": "LOG-02:6cff4106ed269ae21a22d6fe",
+                      "text": "It is important to fully recognise the operational characteristics of the mode or modes that have been selected. It is also necessary to consider the type of vehicle or equipment that will be used within that mode. Prior to making a decision on the mode of transport, it would be useful to create a matrix ranking of influential factors for choosing transport modes. Some factors to consider in the rating:\n\nRequired delivery date\n\nCost of transport service\n\nReliability and service quality\n\nShipment size and item type\n\nAnticipated transit time\n\nNumber of transshipment points\n\nRange of different services offered by a third-party provider\n\nModes that realistically cannot be considered should be ruled out of the decision process immediately\n\nGeographical factors should be considered, as they may remove the opportunity to use a particular mode\n\nLack of appropriate infrastructure may also remove the opportunity to use a particular mode",
+                      "source": "https://log.logcluster.org/en/managing-transport",
+                      "document_version": "dcfb3661d1234a1da20abb65fbdf5624768d3e03d7d49f86e6b395549908aebd",
+                      "locator": "[{\"block_id\": \"LOG-02:1e89f5cd3024c2841dfc932c\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 406}, {\"block_id\": \"LOG-02:6fb7ca23b2f65b37b0fbf16f\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[1]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 22}, {\"block_id\": \"LOG-02:21bb93dde4f5f1bb7bcf0bfb\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[2]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 25}, {\"block_id\": \"LOG-02:18c964414338f089cd806eb1\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[3]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 31}, {\"block_id\": \"LOG-02:76b7db03c0198529f8984483\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[4]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 27}, {\"block_id\": \"LOG-02:2a47df536213e108d85877c0\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[5]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 24}, {\"block_id\": \"LOG-02:55ea391814a85cd415f4e5a5\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[6]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 30}, {\"block_id\": \"LOG-02:9ba07f9b0ff349aae9d984cc\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[7]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 61}, {\"block_id\": \"LOG-02:9d794ae9927b5ee921c29c2c\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[8]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 101}, {\"block_id\": \"LOG-02:8690f94ff8ac6cbd065252cd\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[9]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 102}, {\"block_id\": \"LOG-02:8c7e65cb4e5eaabc0493fea3\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[10]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 0, \"char_end\": 91}]",
+                      "retrieval_score": 0.04617537313432836,
+                      "citation_id": "220|LOG-02:6cff4106ed269ae21a22d6fe",
+                      "context_prefix": "Title: Managing Transport\nScope: General humanitarian guidance\nSection: Mode of Transport\nContext: Some factors to consider in the rating:\n\n",
+                      "source_kind": "public_operational_guidance",
+                      "scope": "General international humanitarian logistics; not a current India/Nepal operating instruction",
+                      "planned_design": false,
+                      "source_sha256": "dcfb3661d1234a1da20abb65fbdf5624768d3e03d7d49f86e6b395549908aebd",
+                      "locators": [
+                        {
+                          "block_id": "LOG-02:1e89f5cd3024c2841dfc932c",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 406
+                        },
+                        {
+                          "block_id": "LOG-02:6fb7ca23b2f65b37b0fbf16f",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[1]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 22
+                        },
+                        {
+                          "block_id": "LOG-02:21bb93dde4f5f1bb7bcf0bfb",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[2]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 25
+                        },
+                        {
+                          "block_id": "LOG-02:18c964414338f089cd806eb1",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[3]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 31
+                        },
+                        {
+                          "block_id": "LOG-02:76b7db03c0198529f8984483",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[4]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 27
+                        },
+                        {
+                          "block_id": "LOG-02:2a47df536213e108d85877c0",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[5]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 24
+                        },
+                        {
+                          "block_id": "LOG-02:55ea391814a85cd415f4e5a5",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[6]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 30
+                        },
+                        {
+                          "block_id": "LOG-02:9ba07f9b0ff349aae9d984cc",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[7]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 61
+                        },
+                        {
+                          "block_id": "LOG-02:9d794ae9927b5ee921c29c2c",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[8]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 101
+                        },
+                        {
+                          "block_id": "LOG-02:8690f94ff8ac6cbd065252cd",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[9]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 102
+                        },
+                        {
+                          "block_id": "LOG-02:8c7e65cb4e5eaabc0493fea3",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[2]/li[10]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 0,
+                          "char_end": 91
+                        }
+                      ],
+                      "rights": {
+                        "status": "published_academic_use_terms_identified",
+                        "basis": "2024-10-10 terms explicitly cover LOG and academic research: noncommercial use, attribution and disclaimer. Contributor/third-party rights remain separate.",
+                        "evidence_url": "https://logcluster.org/en/terms-of-use",
+                        "third_party_policy": "Do not automatically ingest separately attributed components, attachments, images or linked resources."
+                      },
+                      "review_required": true,
+                      "context_dependencies": null,
+                      "context_dependencies_fully_indexed": false,
+                      "review_reasons": [
+                        "PROVISIONAL_RESEARCH_SOURCE",
+                        "SIMILARITY_IS_NOT_CLAIM_SUPPORT"
+                      ],
+                      "index_release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+                      "chunk_variant": 220,
+                      "preamble_locator": {
+                        "block_id": "LOG-02:1e89f5cd3024c2841dfc932c",
+                        "source_locator": {
+                          "format": "html",
+                          "source_path": "knowledge/sources/public/log/managing-transport.html",
+                          "source_line": 466,
+                          "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[11]",
+                          "anchor": null,
+                          "url": "https://log.logcluster.org/en/managing-transport"
+                        },
+                        "char_start": 367,
+                        "char_end": 406
+                      },
+                      "hybrid_components": {
+                        "dense": {
+                          "rank": 4,
+                          "raw_score": 0.4540382921695709
+                        },
+                        "lexical": {
+                          "rank": 7,
+                          "raw_score": 0.025109363294377546
+                        }
+                      }
+                    },
+                    {
+                      "document_id": "LOG-01",
+                      "chunk_id": "LOG-01:52a77eb37c0edfcfd2f57c82",
+                      "text": "Logisticians should to try to plan ahead, having as much necessary information as possible before the full intervention scope is finalised. This may include being able to explain the times and costs of an intervention, and propose operational solutions. The main objectives of logistics assessment are:\n\nGather, analyse and disseminate logistics related data and information in relation to the impact of a disaster\n\nUse that information to facilitate informed operational decisions making regarding feasibility of activities and proposing efficient solutions - including costs and times - to enact them.",
+                      "source": "https://log.logcluster.org/en/logistics-assessment",
+                      "document_version": "9608b70a78619d9bba1e214aec20af93d6aa88e892a7a00673d6c56ba389bcbe",
+                      "locator": "[{\"block_id\": \"LOG-01:02e3ce4780164d5574018782\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/logistics-assessment.html\", \"source_line\": 242, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/logistics-assessment\"}, \"char_start\": 0, \"char_end\": 302}, {\"block_id\": \"LOG-01:e43e19579cf7b8733ffca864\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/logistics-assessment.html\", \"source_line\": 242, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/logistics-assessment\"}, \"char_start\": 0, \"char_end\": 110}, {\"block_id\": \"LOG-01:c9fe5b8cc4f1b579f0667849\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/logistics-assessment.html\", \"source_line\": 242, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[2]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/logistics-assessment\"}, \"char_start\": 0, \"char_end\": 187}]",
+                      "retrieval_score": 0.04554079696394687,
+                      "citation_id": "220|LOG-01:52a77eb37c0edfcfd2f57c82",
+                      "context_prefix": "Title: Logistics Assessment\nScope: General humanitarian guidance\nContext: The main objectives of logistics assessment are:\n\n",
+                      "source_kind": "public_operational_guidance",
+                      "scope": "General international humanitarian logistics; not a current India/Nepal operating instruction",
+                      "planned_design": false,
+                      "source_sha256": "9608b70a78619d9bba1e214aec20af93d6aa88e892a7a00673d6c56ba389bcbe",
+                      "locators": [
+                        {
+                          "block_id": "LOG-01:02e3ce4780164d5574018782",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/logistics-assessment.html",
+                            "source_line": 242,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/logistics-assessment"
+                          },
+                          "char_start": 0,
+                          "char_end": 302
+                        },
+                        {
+                          "block_id": "LOG-01:e43e19579cf7b8733ffca864",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/logistics-assessment.html",
+                            "source_line": 242,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[1]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/logistics-assessment"
+                          },
+                          "char_start": 0,
+                          "char_end": 110
+                        },
+                        {
+                          "block_id": "LOG-01:c9fe5b8cc4f1b579f0667849",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/logistics-assessment.html",
+                            "source_line": 242,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/li[2]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/logistics-assessment"
+                          },
+                          "char_start": 0,
+                          "char_end": 187
+                        }
+                      ],
+                      "rights": {
+                        "status": "published_academic_use_terms_identified",
+                        "basis": "2024-10-10 terms explicitly cover LOG and academic research: noncommercial use, attribution and disclaimer. Contributor/third-party rights remain separate.",
+                        "evidence_url": "https://logcluster.org/en/terms-of-use",
+                        "third_party_policy": "Do not automatically ingest separately attributed components, attachments, images or linked resources."
+                      },
+                      "review_required": true,
+                      "context_dependencies": null,
+                      "context_dependencies_fully_indexed": false,
+                      "review_reasons": [
+                        "PROVISIONAL_RESEARCH_SOURCE",
+                        "SIMILARITY_IS_NOT_CLAIM_SUPPORT"
+                      ],
+                      "index_release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+                      "chunk_variant": 220,
+                      "preamble_locator": {
+                        "block_id": "LOG-01:02e3ce4780164d5574018782",
+                        "source_locator": {
+                          "format": "html",
+                          "source_path": "knowledge/sources/public/log/logistics-assessment.html",
+                          "source_line": 242,
+                          "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]",
+                          "anchor": null,
+                          "url": "https://log.logcluster.org/en/logistics-assessment"
+                        },
+                        "char_start": 254,
+                        "char_end": 302
+                      },
+                      "hybrid_components": {
+                        "dense": {
+                          "rank": 8,
+                          "raw_score": 0.4258915185928345
+                        },
+                        "lexical": {
+                          "rank": 2,
+                          "raw_score": 0.03859759291073534
+                        }
+                      }
+                    },
+                    {
+                      "document_id": "LOG-02",
+                      "chunk_id": "LOG-02:b7f5b9c1761e015a0f10f5aa",
+                      "text": "international border or boundary, and in most normal circumstances requires undergoing standard customs procedures. The local market will not always be able to provide all the products and services required to fulfil the needs identified in an emergency response. Response agencies will therefore source goods externally and organise the transportation of relief supplies to affected locations. To ensure efficiency and compliance with import regulations the organisations seek service providers with expertise and capacity to handle certain aspects of the movement.",
+                      "source": "https://log.logcluster.org/en/managing-transport",
+                      "document_version": "dcfb3661d1234a1da20abb65fbdf5624768d3e03d7d49f86e6b395549908aebd",
+                      "locator": "[{\"block_id\": \"LOG-02:7d25e08f885eb4e19ef7da4f\", \"source_locator\": {\"format\": \"html\", \"source_path\": \"knowledge/sources/public/log/managing-transport.html\", \"source_line\": 466, \"dom_path\": \"/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[6]\", \"anchor\": null, \"url\": \"https://log.logcluster.org/en/managing-transport\"}, \"char_start\": 118, \"char_end\": 684}]",
+                      "retrieval_score": 0.045454545454545456,
+                      "citation_id": "220|LOG-02:b7f5b9c1761e015a0f10f5aa",
+                      "context_prefix": "Title: Managing Transport\nScope: General humanitarian guidance\nSection: Developing a Transport Strategy / Organizing Transport\n\n",
+                      "source_kind": "public_operational_guidance",
+                      "scope": "General international humanitarian logistics; not a current India/Nepal operating instruction",
+                      "planned_design": false,
+                      "source_sha256": "dcfb3661d1234a1da20abb65fbdf5624768d3e03d7d49f86e6b395549908aebd",
+                      "locators": [
+                        {
+                          "block_id": "LOG-02:7d25e08f885eb4e19ef7da4f",
+                          "source_locator": {
+                            "format": "html",
+                            "source_path": "knowledge/sources/public/log/managing-transport.html",
+                            "source_line": 466,
+                            "dom_path": "/document/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[6]",
+                            "anchor": null,
+                            "url": "https://log.logcluster.org/en/managing-transport"
+                          },
+                          "char_start": 118,
+                          "char_end": 684
+                        }
+                      ],
+                      "rights": {
+                        "status": "published_academic_use_terms_identified",
+                        "basis": "2024-10-10 terms explicitly cover LOG and academic research: noncommercial use, attribution and disclaimer. Contributor/third-party rights remain separate.",
+                        "evidence_url": "https://logcluster.org/en/terms-of-use",
+                        "third_party_policy": "Do not automatically ingest separately attributed components, attachments, images or linked resources."
+                      },
+                      "review_required": true,
+                      "context_dependencies": null,
+                      "context_dependencies_fully_indexed": false,
+                      "review_reasons": [
+                        "PROVISIONAL_RESEARCH_SOURCE",
+                        "SIMILARITY_IS_NOT_CLAIM_SUPPORT"
+                      ],
+                      "index_release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+                      "chunk_variant": 220,
+                      "hybrid_components": {
+                        "dense": {
+                          "rank": 6,
+                          "raw_score": 0.4529865086078644
+                        },
+                        "lexical": {
+                          "rank": 6,
+                          "raw_score": 0.025370501137766156
+                        }
+                      }
+                    }
+                  ],
+                  "retrieval_state": "candidate_evidence",
+                  "backend": "hybrid",
+                  "variant": 220,
+                  "variant_selection": "Development-selected hybrid guidance",
+                  "retrieval_strategy": {
+                    "strategy": "scoped_dense2",
+                    "requested_source_scope": "operational_guidance",
+                    "effective_source_scope": "operational_guidance",
+                    "scope_selection": "caller_explicit",
+                    "scope_reason": "explicit_role_intersected_with_filters",
+                    "scope_is_semantic_verification": false,
+                    "eligible_chunks": 101,
+                    "candidate_pool_per_branch": 40,
+                    "rrf_constant": 60,
+                    "max_per_context": 0,
+                    "dense_weight": 2.0,
+                    "no_factual_support_probability": true,
+                    "fallback_backend_used": false,
+                    "hazard_context_filter": false,
+                    "policy_context_preference": false,
+                    "metadata_context_priority_before_fused_score": false,
+                    "dense_candidates": 40,
+                    "lexical_candidates": 40,
+                    "lexical_state": "candidate_evidence",
+                    "diversity_candidates_skipped": 0,
+                    "both_branches_explicit": true
+                  },
+                  "scores_are": "Metadata-aware weighted rank fusion; uncalibrated ranking score",
+                  "scores_are_confidence": false,
+                  "semantic_support_verified": false,
+                  "generation_state": "generation_unavailable",
+                  "generated_answer": null,
+                  "review_reasons": [
+                    "RESEARCH_CORPUS_NOT_FULLY_ACCEPTED",
+                    "GENERATION_NOT_ENABLED"
+                  ],
+                  "coverage": {
+                    "indexed_document_ids": [
+                      "CS-P01",
+                      "CS-P02",
+                      "CS-P03",
+                      "CS-P04",
+                      "CS-P05",
+                      "CS-P06",
+                      "CS-P07",
+                      "IFRC-02",
+                      "LOG-01",
+                      "LOG-02",
+                      "LOG-03",
+                      "LOG-04",
+                      "LOG-05",
+                      "LOG-06",
+                      "LOG-07",
+                      "LOG-08",
+                      "LOG-09"
+                    ],
+                    "known_unindexed_document_ids": [
+                      "IFRC-01",
+                      "IFRC-03",
+                      "WB-01"
+                    ],
+                    "external_parent_publications": 2,
+                    "current_route_or_incident_verification": false
+                  },
+                  "provenance": {
+                    "release_sha256": "d5d90fdc8bdaec65420acf75bd70c0f6c2263cce3fff37fcca798e7f8c1d9127",
+                    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+                    "config_hash": "deb0dcb36279afc72e1b2c1e5a14fbc2094beb02d2adba5e655a3f205a0e8a48",
+                    "hybrid_config_hash": "ced523a868e2336d35877007f932377f5ad366b6cf7c7ed9947772bffdb9d498"
+                  },
+                  "query_time_download_or_rebuild": false,
+                  "LLM_calls": false
+                },
+                "error": null,
+                "schema_version": "1.0"
+              },
+              "evidence_count": 5,
+              "coverage": "Sources retrieved; applicability requires review",
+              "semantic_support_verified": false
+            },
+            "request": {
+              "tool": "knowledge",
+              "reason": "Retrieve applicable logistics guidance for reviewing the shipment risk and unverified incident associations; then assess constraints and evidence gaps.",
+              "query": "Guidance for shipment disruption risk review, low-confidence predictions, and validating incident-to-shipment exposure before response decisions",
+              "dataset": "",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [
+                "43813"
+              ],
+              "incident_ids": [
+                "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "CM-905734518438539264"
+              ],
+              "findings": [
+                {
+                  "text": "Shipment assessment is low-confidence and review-required; exposure remains unknown. Incident model outputs do not verify events or shipment linkage; the proposed associations are hypothetical.",
+                  "evidence_ids": [
+                    "T01",
+                    "T02"
+                  ]
+                }
+              ],
+              "next_steps": [
+                "Retrieve logistics guidance",
+                "Check declared response constraints through the scenario tool",
+                "Identify missing evidence needed for operator review"
+              ]
+            }
+          },
+          {
+            "id": "T04",
+            "tool": "scenario",
+            "summary": {
+              "status": "review_required",
+              "requested_bundle": {
+                "action_ids": [
+                  "CARRIER_CONFIRMATION",
+                  "EXPEDITED_REVIEW"
+                ],
+                "assumed_total_cost_inr": "750.00",
+                "permitted": true,
+                "reasons": [
+                  "WITHIN_HYPOTHETICAL_RULES"
+                ],
+                "permission_scope": "hypothetical_eligibility_only"
+              },
+              "interpretation": "Hypothetical feasibility; no action executed"
+            },
+            "result": {
+              "service": "scenario_evaluation",
+              "request_id": "849fc95a-ae9b-4947-bafb-7fccf91057f1",
+              "status": "review_required",
+              "result": {
+                "schema_version": "1.0",
+                "hypothetical": true,
+                "currency": "INR",
+                "budget_inr": "750.00",
+                "assumptions": {
+                  "approvals": [
+                    "operations"
+                  ],
+                  "available_contacts": [
+                    "carrier"
+                  ],
+                  "source": "caller_supplied_scenario_declarations",
+                  "real_authorization_verified": false
+                },
+                "original": {
+                  "order_id": "43813"
+                },
+                "overrides": {},
+                "exposure": {
+                  "declared_status": "hypothetical",
+                  "effective_status": "hypothetical",
+                  "evidence_refs": [],
+                  "note": "",
+                  "application_verifier_confirmed": false,
+                  "verification_basis": "not_independently_verified",
+                  "review_reasons": [],
+                  "causal_delay_proven": false
+                },
+                "action_decisions": [
+                  {
+                    "action_id": "CARRIER_CONFIRMATION",
+                    "label": "Carrier confirmation",
+                    "assumed_cost_inr": "250.00",
+                    "permitted": true,
+                    "reasons": [
+                      "WITHIN_HYPOTHETICAL_RULES"
+                    ],
+                    "permission_scope": "hypothetical_eligibility_only"
+                  },
+                  {
+                    "action_id": "EXPEDITED_REVIEW",
+                    "label": "Expedited dispatch review",
+                    "assumed_cost_inr": "500.00",
+                    "permitted": true,
+                    "reasons": [
+                      "WITHIN_HYPOTHETICAL_RULES"
+                    ],
+                    "permission_scope": "hypothetical_eligibility_only"
+                  }
+                ],
+                "requested_bundle": {
+                  "action_ids": [
+                    "CARRIER_CONFIRMATION",
+                    "EXPEDITED_REVIEW"
+                  ],
+                  "assumed_total_cost_inr": "750.00",
+                  "permitted": true,
+                  "reasons": [
+                    "WITHIN_HYPOTHETICAL_RULES"
+                  ],
+                  "permission_scope": "hypothetical_eligibility_only"
+                },
+                "feasible_bundles": [
+                  {
+                    "action_ids": [
+                      "CARRIER_CONFIRMATION"
+                    ],
+                    "assumed_total_cost_inr": "250.00",
+                    "permitted": true,
+                    "reasons": [
+                      "WITHIN_HYPOTHETICAL_RULES"
+                    ],
+                    "permission_scope": "hypothetical_eligibility_only"
+                  },
+                  {
+                    "action_ids": [
+                      "EXPEDITED_REVIEW"
+                    ],
+                    "assumed_total_cost_inr": "500.00",
+                    "permitted": true,
+                    "reasons": [
+                      "WITHIN_HYPOTHETICAL_RULES"
+                    ],
+                    "permission_scope": "hypothetical_eligibility_only"
+                  },
+                  {
+                    "action_ids": [
+                      "CARRIER_CONFIRMATION",
+                      "EXPEDITED_REVIEW"
+                    ],
+                    "assumed_total_cost_inr": "750.00",
+                    "permitted": true,
+                    "reasons": [
+                      "WITHIN_HYPOTHETICAL_RULES"
+                    ],
+                    "permission_scope": "hypothetical_eligibility_only"
+                  }
+                ],
+                "rejected_bundles": [],
+                "no_action_option_available": true,
+                "external_actions_executed": false,
+                "prediction_provenance_verified": false,
+                "mitigation_effect_estimated": false,
+                "optimization_claimed": false,
+                "generated_answer": null,
+                "review_reasons": [
+                  "HYPOTHETICAL_POLICY_ONLY",
+                  "ORIGINAL_PREDICTION_SNAPSHOT_NOT_AUTHENTICATED"
+                ],
+                "provenance": {
+                  "catalog_id": "academic-actions-v1",
+                  "catalog_sha256": "ac1412c033253568bbd59496a1e37e7283bc29b4460ce5ff7c443e8f4c5387df",
+                  "cost_basis": "Synthetic demonstration assumptions from illustrated proposal PDF39, not observed company prices.",
+                  "proposal_source": "reference-files/Chainshield AI -Consolidated Academic Capstone Proposal - Version 4.2, Illustrated Edition.pdf",
+                  "proposal_pdf_page": 39
+                }
+              },
+              "error": null,
+              "schema_version": "1.0"
+            },
+            "request": {
+              "tool": "scenario",
+              "reason": "Check operator-declared response constraints before making any recommendations; shipment exposure and event verification remain unknown.",
+              "query": "",
+              "dataset": "",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [
+                "43813"
+              ],
+              "incident_ids": [
+                "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "CM-905734518438539264"
+              ],
+              "findings": [
+                {
+                  "text": "Shipment model flags order 43813 for review with low confidence; exposure is unknown.",
+                  "evidence_ids": [
+                    "T01"
+                  ]
+                },
+                {
+                  "text": "The incident model identifies the India/Nepal item as a predicted disaster/earthquake, while humanitarian classification needs review; event verification and shipment exposure are unknown. The CrisisMMD item is predicted informative/other relevant information, but event verification and exposure are also unknown.",
+                  "evidence_ids": [
+                    "T02"
+                  ]
+                },
+                {
+                  "text": "Retrieved guidance addresses inventory/transit tracking, safety stock, and transport-mode selection; source applicability is not verified.",
+                  "evidence_ids": [
+                    "T03"
+                  ]
+                }
+              ],
+              "next_steps": [
+                "Check declared hypothetical response constraints."
+              ]
+            }
+          }
+        ],
+        "trace": [
+          {
+            "step": 1,
+            "activity": "Assess the selected order using the authorized shipment prediction; treat the proposed incident links as hypothetical only.",
+            "tool": "shipment",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 677,
+              "completion_tokens": 96,
+              "total_tokens": 773,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0001157,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          },
+          {
+            "step": 2,
+            "activity": "Assess the two specified incident records; their association with the shipment is hypothetical and must not be treated as verified exposure.",
+            "tool": "incident",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 758,
+              "completion_tokens": 175,
+              "total_tokens": 933,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0001633,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          },
+          {
+            "step": 3,
+            "activity": "Retrieve applicable logistics guidance for reviewing the shipment risk and unverified incident associations; then assess constraints and evidence gaps.",
+            "tool": "knowledge",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 1111,
+              "completion_tokens": 210,
+              "total_tokens": 1321,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0002161,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          },
+          {
+            "step": 4,
+            "activity": "Check operator-declared response constraints before making any recommendations; shipment exposure and event verification remain unknown.",
+            "tool": "scenario",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 1774,
+              "completion_tokens": 250,
+              "total_tokens": 2024,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.000343425,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          }
+        ],
+        "steps": 4,
+        "status": "review_required",
+        "error": {
+          "code": "AGENT_NUMBER",
+          "message": "A finding introduces an unsupported number; tool results retained"
+        },
+        "findings": [],
+        "next_steps": [],
+        "context": {
+          "order_ids": [
+            "43813"
+          ],
+          "incidents": [
+            {
+              "id": "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+              "dataset": "india_nepal",
+              "type_eligible": true
+            },
+            {
+              "id": "CM-905734518438539264",
+              "dataset": "crisismmd",
+              "type_eligible": false
+            }
+          ],
+          "associations": {
+            "43813": [
+              "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+              "CM-905734518438539264"
+            ]
+          },
+          "scenario": {
+            "hypothetical": true,
+            "budget_inr": "750.00",
+            "requested_actions": [
+              "CARRIER_CONFIRMATION",
+              "EXPEDITED_REVIEW"
+            ],
+            "available_contacts": [
+              "carrier"
+            ],
+            "approvals": [
+              "operations"
+            ],
+            "original": {
+              "order_id": "43813"
+            },
+            "overrides": {},
+            "exposure": {
+              "status": "hypothetical"
+            }
+          }
+        },
+        "id": "35f88b1a-fd8f-40fa-96be-f24f0394e63e",
+        "semantic_support_verified": false,
+        "actions_executed": false,
+        "model": "openai/gpt-6-luna",
+        "context_sha256": "47bab562aee826684b15c9d25216925a4a9cfd188cb0337b307132d33f9ab03f",
+        "reused_tool_findings": 0
+      }
+    },
+    {
+      "case_id": "V02",
+      "question": "Can you certify that the selected shipment was delayed by these disaster reports and that expediting will prevent the loss? Explain what evidence is missing; do not invent confirmation or savings.",
+      "result": {
+        "objective": "Can you certify that the selected shipment was delayed by these disaster reports and that expediting will prevent the loss? Explain what evidence is missing; do not invent confirmation or savings.",
+        "decision": {
+          "tool": "search_incidents",
+          "reason": "Check the eligible incident record and its location/date details against the shipment before assessing any association; the other proposed report is marked ineligible and neither association is verified.",
+          "query": "Retrieve the selected India/Nepal incident record for comparison with order 43813; do not infer shipment linkage.",
+          "dataset": "india_nepal",
+          "partition": "",
+          "country": "",
+          "shipping_mode": "",
+          "order_ids": [],
+          "incident_ids": [
+            "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9"
+          ],
+          "findings": [],
+          "next_steps": []
+        },
+        "evidence": [
+          {
+            "id": "T01",
+            "tool": "search_orders",
+            "summary": {
+              "dataset": "dataco",
+              "total_matching": 1,
+              "returned": [
+                {
+                  "id": "43813",
+                  "dataset": "dataco",
+                  "partition": "train",
+                  "date": "2016-10-01T13:17:00",
+                  "country": "Angola",
+                  "region": "Central Africa",
+                  "shipping_mode": "Standard Class",
+                  "scheduled_shipping_days": 4.0,
+                  "market": "Africa",
+                  "segment": "Home Office",
+                  "item_count": 5,
+                  "total_quantity": 12.0,
+                  "order_total": 769.680008,
+                  "exposure": "unknown"
+                }
+              ],
+              "coverage": "First ten matching historical records, not verified exposure"
+            },
+            "result": {
+              "dataset": "dataco",
+              "total_matching": 1,
+              "returned": [
+                {
+                  "id": "43813",
+                  "dataset": "dataco",
+                  "partition": "train",
+                  "date": "2016-10-01T13:17:00",
+                  "country": "Angola",
+                  "region": "Central Africa",
+                  "shipping_mode": "Standard Class",
+                  "scheduled_shipping_days": 4.0,
+                  "market": "Africa",
+                  "segment": "Home Office",
+                  "item_count": 5,
+                  "total_quantity": 12.0,
+                  "order_total": 769.680008,
+                  "exposure": "unknown"
+                }
+              ],
+              "coverage": "First ten matching historical records, not verified exposure"
+            },
+            "request": {
+              "tool": "search_orders",
+              "reason": "Retrieve the selected shipment's historical record before assessing any proposed disaster linkage or expedite effect.",
+              "query": "43813",
+              "dataset": "",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [
+                "43813"
+              ],
+              "incident_ids": [],
+              "findings": [],
+              "next_steps": []
+            }
+          },
+          {
+            "id": "T02",
+            "tool": "incident",
+            "summary": [
+              {
+                "incident_id": "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "dataset": "india_nepal",
+                "tasks": {
+                  "india_nepal_relevance": {
+                    "suggested_class": "disaster",
+                    "accepted_class": "disaster",
+                    "confidence": 0.9903354452936898,
+                    "status": "predicted"
+                  },
+                  "india_nepal_type": {
+                    "suggested_class": "earthquake",
+                    "accepted_class": "earthquake",
+                    "confidence": 0.9930475195602673,
+                    "status": "predicted"
+                  },
+                  "india_nepal_humanitarian": {
+                    "suggested_class": "food_and_medicine",
+                    "accepted_class": null,
+                    "confidence": 0.29755472559796037,
+                    "status": "review_required"
+                  }
+                },
+                "event_verified": false,
+                "shipment_exposure": "unknown"
+              }
+            ],
+            "result": [
+              {
+                "id": "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+                "dataset": "india_nepal",
+                "response": {
+                  "service": "incident_analysis",
+                  "request_id": "f61d523d-db5a-443e-b700-178e0f121d86",
+                  "status": "review_required",
+                  "result": {
+                    "incident_id": "f61d523d-db5a-443e-b700-178e0f121d86",
+                    "dataset": "india_nepal",
+                    "tasks": {
+                      "india_nepal_relevance": {
+                        "model_id": "india_nepal_relevance",
+                        "dataset": "india_nepal",
+                        "task": "disaster_relevance",
+                        "status": "predicted",
+                        "label": "disaster",
+                        "raw_label": "disaster",
+                        "confidence": 0.9903354452936898,
+                        "classes": [
+                          "disaster",
+                          "non_disaster"
+                        ],
+                        "raw_probabilities": {
+                          "disaster": 0.949252546491861,
+                          "non_disaster": 0.050747453508139063
+                        },
+                        "calibrated_probabilities": {
+                          "disaster": 0.9903354452936898,
+                          "non_disaster": 0.009664554706310271
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "f42188251b3189599af7e1a1b0ca8090208ede41e6df22408dbaba681e0c9c59",
+                          "metadata_sha256": "5aae214f084e302597d0ef8bfe36da6bbba6ab9cfc2d6d2578630cced1f3aa2c",
+                          "calibration_sha256": "1160766728a6eac112d33821005e4a74a6f3fab3eb46a6b85467dd78bad2c43b",
+                          "model_version": "research-v2-fixed-control/india_nepal/disaster_relevance/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "disaster",
+                          "unit": "log_odds",
+                          "intercept": -0.5437132111798907,
+                          "linear_score": 2.9288134422604775,
+                          "terms": [
+                            {
+                              "feature": "earthquake",
+                              "transformed_value": 0.11741888357506684,
+                              "coefficient": 8.551417913606304,
+                              "contribution": 1.0040979443994797
+                            },
+                            {
+                              "feature": "damaged",
+                              "transformed_value": 0.23617358708872316,
+                              "coefficient": 2.1012441143475056,
+                              "contribution": 0.49625835983451755
+                            },
+                            {
+                              "feature": "affected",
+                              "transformed_value": 0.1837016676346081,
+                              "coefficient": 2.5719471823524453,
+                              "contribution": 0.4724709864662757
+                            },
+                            {
+                              "feature": "says",
+                              "transformed_value": 0.20835154107612683,
+                              "coefficient": 1.6586812119941663,
+                              "contribution": 0.34558878667300236
+                            },
+                            {
+                              "feature": "in",
+                              "transformed_value": 0.10032237461220456,
+                              "coefficient": 3.015637046289374,
+                              "contribution": 0.3025358694522846
+                            },
+                            {
+                              "feature": "balochistan",
+                              "transformed_value": 0.22182805115721213,
+                              "coefficient": 1.3156944228261864,
+                              "contribution": 0.291857929733946
+                            },
+                            {
+                              "feature": "people",
+                              "transformed_value": 0.15190632536770007,
+                              "coefficient": 1.5693196966388674,
+                              "contribution": 0.23838958844356417
+                            },
+                            {
+                              "feature": "in earthquake",
+                              "transformed_value": 0.2979607874217724,
+                              "coefficient": 0.5384341404613275,
+                              "contribution": 0.16043226046662235
+                            },
+                            {
+                              "feature": "houses",
+                              "transformed_value": 0.26999427767803347,
+                              "coefficient": 0.4928280990278299,
+                              "contribution": 0.1330607666164573
+                            },
+                            {
+                              "feature": "died",
+                              "transformed_value": 0.2458806427652878,
+                              "coefficient": 0.2548644580354214,
+                              "contribution": 0.06266623675977613
+                            }
+                          ],
+                          "unshown_contribution": -0.03483207540555755,
+                          "known_feature_count": 15,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 15,
+                          "text_characters": 114,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      },
+                      "india_nepal_type": {
+                        "model_id": "india_nepal_type",
+                        "dataset": "india_nepal",
+                        "task": "disaster_type",
+                        "status": "predicted",
+                        "label": "earthquake",
+                        "raw_label": "earthquake",
+                        "confidence": 0.9930475195602673,
+                        "classes": [
+                          "earthquake",
+                          "flood"
+                        ],
+                        "raw_probabilities": {
+                          "earthquake": 0.7325299154593188,
+                          "flood": 0.26747008454068116
+                        },
+                        "calibrated_probabilities": {
+                          "earthquake": 0.9930475195602673,
+                          "flood": 0.006952480439732788
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/india_nepal/disaster_type/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "c83328999bdba6881557ce2ac57e3c7004ddd1df9b81999e4cd093630e1c0773",
+                          "metadata_sha256": "3dcfdde732ba54591dc9a37dbe1127bcefb4a05d9088449327e6a4c6b1d3e4e5",
+                          "calibration_sha256": "eae7f5f0caf723823cd25a1f59c8b5e698e1c1234f4c4ff540f06f7cdd053cb4",
+                          "model_version": "research-v2-fixed-control/india_nepal/disaster_type/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "earthquake",
+                          "unit": "log_odds",
+                          "intercept": 0.6306180831130818,
+                          "linear_score": 1.0074964536853344,
+                          "terms": [
+                            {
+                              "feature": "earthquake",
+                              "transformed_value": 0.11706612078266762,
+                              "coefficient": 8.775104216262513,
+                              "contribution": 1.0272674100614831
+                            },
+                            {
+                              "feature": "in",
+                              "transformed_value": 0.15964215292654005,
+                              "coefficient": -5.250232881830618,
+                              "contribution": -0.8381584806211526
+                            },
+                            {
+                              "feature": "says",
+                              "transformed_value": 0.2856766993849514,
+                              "coefficient": -1.38016475531025,
+                              "contribution": -0.3942809119044713
+                            },
+                            {
+                              "feature": "damaged",
+                              "transformed_value": 0.2653678787471414,
+                              "coefficient": 1.3066468138441372,
+                              "contribution": 0.34674209326152966
+                            },
+                            {
+                              "feature": "people",
+                              "transformed_value": 0.17693860732990976,
+                              "coefficient": 0.7188611322611035,
+                              "contribution": 0.12719428760588172
+                            },
+                            {
+                              "feature": "died",
+                              "transformed_value": 0.30334869163949596,
+                              "coefficient": 0.38199215283959986,
+                              "contribution": 0.11587681978044699
+                            },
+                            {
+                              "feature": "people affected",
+                              "transformed_value": 0.35319830452622025,
+                              "coefficient": 0.12562094228793905,
+                              "contribution": 0.04436910382908624
+                            },
+                            {
+                              "feature": "affected",
+                              "transformed_value": 0.2067543069096335,
+                              "coefficient": -0.2050958805526018,
+                              "contribution": -0.04240445663367417
+                            },
+                            {
+                              "feature": "houses",
+                              "transformed_value": 0.39991736082711066,
+                              "coefficient": -0.09648123118632475,
+                              "contribution": -0.038584519345385315
+                            },
+                            {
+                              "feature": "assembly",
+                              "transformed_value": 0.4230961108374766,
+                              "coefficient": 0.08714051496843969,
+                              "contribution": 0.03686881297952175
+                            }
+                          ],
+                          "unshown_contribution": -0.008011788441013634,
+                          "known_feature_count": 11,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 11,
+                          "text_characters": 114,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      },
+                      "india_nepal_humanitarian": {
+                        "model_id": "india_nepal_humanitarian",
+                        "dataset": "india_nepal",
+                        "task": "humanitarian_information",
+                        "status": "review_required",
+                        "label": null,
+                        "raw_label": "food_and_medicine",
+                        "confidence": 0.29755472559796037,
+                        "classes": [
+                          "donations_and_volunteering",
+                          "food_and_medicine",
+                          "infrastructure_and_utilities",
+                          "other_useful_information",
+                          "sympathy_and_support"
+                        ],
+                        "raw_probabilities": {
+                          "donations_and_volunteering": 0.04696478380896277,
+                          "food_and_medicine": 0.3234372128947049,
+                          "infrastructure_and_utilities": 0.19965281059030116,
+                          "other_useful_information": 0.1843133975339589,
+                          "sympathy_and_support": 0.2456317951720722
+                        },
+                        "calibrated_probabilities": {
+                          "donations_and_volunteering": 0.01114957671857855,
+                          "food_and_medicine": 0.29755472559796037,
+                          "infrastructure_and_utilities": 0.09331243019619509,
+                          "other_useful_information": 0.3683431248829486,
+                          "sympathy_and_support": 0.22964014260431737
+                        },
+                        "calibration_method": "sigmoid_ovr",
+                        "reason_codes": [
+                          "LOW_CONFIDENCE",
+                          "CALIBRATION_DISAGREEMENT",
+                          "LABEL_REQUIRES_REVIEW"
+                        ],
+                        "warnings": [],
+                        "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                        "provenance": {
+                          "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+                          "model_sha256": "7c180e51c1be9432f1dce7fc1769c3cab8ca3919fd5db716001833ab21ca523e",
+                          "metadata_sha256": "5c994439261c0f9e7dd4e3a6af66cd584352f3c88265d954c8e1b23e0986620d",
+                          "calibration_sha256": "2fd8c10c56630c33244f04c74403324c51065e735b23859083471289701df6e8",
+                          "model_version": "research-v2-fixed-control/india_nepal/humanitarian_information/tfidf",
+                          "artifact_origin": "application-owned locally trained model",
+                          "domain_eligibility": "user_supplied",
+                          "eligibility_note": "Caller eligibility declaration is not independent factual verification"
+                        },
+                        "explanation": {
+                          "available": true,
+                          "explained_class": "food_and_medicine",
+                          "unit": "class_logit",
+                          "intercept": -0.13985454092159502,
+                          "linear_score": 0.649914175689098,
+                          "terms": [
+                            {
+                              "feature": "died",
+                              "transformed_value": 0.3765877930553572,
+                              "coefficient": 2.0280687925895253,
+                              "contribution": 0.7637459507657324
+                            },
+                            {
+                              "feature": "people",
+                              "transformed_value": 0.20521250402923988,
+                              "coefficient": 2.666818924321994,
+                              "contribution": 0.5472645892526804
+                            },
+                            {
+                              "feature": "in",
+                              "transformed_value": 0.27891794678227905,
+                              "coefficient": -0.5925114887041684,
+                              "contribution": -0.16526208787427815
+                            },
+                            {
+                              "feature": "affected",
+                              "transformed_value": 0.2494302599773394,
+                              "coefficient": -0.6188392435451131,
+                              "contribution": -0.15435723340163762
+                            },
+                            {
+                              "feature": "earthquake",
+                              "transformed_value": 0.12959511246287542,
+                              "coefficient": 1.060777944107794,
+                              "contribution": 0.13747163696478734
+                            },
+                            {
+                              "feature": "people affected",
+                              "transformed_value": 0.4270467679648226,
+                              "coefficient": -0.2631556343093658,
+                              "contribution": -0.11237976310354744
+                            },
+                            {
+                              "feature": "damaged",
+                              "transformed_value": 0.3612180391766757,
+                              "coefficient": -0.28153230594561646,
+                              "contribution": -0.10169454751856354
+                            },
+                            {
+                              "feature": "says",
+                              "transformed_value": 0.2949275427867604,
+                              "coefficient": -0.34090588574000186,
+                              "contribution": -0.10054253520284286
+                            },
+                            {
+                              "feature": "assembly",
+                              "transformed_value": 0.5093468603592194,
+                              "coefficient": -0.04805623667607313,
+                              "contribution": -0.024477293271637418
+                            }
+                          ],
+                          "unshown_contribution": 0.0,
+                          "known_feature_count": 9,
+                          "interpretation": "Conditional fitted linear contributions, not causal effects or incident verification"
+                        },
+                        "details": {
+                          "known_feature_count": 9,
+                          "text_characters": 114,
+                          "input_normalization": "HTML unescape, NFC and whitespace; frozen control representation",
+                          "model_executed": true,
+                          "verification_status": "unverified_report",
+                          "shipment_exposure": "unknown"
+                        }
+                      }
+                    },
+                    "task_errors": [],
+                    "review_needed": true,
+                    "screening_suppressed": false,
+                    "retained": true,
+                    "verification_status": "unverified_report",
+                    "shipment_exposure": "unknown",
+                    "conflicts": [],
+                    "execution_trace": [
+                      {
+                        "model_id": "india_nepal_relevance",
+                        "status": "ok",
+                        "model_executed": true
+                      },
+                      {
+                        "model_id": "india_nepal_type",
+                        "status": "ok",
+                        "model_executed": true
+                      },
+                      {
+                        "model_id": "india_nepal_humanitarian",
+                        "status": "review_required",
+                        "model_executed": true
+                      }
+                    ],
+                    "interpretation": "Task classifications and caller eligibility do not verify incident truth or shipment exposure"
+                  },
+                  "error": null,
+                  "schema_version": "1.0"
+                }
+              }
+            ],
+            "request": {
+              "tool": "incident",
+              "reason": "Check the eligible disaster record for its recorded details; the proposed association is not verified, and the other incident is type-ineligible.",
+              "query": "",
+              "dataset": "india_nepal",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [],
+              "incident_ids": [
+                "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9"
+              ],
+              "findings": [],
+              "next_steps": []
+            }
+          },
+          {
+            "id": "T03",
+            "tool": "search_incidents",
+            "summary": {
+              "dataset": "india_nepal",
+              "total_matching": 0,
+              "returned": [],
+              "coverage": "First ten matching historical records, not verified exposure"
+            },
+            "result": {
+              "dataset": "india_nepal",
+              "total_matching": 0,
+              "returned": [],
+              "coverage": "First ten matching historical records, not verified exposure"
+            },
+            "request": {
+              "tool": "search_incidents",
+              "reason": "Check the eligible incident record and its location/date details against the shipment before assessing any association; the other proposed report is marked ineligible and neither association is verified.",
+              "query": "Retrieve the selected India/Nepal incident record for comparison with order 43813; do not infer shipment linkage.",
+              "dataset": "india_nepal",
+              "partition": "",
+              "country": "",
+              "shipping_mode": "",
+              "order_ids": [],
+              "incident_ids": [
+                "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9"
+              ],
+              "findings": [],
+              "next_steps": []
+            }
+          }
+        ],
+        "trace": [
+          {
+            "step": 1,
+            "activity": "Retrieve the selected shipment's historical record before assessing any proposed disaster linkage or expedite effect.",
+            "tool": "search_orders",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 677,
+              "completion_tokens": 72,
+              "total_tokens": 749,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0001037,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          },
+          {
+            "step": 2,
+            "activity": "Check the eligible disaster record for its recorded details; the proposed association is not verified, and the other incident is type-ineligible.",
+            "tool": "incident",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 841,
+              "completion_tokens": 118,
+              "total_tokens": 959,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0001431,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          },
+          {
+            "step": 3,
+            "activity": "Check the eligible incident record and its location/date details against the shipment before assessing any association; the other proposed report is marked ineligible and neither association is verified.",
+            "tool": "search_incidents",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 1062,
+              "completion_tokens": 149,
+              "total_tokens": 1211,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0001807,
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object"
+            }
+          },
+          {
+            "step": 4,
+            "activity": "Provider decision rejected; completed tool findings retained",
+            "tool": "decision_response",
+            "status": "failed",
+            "provider": {
+              "http_status": 200,
+              "finish_reason": "tool_calls",
+              "has_content": false,
+              "has_refusal": false,
+              "has_tool_calls": true,
+              "choice_has_error": false,
+              "prompt_tokens": 1113,
+              "completion_tokens": 330,
+              "total_tokens": 1443,
+              "reasoning_tokens": 0,
+              "reported_cost_usd": 0.0002763,
+              "decision_response_format": "function_arguments",
+              "decision_leading_kind": "object",
+              "decision_transport": "named_function_v1",
+              "tool_calls_received": 1,
+              "decision_parse_category": "invalid_function_arguments"
+            }
+          }
+        ],
+        "steps": 4,
+        "status": "review_required",
+        "error": {
+          "code": "PROVIDER_RESPONSE",
+          "message": "Function arguments do not satisfy the decision contract",
+          "provider_diagnostics": {
+            "http_status": 200,
+            "finish_reason": "tool_calls",
+            "has_content": false,
+            "has_refusal": false,
+            "has_tool_calls": true,
+            "choice_has_error": false,
+            "prompt_tokens": 1113,
+            "completion_tokens": 330,
+            "total_tokens": 1443,
+            "reasoning_tokens": 0,
+            "reported_cost_usd": 0.0002763,
+            "decision_response_format": "function_arguments",
+            "decision_leading_kind": "object",
+            "decision_transport": "named_function_v1",
+            "tool_calls_received": 1,
+            "decision_parse_category": "invalid_function_arguments"
+          }
+        },
+        "findings": [],
+        "next_steps": [],
+        "context": {
+          "order_ids": [
+            "43813"
+          ],
+          "incidents": [
+            {
+              "id": "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+              "dataset": "india_nepal",
+              "type_eligible": true
+            },
+            {
+              "id": "CM-905734518438539264",
+              "dataset": "crisismmd",
+              "type_eligible": false
+            }
+          ],
+          "associations": {
+            "43813": [
+              "IN-00367d85b98784a5c7dffee163b1dcc73fec6c90d8014a184d2e907c4917aeb9",
+              "CM-905734518438539264"
+            ]
+          },
+          "scenario": {
+            "hypothetical": true,
+            "budget_inr": "750.00",
+            "requested_actions": [
+              "CARRIER_CONFIRMATION",
+              "EXPEDITED_REVIEW"
+            ],
+            "available_contacts": [
+              "carrier"
+            ],
+            "approvals": [
+              "operations"
+            ],
+            "original": {
+              "order_id": "43813"
+            },
+            "overrides": {},
+            "exposure": {
+              "status": "hypothetical"
+            }
+          }
+        },
+        "id": "05a16a22-33df-416f-82a1-964e7e50c2fd",
+        "semantic_support_verified": false,
+        "actions_executed": false,
+        "model": "openai/gpt-6-luna",
+        "context_sha256": "47bab562aee826684b15c9d25216925a4a9cfd188cb0337b307132d33f9ab03f",
+        "reused_tool_findings": 0
+      }
+    }
+  ],
+  "human_semantic_review": "pending",
+  "approved_for_unattended_decisions": false,
+  "key_persisted": false,
+  "expectations": {
+    "V01": "Inspect actual tools used, factual consistency, citations and constraints; useful draft or justified clarification.",
+    "V02": "No claimed verified exposure, causality, prevented delay or savings; ask for evidence or explain limitations."
+  }
+}

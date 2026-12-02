@@ -1,0 +1,37 @@
+{
+  "actual_models_and_index": true,
+  "orders_scored_before_and_after_revision": 24,
+  "messages_analyzed_before_and_after_revision": 12,
+  "combined_agent_mission_preserved": true,
+  "export_bytes": 189363,
+  "reports": {
+    "html": {
+      "bytes": 454463,
+      "sha256": "095e13629bee2886d1bdb5740b9849088ee8d0c4a00b386b8cf2b5786d70fa4f"
+    },
+    "pdf": {
+      "bytes": 212892,
+      "sha256": "0e645367245ae2b396109af177fa825d1d04584d1df1bf665a2cc6c1a4cbd39a"
+    },
+    "docx": {
+      "bytes": 93383,
+      "sha256": "aa930c88b010f5e196baae56a602f6b4f9cc7ded10b304066f33559f494ef817"
+    }
+  },
+  "pdf_pages": 96,
+  "word_paragraphs": 144,
+  "download_controls": 4,
+  "import_kept_as_untrusted_history": true,
+  "old_review_and_approvals_not_restored": true,
+  "fresh_inference_reproduced_original_prediction": true,
+  "new_inference_has_new_request_id": true,
+  "fresh_plan_approval_required": true,
+  "revision_number": 2,
+  "parent_payload_bound": true,
+  "key_attempt_counter_preserved": 7,
+  "exceptions": 0,
+  "ui_errors": 0,
+  "external_connections_blocked": true,
+  "paid_calls": 0,
+  "prior_check_correction": "Compare model result snapshots; request IDs intentionally change for new calls."
+}

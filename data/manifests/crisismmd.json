@@ -1,0 +1,203 @@
+{
+  "dataset_id": "crisismmd",
+  "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD",
+  "source_revision": "10a5626ba112ab9c50369c473a2062bcf205d708",
+  "published_license": "CC BY-NC-SA 4.0",
+  "license_basis": "Repository metadata and included license text; retain source restrictions",
+  "excluded": [
+    "data_image/",
+    "damage/"
+  ],
+  "schema_version": 1,
+  "status": "downloaded_and_integrity_verified",
+  "created_at_utc": "2026-11-09T16:39:55.955689+00:00",
+  "files": [
+    {
+      "file": "data/raw/crisismmd/README.md",
+      "bytes": 12391,
+      "sha256": "040ef9b9c09d5b4798512a927d80b026a36f120f6a22809ab6e1d7e4df07aa23",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "b375d1e3379bc45ef230e3f540d09a881605fd4d",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/README.md",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.231855+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/california_wildfires_final_data.tsv",
+      "bytes": 618723,
+      "sha256": "ecf6fa7b057a725e67165ecb4a41e5ad599a41b8d23891b58f714ba9e7afea97",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "4862c47611de019eabb84fa1600cc9c7f6007918",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/california_wildfires_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.234342+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/hurricane_harvey_final_data.tsv",
+      "bytes": 1681137,
+      "sha256": "80ad4ab4d2143704cff150fd24a070879ef0e9ca4c331aa65c294e50c0c8ff8d",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "399ae719f7f0443efbfc984803d6ddeb15b9cd59",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/hurricane_harvey_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.239990+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/hurricane_irma_final_data.tsv",
+      "bytes": 1715140,
+      "sha256": "faf29d9755ea57124f08af086f620c0e385a1a033ac4fc6f974bfb9ccca06f32",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "f2bb8ac85a05ad12448b4737001cc496e9bb8440",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/hurricane_irma_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.245935+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/hurricane_maria_final_data.tsv",
+      "bytes": 1727922,
+      "sha256": "bef0521cdac1e4249113de8727a9293db69406ea6c43332d4771be4a0a1ffe04",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "78aee08fc65fd2f7c8569cea517de540c33878da",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/hurricane_maria_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.251735+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/iraq_iran_earthquake_final_data.tsv",
+      "bytes": 229248,
+      "sha256": "4ff0f8b71743d0e57d0588d89be9e7fca4d6a6042d1f43dbba77f55adbff1937",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "b4837ad88a6861cc03289a0cde6bea106b762f55",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/iraq_iran_earthquake_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.253473+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/mexico_earthquake_final_data.tsv",
+      "bytes": 531369,
+      "sha256": "6d391cde3811b38896c5ea99892f0a8337710f9ffc2efd3b0e47765551d96b86",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "acff9f6086ea0938ecb52505c689680d13e9e366",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/mexico_earthquake_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.255577+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/files_individual_events/srilanka_floods_final_data.tsv",
+      "bytes": 368833,
+      "sha256": "53544f8da449df9742bebad7bb07f563d6dda8cc4d44e8baad5d74dff57021cd",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "2ffc0111107b3fa9b58d9e3af85f4273b6fa07ed",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/files_individual_events/srilanka_floods_final_data.tsv",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.257458+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/humanitarian/dev.json",
+      "bytes": 930646,
+      "sha256": "c79f828892c5b92ef4f296963b90c4a410459f0b433b6c3c897d8a0e82df2200",
+      "upstream_sha256": "c79f828892c5b92ef4f296963b90c4a410459f0b433b6c3c897d8a0e82df2200",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/humanitarian/dev.json",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.260998+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/humanitarian/test.json",
+      "bytes": 930601,
+      "sha256": "c0acf8a1b13e253814a50f7e007e2b0f3da32f87bc44fe648cef820bd3d196b3",
+      "upstream_sha256": "c0acf8a1b13e253814a50f7e007e2b0f3da32f87bc44fe648cef820bd3d196b3",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/humanitarian/test.json",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.264742+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/humanitarian/train.json",
+      "bytes": 5662010,
+      "sha256": "8e4fed17c4b9a4feb8df22443e018615efc8caf11527096885ab970cb41df991",
+      "upstream_sha256": "8e4fed17c4b9a4feb8df22443e018615efc8caf11527096885ab970cb41df991",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/humanitarian/train.json",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.282585+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/informative/dev.json",
+      "bytes": 905572,
+      "sha256": "a7ed9fc51c9c60eb47f621ac150170545e328c77949ded30f41cbceef416f2f7",
+      "upstream_sha256": "a7ed9fc51c9c60eb47f621ac150170545e328c77949ded30f41cbceef416f2f7",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/informative/dev.json",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.286615+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/informative/test.json",
+      "bytes": 905281,
+      "sha256": "d8925da5067754c1c4e29ef33a42816a3266b9573bcefc19469391c1fb719846",
+      "upstream_sha256": "d8925da5067754c1c4e29ef33a42816a3266b9573bcefc19469391c1fb719846",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/informative/test.json",
+      "acquired_at_utc": null,
+      "acquisition_note": "Downloaded and verified by preceding interrupted acquisition; exact start timestamp not persisted",
+      "verified_at_utc": "2026-11-09T16:39:54.290170+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/informative/train.json",
+      "bytes": 5492474,
+      "sha256": "7fb901ade34edf6e673dc795773cb5255eca9f77a4b4d2a4af907c2163e98ba6",
+      "upstream_sha256": "7fb901ade34edf6e673dc795773cb5255eca9f77a4b4d2a4af907c2163e98ba6",
+      "upstream_git_blob_sha1": null,
+      "integrity_check": "sha256",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/informative/train.json",
+      "resolved_download_url_without_query": "https://us.aws.cdn.hf.co/xet-bridge-us/672cdcd88c3f9fe8b8908e30/9130b6008c8fd7e89b3e25483f43493354661647780c9bd40794efb58ddb4650",
+      "acquired_at_utc": "2026-11-09T16:39:54.291598+00:00",
+      "verified_at_utc": "2026-11-09T16:39:55.423495+00:00"
+    },
+    {
+      "file": "data/raw/crisismmd/licenses_by-nc-sa_4.0_legalcode.txt",
+      "bytes": 20850,
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+      "upstream_sha256": null,
+      "upstream_git_blob_sha1": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+      "integrity_check": "git_blob_sha1",
+      "source_url": "https://huggingface.co/datasets/QCRI/CrisisMMD/resolve/10a5626ba112ab9c50369c473a2062bcf205d708/licenses_by-nc-sa_4.0_legalcode.txt",
+      "resolved_download_url_without_query": "https://huggingface.co/api/resolve-cache/datasets/QCRI/CrisisMMD/10a5626ba112ab9c50369c473a2062bcf205d708/licenses_by-nc-sa_4.0_legalcode.txt",
+      "acquired_at_utc": "2026-11-09T16:39:55.425059+00:00",
+      "verified_at_utc": "2026-11-09T16:39:55.955656+00:00"
+    }
+  ],
+  "file_count": 15,
+  "total_bytes": 21732197,
+  "archive_extracted": null,
+  "limitations": [
+    "Acquisition completed after a provider timeout; earlier file acquisition timestamps were not persisted.",
+    "No preprocessing, model training, or archive extraction performed."
+  ]
+}

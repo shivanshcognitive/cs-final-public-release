@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "selection_status": "predeclared ablations; full remains the control",
+  "groups": {
+    "full": [
+      "item_count",
+      "order_month",
+      "order_weekday",
+      "scheduled_shipping_days",
+      "total_quantity",
+      "order_total",
+      "total_discount",
+      "gross_sales",
+      "category_count",
+      "department_count",
+      "product_count",
+      "shipping_mode",
+      "payment_type",
+      "customer_segment",
+      "market",
+      "order_country",
+      "order_region",
+      "order_state"
+    ],
+    "shipping_only": [
+      "shipping_mode",
+      "scheduled_shipping_days"
+    ],
+    "non_shipping": [
+      "item_count",
+      "order_month",
+      "order_weekday",
+      "total_quantity",
+      "order_total",
+      "total_discount",
+      "gross_sales",
+      "category_count",
+      "department_count",
+      "product_count",
+      "payment_type",
+      "customer_segment",
+      "market",
+      "order_country",
+      "order_region",
+      "order_state"
+    ],
+    "reduced_redundancy": [
+      "item_count",
+      "order_month",
+      "order_weekday",
+      "total_quantity",
+      "order_total",
+      "total_discount",
+      "category_count",
+      "department_count",
+      "shipping_mode",
+      "payment_type",
+      "customer_segment",
+      "market",
+      "order_country",
+      "order_region",
+      "order_state"
+    ]
+  },
+  "numeric_features": [
+    "item_count",
+    "order_month",
+    "order_weekday",
+    "scheduled_shipping_days",
+    "total_quantity",
+    "order_total",
+    "total_discount",
+    "gross_sales",
+    "category_count",
+    "department_count",
+    "product_count"
+  ],
+  "categorical_features": [
+    "shipping_mode",
+    "payment_type",
+    "customer_segment",
+    "market",
+    "order_country",
+    "order_region",
+    "order_state"
+  ],
+  "reason": "EDA observed shipping/schedule equivalence and near-redundant financial/count features; selection requires development evidence"
+}

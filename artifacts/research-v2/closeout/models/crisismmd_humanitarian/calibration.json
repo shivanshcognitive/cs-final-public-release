@@ -1,0 +1,409 @@
+{
+  "method": "sigmoid_ovr",
+  "parameters": [
+    {
+      "index": 0,
+      "coefficient": 1.9673655224644513,
+      "intercept": 0.006872909882557997
+    },
+    {
+      "index": 1,
+      "coefficient": 2.3370318176344878,
+      "intercept": 0.9931937220042792
+    },
+    {
+      "index": 2,
+      "coefficient": 2.3790603530212624,
+      "intercept": 0.7464469068971943
+    },
+    {
+      "index": 3,
+      "coefficient": 1.667825971879236,
+      "intercept": -0.4865462523427527
+    },
+    {
+      "index": 4,
+      "coefficient": 1.871528521315452,
+      "intercept": 1.6188187883956582
+    },
+    {
+      "index": 5,
+      "coefficient": 1.9154746795735231,
+      "intercept": 2.130462030112398
+    },
+    {
+      "index": 6,
+      "coefficient": 2.190362259186906,
+      "intercept": 1.6306857823038678
+    },
+    {
+      "index": 7,
+      "coefficient": 1.9295485187077552,
+      "intercept": 0.2239601785695864
+    }
+  ],
+  "classes": [
+    "affected_individuals",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "rescue_volunteering_or_donation_effort",
+    "vehicle_damage"
+  ],
+  "fit_partition": "training_out_of_fold_only",
+  "oof_records": 8365,
+  "training_records": 8365,
+  "folds": [
+    {
+      "fold": 1,
+      "training": 5576,
+      "heldout": 2789,
+      "training_ids_sha256": "11d8b74f2ff4587bb869021641b887ddb805d04b548bc9adb32cf7dbfbb07960",
+      "heldout_ids_sha256": "9171eff7ce1201cc071ff223663f99c424ec2dbf508b269cdd9da784b3023198"
+    },
+    {
+      "fold": 2,
+      "training": 5576,
+      "heldout": 2789,
+      "training_ids_sha256": "3079ee56248188133c12e035cbb78ee28c0e3db29b27a04d9f0179e5768bec5d",
+      "heldout_ids_sha256": "69ca3ddf86dee40a4a19e5ba14be1fb381571fdb9312488a32eb0c1a9e23e629"
+    },
+    {
+      "fold": 3,
+      "training": 5578,
+      "heldout": 2787,
+      "training_ids_sha256": "4e40fcdba4fc9aee00c0c336c534a7510c99b339e0cf77be5f259aee4f2cd331",
+      "heldout_ids_sha256": "bbbb5635412938dbf15055283aa509551aeac0b3d9c4609b4eb3ec0c7b079ba2"
+    }
+  ],
+  "gate": {
+    "accepted": true,
+    "raw": {
+      "records": 1747,
+      "classes": [
+        "affected_individuals",
+        "infrastructure_and_utility_damage",
+        "injured_or_dead_people",
+        "missing_or_found_people",
+        "not_humanitarian",
+        "other_relevant_information",
+        "rescue_volunteering_or_donation_effort",
+        "vehicle_damage"
+      ],
+      "accuracy": 0.6187750429307384,
+      "macro_f1": 0.4580764145429851,
+      "log_loss": 1.2758480298567623,
+      "multiclass_brier": 0.6045917820421695,
+      "classification_report": {
+        "affected_individuals": {
+          "precision": 0.22340425531914893,
+          "recall": 0.44680851063829785,
+          "f1-score": 0.2978723404255319,
+          "support": 47.0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.38571428571428573,
+          "recall": 0.6532258064516129,
+          "f1-score": 0.48502994011976047,
+          "support": 124.0
+        },
+        "injured_or_dead_people": {
+          "precision": 0.6708860759493671,
+          "recall": 0.7910447761194029,
+          "f1-score": 0.726027397260274,
+          "support": 67.0
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "not_humanitarian": {
+          "precision": 0.6404494382022472,
+          "recall": 0.6050955414012739,
+          "f1-score": 0.6222707423580786,
+          "support": 471.0
+        },
+        "other_relevant_information": {
+          "precision": 0.6891385767790262,
+          "recall": 0.5592705167173252,
+          "f1-score": 0.6174496644295302,
+          "support": 658.0
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.7272727272727273,
+          "recall": 0.7411444141689373,
+          "f1-score": 0.7341430499325237,
+          "support": 367.0
+        },
+        "vehicle_damage": {
+          "precision": 0.25,
+          "recall": 0.14285714285714285,
+          "f1-score": 0.18181818181818182,
+          "support": 7.0
+        },
+        "accuracy": 0.6187750429307384,
+        "macro avg": {
+          "precision": 0.4483581699046003,
+          "recall": 0.49243083854424907,
+          "f1-score": 0.4580764145429851,
+          "support": 1747.0
+        },
+        "weighted avg": {
+          "precision": 0.6451298788438052,
+          "recall": 0.6187750429307384,
+          "f1-score": 0.6255650679075775,
+          "support": 1747.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          21,
+          3,
+          2,
+          1,
+          4,
+          10,
+          4,
+          2
+        ],
+        [
+          4,
+          81,
+          1,
+          0,
+          13,
+          21,
+          4,
+          0
+        ],
+        [
+          6,
+          0,
+          53,
+          2,
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          8,
+          25,
+          3,
+          2,
+          285,
+          104,
+          44,
+          0
+        ],
+        [
+          34,
+          86,
+          15,
+          1,
+          104,
+          368,
+          50,
+          0
+        ],
+        [
+          17,
+          12,
+          4,
+          1,
+          35,
+          25,
+          272,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "proposed": {
+      "records": 1747,
+      "classes": [
+        "affected_individuals",
+        "infrastructure_and_utility_damage",
+        "injured_or_dead_people",
+        "missing_or_found_people",
+        "not_humanitarian",
+        "other_relevant_information",
+        "rescue_volunteering_or_donation_effort",
+        "vehicle_damage"
+      ],
+      "accuracy": 0.6479679450486548,
+      "macro_f1": 0.45484061172976165,
+      "log_loss": 0.965591052247432,
+      "multiclass_brier": 0.49299963503851685,
+      "classification_report": {
+        "affected_individuals": {
+          "precision": 0.34782608695652173,
+          "recall": 0.1702127659574468,
+          "f1-score": 0.22857142857142856,
+          "support": 47.0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.46153846153846156,
+          "recall": 0.3387096774193548,
+          "f1-score": 0.39069767441860465,
+          "support": 124.0
+        },
+        "injured_or_dead_people": {
+          "precision": 0.8727272727272727,
+          "recall": 0.7164179104477612,
+          "f1-score": 0.7868852459016393,
+          "support": 67.0
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "not_humanitarian": {
+          "precision": 0.6541176470588236,
+          "recall": 0.5902335456475584,
+          "f1-score": 0.6205357142857143,
+          "support": 471.0
+        },
+        "other_relevant_information": {
+          "precision": 0.6144278606965174,
+          "recall": 0.7507598784194529,
+          "f1-score": 0.6757865937072504,
+          "support": 658.0
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.7631578947368421,
+          "recall": 0.7111716621253406,
+          "f1-score": 0.7362482369534555,
+          "support": 367.0
+        },
+        "vehicle_damage": {
+          "precision": 0.3333333333333333,
+          "recall": 0.14285714285714285,
+          "f1-score": 0.2,
+          "support": 7.0
+        },
+        "accuracy": 0.6479679450486548,
+        "macro avg": {
+          "precision": 0.5058910696309715,
+          "recall": 0.42754532285925717,
+          "f1-score": 0.45484061172976165,
+          "support": 1747.0
+        },
+        "weighted avg": {
+          "precision": 0.6450180580396232,
+          "recall": 0.6479679450486548,
+          "f1-score": 0.6413587196886287,
+          "support": 1747.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          1,
+          1,
+          4,
+          26,
+          5,
+          2
+        ],
+        [
+          1,
+          42,
+          1,
+          0,
+          16,
+          61,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          48,
+          2,
+          6,
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          9,
+          2,
+          0,
+          278,
+          145,
+          34,
+          0
+        ],
+        [
+          8,
+          33,
+          1,
+          1,
+          83,
+          494,
+          38,
+          0
+        ],
+        [
+          1,
+          5,
+          1,
+          0,
+          38,
+          61,
+          261,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          4,
+          0,
+          1
+        ]
+      ]
+    },
+    "interpretation": "Training-side calibration diagnostic, not final performance; cross-fitted prediction dependencies remain"
+  }
+}

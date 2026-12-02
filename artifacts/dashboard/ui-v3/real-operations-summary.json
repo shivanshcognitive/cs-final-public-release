@@ -1,0 +1,21 @@
+{
+  "orders_scored": 24,
+  "signals_analyzed": 8,
+  "model_review_orders": 19,
+  "failed_order_calls": 0,
+  "incident_reviews": 6,
+  "workflow_nodes": 6,
+  "selected_order": "CS-DEMO-1001",
+  "linked_signals": [
+    "SIG-01",
+    "SIG-02"
+  ],
+  "association": "hypothetical",
+  "initial_plan_rejected": true,
+  "revised_plan_eligible": true,
+  "review_stage": "Awaiting information",
+  "all_portfolio_estimates_unchanged": true,
+  "unsupported_hurricane_type_not_forced": true,
+  "no_operations_executed": true,
+  "browser_visual_review_completed": false
+}

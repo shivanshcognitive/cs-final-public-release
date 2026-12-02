@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "pipeline_version": "research-v2-preparation-2",
+  "variants": [
+    "control",
+    "url_mentions"
+  ],
+  "output_root": "data/processed/research-v2/paired_v2",
+  "normalization_candidate": "URL/mention placeholder normalization only",
+  "comparison_cohort": "normalized structural isolation for both representations",
+  "heldout_policy": "preserve original final-test identities and labels; never train on held-out records",
+  "selection_status": "candidate comparison pending; no winner claimed",
+  "view_policy": "original_task isolated per task; shared view isolated across tasks"
+}

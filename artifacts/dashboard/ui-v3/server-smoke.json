@@ -1,0 +1,14 @@
+{
+  "entrypoint": "app_v3.py",
+  "bind_address": "127.0.0.1",
+  "port": 64107,
+  "statuses": {
+    "health": 200,
+    "home": 200
+  },
+  "seconds": 2.769,
+  "readiness_transients": [],
+  "test_process_stopped": true,
+  "other_running_servers_untouched": true,
+  "public_hosting_verified": false
+}

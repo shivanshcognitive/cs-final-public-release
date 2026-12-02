@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "provider": "openrouter",
+  "live_enabled": false,
+  "model": null,
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "max_calls": 1,
+  "max_output_tokens": 900,
+  "max_input_bytes": 40000,
+  "max_response_bytes": 131072,
+  "timeout_seconds": 30,
+  "documentation_reviewed": "2026-11-21",
+  "spending_approval": "NOT_GRANTED; call and token limits are not a monetary budget"
+}

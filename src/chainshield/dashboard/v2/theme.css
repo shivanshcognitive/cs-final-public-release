@@ -1,0 +1,23 @@
+
+[data-testid="stAppViewContainer"] { background: #f4f7fb; }
+[data-testid="stSidebar"] { background: #102e46; }
+[data-testid="stSidebar"] * { color: #f0f5fb; }
+[data-testid="stSidebar"] [data-baseweb="select"] * { color: #17324f; }
+.block-container { padding-top: 1.5rem; max-width: 1550px; }
+h1,h2,h3 { letter-spacing: -.025em; }
+.cs-hero { background: linear-gradient(120deg,#102e46,#176b87); padding: 26px 30px; border-radius:18px; color:white; margin-bottom:18px; box-shadow:0 8px 25px #17324f14; }
+.cs-hero h1,.cs-hero h2 { color:white; margin:0 0 8px 0; }
+.cs-hero p { margin:0; opacity:.9; }
+.cs-kicker { font-size:.75rem; text-transform:uppercase; letter-spacing:.13em; color:#a9e4e4; margin-bottom:9px; }
+.cs-card { background:white; padding:18px 22px; border:1px solid #dce5ee; border-radius:14px; min-height:130px; box-shadow:0 4px 14px #17324f06; margin-bottom:14px; }
+.cs-card .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:#57728b; }
+.cs-card .value { font-size:1.9rem; font-weight:750; color:#17324f; margin:6px 0; }
+.cs-card .detail { color:#60768a; font-size:.85rem; }
+.cs-pill { display:inline-block; padding:4px 10px; border-radius:20px; background:#e4f2f0; color:#176b69; font-size:.8rem; margin:0 6px 6px 0; }
+[data-testid="stForm"] { background:white; border:1px solid #dce5ee; border-radius:14px; padding:22px; }
+[data-testid="stMetric"] { background:white; border:1px solid #e1e9f0; border-radius:12px; padding:14px; }
+[data-testid="stPlotlyChart"] { background:white; border-radius:12px; }
+@media (max-width:700px) { .cs-hero { padding:20px; } .cs-card { min-height:100px; } }
+
+[data-testid="stSidebar"] button { background:#1d4a66; border-color:#39627d; color:white; }
+[data-testid="stSidebar"] button:hover { background:#28647e; border-color:#6ca9ba; }

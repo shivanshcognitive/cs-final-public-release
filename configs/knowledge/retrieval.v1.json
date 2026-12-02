@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "mode": "provisional_research_retrieval",
+  "variants": [
+    160,
+    220
+  ],
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "output_directory": "artifacts/knowledge/retrieval-v1",
+  "production_approved": false,
+  "generation_enabled": false,
+  "release_sha256": "58ee0e558b16dd48b3bb94a4bafc3808632290e44e0a3f8893e584617be3c47c",
+  "input_sha256": {
+    "artifacts/knowledge/chunks-v1/completion.json": "e10a124fae1117bb704cf79494abbdb7fce5a326b3e91968090fa26d7819641c",
+    "artifacts/knowledge/chunks-v1/chunks-160.jsonl": "435897d9995aaeb93ce5e1c06bea2e38ec7206a2653b9dd01c04ed7ef11987cf",
+    "artifacts/knowledge/chunks-v1/chunks-220.jsonl": "7c802a13e0726886ad0069dd11f167aa0290c6000b16f4da5949f67b4f0bfb87",
+    "artifacts/knowledge/ingestion-v1/documents.jsonl": "90dc4cda6644184361621edc8b5432a299bf05469fd6013881d3a87e6a47cc27",
+    "artifacts/knowledge/ingestion-v1/blocks.jsonl": "1e4ba7828c08d8096d25578fdbabb5f4c720e05721d651cc3e1eb548f9f4f096",
+    "artifacts/knowledge/ingestion-v1/review-decisions.v1.json": "e1304b3234abc7d3fed1f453138ad90efcba4bbce6e289901769b739898a8c0f",
+    "configs/knowledge/embedding-acquisition.v1.json": "4f4001a5b1148a17d6e5e53b8f160775eefa755efeeffad04aed4141da221e69",
+    "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/acquisition.json": "801b7839d28e04cdf6102c39ea39737bd29b189007bfd127cf9df3126156ad34",
+    "knowledge/evaluation/questions.draft.json": "3dca6e27320cb506fbdde711fb5dfae5862ef5108a203e51f97d779c1df4c597"
+  },
+  "chunks": {
+    "160": "artifacts/knowledge/chunks-v1/chunks-160.jsonl",
+    "220": "artifacts/knowledge/chunks-v1/chunks-220.jsonl"
+  },
+  "documents_path": "artifacts/knowledge/ingestion-v1/documents.jsonl",
+  "blocks_path": "artifacts/knowledge/ingestion-v1/blocks.jsonl",
+  "review_path": "artifacts/knowledge/ingestion-v1/review-decisions.v1.json",
+  "technical_default_variant": 160,
+  "chunk_size_selected_using_development_results": false,
+  "network_requests_allowed_during_build_or_query": false,
+  "allowed_filters": [
+    "document_id",
+    "source_kind"
+  ],
+  "score_note": "Search similarity, not confidence or claim support",
+  "coverage_note": "Initial LOG/internal subset; PDF/table/rights and distinct-document target remain open"
+}

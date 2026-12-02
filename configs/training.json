@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "experiment_id": "baseline-v1",
+  "seed": 42,
+  "threads": 2,
+  "partitions": [
+    "train",
+    "dev"
+  ],
+  "final_test_policy": "Do not fit, score, tune, or export predictions for test rows in this batch",
+  "ml": {
+    "categorical_features": [
+      "shipping_mode",
+      "payment_type",
+      "customer_segment",
+      "market",
+      "order_country",
+      "order_region",
+      "order_state"
+    ],
+    "numeric_features": [
+      "item_count",
+      "order_month",
+      "order_weekday",
+      "scheduled_shipping_days",
+      "total_quantity",
+      "order_total",
+      "total_discount",
+      "gross_sales",
+      "category_count",
+      "department_count",
+      "product_count"
+    ],
+    "models": [
+      "majority",
+      "shipping_mode",
+      "logistic_regression",
+      "xgboost"
+    ],
+    "positive_label": 1,
+    "threshold": 0.5,
+    "shipping_mode_smoothing": 10,
+    "logistic": {
+      "C": 1,
+      "max_iter": 1000
+    },
+    "xgboost": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1,
+      "tree_method": "hist",
+      "eval_metric": "logloss"
+    }
+  },
+  "nlp": {
+    "tasks": [
+      {
+        "dataset": "india_nepal",
+        "task": "disaster_relevance",
+        "positive_label": "disaster"
+      },
+      {
+        "dataset": "india_nepal",
+        "task": "disaster_type",
+        "positive_label": "earthquake"
+      },
+      {
+        "dataset": "india_nepal",
+        "task": "humanitarian_information"
+      },
+      {
+        "dataset": "crisismmd",
+        "task": "informative",
+        "view": "shared",
+        "positive_label": "informative"
+      },
+      {
+        "dataset": "crisismmd",
+        "task": "humanitarian",
+        "view": "shared"
+      }
+    ],
+    "tfidf": {
+      "max_features": 30000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true,
+      "strip_accents": "unicode"
+    },
+    "logistic": {
+      "C": 1,
+      "max_iter": 1000,
+      "class_weight": "balanced"
+    }
+  },
+  "latency_samples": 20
+}

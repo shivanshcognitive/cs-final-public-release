@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "variant": 160,
+  "corpus": {
+    "chunks": 177,
+    "baseline_chunks": 156,
+    "added_chunks": 21,
+    "held_rows_indexed": 0
+  },
+  "dimensions": 384,
+  "metric": "normalized_inner_product",
+  "faiss_index_type": "IndexFlatIP",
+  "embedding_seconds_new_chunks": 0.21738139999797568,
+  "base_vectors_bitwise_equal": true,
+  "libraries": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "faiss-cpu": "1.16.0"
+  },
+  "output_sha256": {
+    "blocks.jsonl": "3e1d1fd45f484866075901118480d5e30a6cebc90587df23ba786430787e7ec3",
+    "chunks.jsonl": "7daaa42312f2a3bbfb0ce5cbdb17d02bdc57c07eb4337e1bae7ca8820c341d0a",
+    "dense.faiss": "32b47da3b9f8b1caaeac7e2ccc6fa69c2ef99dcbb62eefe8459ca2477a0ca4bc",
+    "documents.jsonl": "c61deb52f4193f3c5405005f1a3e7ef0f20a5b96914952603d72015efefa32f8",
+    "lexical.json": "6ef1bb413ed42559bbb189fd9ac2c1b70cead3cf17427b93c766b2a3b9f921bd",
+    "lexical.npz": "a873b3dc4e449c4c087017ed4901d830b9c3d3efe433a9c8790324a456830a25",
+    "vectors.npy": "831567729fa5a9a394a7a1473d43c552a78880e4ac036e8513b599e174dd278c"
+  },
+  "research_only": true,
+  "generation_enabled": false,
+  "source_document_ids": [
+    "CS-P01",
+    "CS-P02",
+    "CS-P03",
+    "CS-P04",
+    "CS-P05",
+    "CS-P06",
+    "CS-P07",
+    "IFRC-02",
+    "LOG-01",
+    "LOG-02",
+    "LOG-03",
+    "LOG-04",
+    "LOG-05",
+    "LOG-06",
+    "LOG-07",
+    "LOG-08",
+    "LOG-09"
+  ],
+  "all_acquired_source_ids": [
+    "LOG-01",
+    "LOG-02",
+    "LOG-03",
+    "LOG-04",
+    "LOG-05",
+    "LOG-06",
+    "LOG-07",
+    "LOG-08",
+    "LOG-09",
+    "IFRC-01",
+    "IFRC-02",
+    "IFRC-03",
+    "WB-01",
+    "CS-P01",
+    "CS-P02",
+    "CS-P03",
+    "CS-P04",
+    "CS-P05",
+    "CS-P06",
+    "CS-P07"
+  ]
+}

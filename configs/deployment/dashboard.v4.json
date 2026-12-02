@@ -1,0 +1,18 @@
+{
+  "schema_version": 4,
+  "stage": "local_review",
+  "generation_enabled": false,
+  "public_access_enabled": false,
+  "default_mode": "Dataset replay",
+  "bundles": {
+    "Dataset replay": {
+      "path": "data/demo/dataset-replay.v1.json",
+      "sha256": "01155af19d2fd756a620acfbc9831216cf847daac23515daba81805ace5b139a"
+    },
+    "Hypothetical sandbox": {
+      "path": "configs/demo/operations.v1.json",
+      "sha256": "d2389bf6db12cd33966d85711722f8656ce242b18f2ae7013a0f6ca74dbfe921"
+    }
+  },
+  "max_mission_history_per_order": 3
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-28T07:43:40.839898+00:00",
+  "database_sha256": "82d536228db41994aac8e9c69cb474e6fec8b5fc395f81cded75aef385bfa47e",
+  "source_sha256": {
+    "dataco": "246fca0b05a168ebd71f79b8d4dee657458cd1ea1773a9dc732e400bf3ad8a5c",
+    "india_nepal": "2e47f67fa21d77492425231437536c2dcbaf1da0a6bfc3ac3aa39c7d7326d700",
+    "crisismmd": "664ec21dc1469829a3e8c8b9f80cf4302fa66f9aeb632114906657e12c022012"
+  },
+  "records": {
+    "dataco": 65752,
+    "india_nepal": 78104,
+    "crisismmd": 16014
+  },
+  "partitions": {
+    "dataco": {
+      "dev": 9647,
+      "test": 11099,
+      "train": 45006
+    },
+    "india_nepal": {
+      "dev": 11694,
+      "test": 11692,
+      "train": 54718
+    },
+    "crisismmd": {
+      "dev": 3504,
+      "test": 4145,
+      "train": 8365
+    }
+  },
+  "excluded_source_rows": {
+    "dataco": 0,
+    "india_nepal": 11757,
+    "crisismmd": 44
+  },
+  "india_nepal_rows_merged_by": "exact text_key; task annotations retained separately",
+  "model_features": "Only trusted service allowlists; reference labels never passed to prediction",
+  "privacy": "No customer identifiers, contact details, precise coordinates or raw tweet IDs exposed as fields. Public message text can contain handles/URLs; no URLs fetched.",
+  "usage": "Historical research catalog, not a live carrier or disaster feed; final-test records are previously evaluated frozen records, not a new evaluation.",
+  "database_bytes": 111550464,
+  "compressed_bytes": 18597702,
+  "compressed_sha256": "a54e79abd3ed98b3ce9a1f2656228606172e1fb5d634cf7c10146e4551c06b3d"
+}

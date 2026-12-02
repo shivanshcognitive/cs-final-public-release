@@ -1,0 +1,1034 @@
+{
+  "schema_version": 1,
+  "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+  "results": [
+    {
+      "records": 11099,
+      "classes": [
+        0,
+        1
+      ],
+      "accuracy": 0.6917740336967294,
+      "macro_f1": 0.6887612269967335,
+      "log_loss": 0.5717753375135113,
+      "multiclass_brier": 0.39365660913263095,
+      "classification_report": {
+        "0": {
+          "precision": 0.6080144204104271,
+          "recall": 0.8806989355292227,
+          "f1-score": 0.7193831515052087,
+          "support": 4979.0
+        },
+        "1": {
+          "precision": 0.8471829174170311,
+          "recall": 0.5380718954248366,
+          "f1-score": 0.6581393024882582,
+          "support": 6120.0
+        },
+        "accuracy": 0.6917740336967294,
+        "macro avg": {
+          "precision": 0.727598668913729,
+          "recall": 0.7093854154770296,
+          "f1-score": 0.6887612269967335,
+          "support": 11099.0
+        },
+        "weighted avg": {
+          "precision": 0.73989217531451,
+          "recall": 0.6917740336967294,
+          "f1-score": 0.685613230252507,
+          "support": 11099.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          4385,
+          594
+        ],
+        [
+          2827,
+          3293
+        ]
+      ],
+      "roc_auc": 0.728766636868311,
+      "brier": 0.19682830456631548,
+      "decision_policy": "Raw-model class decisions; calibrated probabilities for confidence/review; calibration disagreement requires review",
+      "calibrated_argmax_disagreements": 0,
+      "partition": "final_test",
+      "test_evaluated": true,
+      "model_id": "dataco_risk",
+      "calibration_method": "identity",
+      "raw_model_metrics": {
+        "records": 11099,
+        "classes": [
+          0,
+          1
+        ],
+        "accuracy": 0.6917740336967294,
+        "macro_f1": 0.6887612269967335,
+        "log_loss": 0.5717753375135113,
+        "multiclass_brier": 0.39365660913263095,
+        "classification_report": {
+          "0": {
+            "precision": 0.6080144204104271,
+            "recall": 0.8806989355292227,
+            "f1-score": 0.7193831515052087,
+            "support": 4979.0
+          },
+          "1": {
+            "precision": 0.8471829174170311,
+            "recall": 0.5380718954248366,
+            "f1-score": 0.6581393024882582,
+            "support": 6120.0
+          },
+          "accuracy": 0.6917740336967294,
+          "macro avg": {
+            "precision": 0.727598668913729,
+            "recall": 0.7093854154770296,
+            "f1-score": 0.6887612269967335,
+            "support": 11099.0
+          },
+          "weighted avg": {
+            "precision": 0.73989217531451,
+            "recall": 0.6917740336967294,
+            "f1-score": 0.685613230252507,
+            "support": 11099.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4385,
+            594
+          ],
+          [
+            2827,
+            3293
+          ]
+        ],
+        "roc_auc": 0.728766636868311,
+        "brier": 0.19682830456631548
+      },
+      "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+      "coverage_under_benchmark_domain_assumption": 0.15235606811424451,
+      "review_fraction": 0.8476439318857555,
+      "accepted_accuracy": 0.94795978710822,
+      "operational_domain_policy": "Unknown/unconfirmed domain eligibility always requires review; benchmark coverage assumes dataset-domain eligibility only.",
+      "test_ids_labels_sha256": "6295c3481bff870889e9fa19462e1fa5478fd1bcd9e070c4e2fde4b5bec56291",
+      "accuracy_wilson_95": [
+        0.6831183237228269,
+        0.7002970403340929
+      ]
+    },
+    {
+      "records": 7423,
+      "classes": [
+        "disaster",
+        "non_disaster"
+      ],
+      "accuracy": 0.8818536979657821,
+      "macro_f1": 0.8801068648555062,
+      "log_loss": 0.2686863874368086,
+      "multiclass_brier": 0.16555998643048297,
+      "classification_report": {
+        "disaster": {
+          "precision": 0.911339701200098,
+          "recall": 0.8784230406043437,
+          "f1-score": 0.8945786753215531,
+          "support": 4236.0
+        },
+        "non_disaster": {
+          "precision": 0.8458083832335329,
+          "recall": 0.8864135550674616,
+          "f1-score": 0.8656350543894592,
+          "support": 3187.0
+        },
+        "accuracy": 0.8818536979657821,
+        "macro avg": {
+          "precision": 0.8785740422168155,
+          "recall": 0.8824182978359026,
+          "f1-score": 0.8801068648555062,
+          "support": 7423.0
+        },
+        "weighted avg": {
+          "precision": 0.8832044041019648,
+          "recall": 0.8818536979657821,
+          "f1-score": 0.8821519853160859,
+          "support": 7423.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3721,
+          515
+        ],
+        [
+          362,
+          2825
+        ]
+      ],
+      "roc_auc": 0.9549118112326606,
+      "brier": 0.08277999321524149,
+      "decision_policy": "Raw-model class decisions; calibrated probabilities for confidence/review; calibration disagreement requires review",
+      "calibrated_argmax_disagreements": 101,
+      "partition": "final_test",
+      "test_evaluated": true,
+      "model_id": "india_nepal_relevance",
+      "calibration_method": "sigmoid_ovr",
+      "raw_model_metrics": {
+        "records": 7423,
+        "classes": [
+          "disaster",
+          "non_disaster"
+        ],
+        "accuracy": 0.8818536979657821,
+        "macro_f1": 0.8801068648555062,
+        "log_loss": 0.2877574626951089,
+        "multiclass_brier": 0.17243468936459347,
+        "classification_report": {
+          "disaster": {
+            "precision": 0.911339701200098,
+            "recall": 0.8784230406043437,
+            "f1-score": 0.8945786753215531,
+            "support": 4236.0
+          },
+          "non_disaster": {
+            "precision": 0.8458083832335329,
+            "recall": 0.8864135550674616,
+            "f1-score": 0.8656350543894592,
+            "support": 3187.0
+          },
+          "accuracy": 0.8818536979657821,
+          "macro avg": {
+            "precision": 0.8785740422168155,
+            "recall": 0.8824182978359026,
+            "f1-score": 0.8801068648555062,
+            "support": 7423.0
+          },
+          "weighted avg": {
+            "precision": 0.8832044041019648,
+            "recall": 0.8818536979657821,
+            "f1-score": 0.8821519853160859,
+            "support": 7423.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3721,
+            515
+          ],
+          [
+            362,
+            2825
+          ]
+        ],
+        "roc_auc": 0.9549118112326606,
+        "brier": 0.08621734468229673
+      },
+      "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+      "coverage_under_benchmark_domain_assumption": 0.775023575373838,
+      "review_fraction": 0.22497642462616194,
+      "accepted_accuracy": 0.9518512080653572,
+      "operational_domain_policy": "Unknown/unconfirmed domain eligibility always requires review; benchmark coverage assumes dataset-domain eligibility only.",
+      "test_ids_labels_sha256": "992755a32d387a612a54cd40360567572dfc091f767a0a380c2de8c34d1958cb",
+      "accuracy_wilson_95": [
+        0.8743125462165647,
+        0.8889998297689298
+      ]
+    },
+    {
+      "records": 2650,
+      "classes": [
+        "earthquake",
+        "flood"
+      ],
+      "accuracy": 0.9981132075471698,
+      "macro_f1": 0.9980391503971645,
+      "log_loss": 0.008290870664993106,
+      "multiclass_brier": 0.003871202214862705,
+      "classification_report": {
+        "earthquake": {
+          "precision": 0.9974747474747475,
+          "recall": 0.9993674889310563,
+          "f1-score": 0.9984202211690363,
+          "support": 1581.0
+        },
+        "flood": {
+          "precision": 0.99906191369606,
+          "recall": 0.9962581852198317,
+          "f1-score": 0.9976580796252927,
+          "support": 1069.0
+        },
+        "accuracy": 0.9981132075471698,
+        "macro avg": {
+          "precision": 0.9982683305854038,
+          "recall": 0.997812837075444,
+          "f1-score": 0.9980391503971645,
+          "support": 2650.0
+        },
+        "weighted avg": {
+          "precision": 0.9981150043391184,
+          "recall": 0.9981132075471698,
+          "f1-score": 0.998112776146296,
+          "support": 2650.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1580,
+          1
+        ],
+        [
+          4,
+          1065
+        ]
+      ],
+      "roc_auc": 0.9999124306471434,
+      "brier": 0.0019356011074313526,
+      "decision_policy": "Raw-model class decisions; calibrated probabilities for confidence/review; calibration disagreement requires review",
+      "calibrated_argmax_disagreements": 1,
+      "partition": "final_test",
+      "test_evaluated": true,
+      "model_id": "india_nepal_type",
+      "calibration_method": "sigmoid_ovr",
+      "raw_model_metrics": {
+        "records": 2650,
+        "classes": [
+          "earthquake",
+          "flood"
+        ],
+        "accuracy": 0.9981132075471698,
+        "macro_f1": 0.9980391503971645,
+        "log_loss": 0.07807077613737046,
+        "multiclass_brier": 0.020818812966553978,
+        "classification_report": {
+          "earthquake": {
+            "precision": 0.9974747474747475,
+            "recall": 0.9993674889310563,
+            "f1-score": 0.9984202211690363,
+            "support": 1581.0
+          },
+          "flood": {
+            "precision": 0.99906191369606,
+            "recall": 0.9962581852198317,
+            "f1-score": 0.9976580796252927,
+            "support": 1069.0
+          },
+          "accuracy": 0.9981132075471698,
+          "macro avg": {
+            "precision": 0.9982683305854038,
+            "recall": 0.997812837075444,
+            "f1-score": 0.9980391503971645,
+            "support": 2650.0
+          },
+          "weighted avg": {
+            "precision": 0.9981150043391184,
+            "recall": 0.9981132075471698,
+            "f1-score": 0.998112776146296,
+            "support": 2650.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            1580,
+            1
+          ],
+          [
+            4,
+            1065
+          ]
+        ],
+        "roc_auc": 0.9999124306471434,
+        "brier": 0.010409406483276989
+      },
+      "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+      "coverage_under_benchmark_domain_assumption": 0.9950943396226415,
+      "review_fraction": 0.004905660377358491,
+      "accepted_accuracy": 0.9988623435722411,
+      "operational_domain_policy": "Unknown/unconfirmed domain eligibility always requires review; benchmark coverage assumes dataset-domain eligibility only.",
+      "test_ids_labels_sha256": "d05a54b0eae623120bcdb2abd34b2d25f40b60dfa352db9697c00f08fa85c4fd",
+      "accuracy_wilson_95": [
+        0.9955905544716799,
+        0.9991938141368182
+      ]
+    },
+    {
+      "records": 3345,
+      "classes": [
+        "donations_and_volunteering",
+        "food_and_medicine",
+        "infrastructure_and_utilities",
+        "other_useful_information",
+        "sympathy_and_support"
+      ],
+      "accuracy": 0.8878923766816144,
+      "macro_f1": 0.8719637350854079,
+      "log_loss": 0.28488386095569135,
+      "multiclass_brier": 0.1431282526736222,
+      "classification_report": {
+        "donations_and_volunteering": {
+          "precision": 0.8562962962962963,
+          "recall": 0.9059561128526645,
+          "f1-score": 0.8804265041888805,
+          "support": 638.0
+        },
+        "food_and_medicine": {
+          "precision": 0.822680412371134,
+          "recall": 0.8946188340807175,
+          "f1-score": 0.8571428571428571,
+          "support": 446.0
+        },
+        "infrastructure_and_utilities": {
+          "precision": 0.7368421052631579,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8057553956834532,
+          "support": 189.0
+        },
+        "other_useful_information": {
+          "precision": 0.9438700147710487,
+          "recall": 0.86468200270636,
+          "f1-score": 0.902542372881356,
+          "support": 1478.0
+        },
+        "sympathy_and_support": {
+          "precision": 0.9071310116086235,
+          "recall": 0.9208754208754208,
+          "f1-score": 0.9139515455304928,
+          "support": 594.0
+        },
+        "accuracy": 0.8878923766816144,
+        "macro avg": {
+          "precision": 0.8533639680620521,
+          "recall": 0.8950042518808103,
+          "f1-score": 0.8719637350854079,
+          "support": 3345.0
+        },
+        "weighted avg": {
+          "precision": 0.8927866551798003,
+          "recall": 0.8878923766816144,
+          "f1-score": 0.888828232856846,
+          "support": 3345.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          578,
+          17,
+          7,
+          27,
+          9
+        ],
+        [
+          5,
+          399,
+          10,
+          20,
+          12
+        ],
+        [
+          2,
+          3,
+          168,
+          8,
+          8
+        ],
+        [
+          79,
+          58,
+          36,
+          1278,
+          27
+        ],
+        [
+          11,
+          8,
+          7,
+          21,
+          547
+        ]
+      ],
+      "decision_policy": "Raw-model class decisions; calibrated probabilities for confidence/review; calibration disagreement requires review",
+      "calibrated_argmax_disagreements": 182,
+      "partition": "final_test",
+      "test_evaluated": true,
+      "model_id": "india_nepal_humanitarian",
+      "calibration_method": "sigmoid_ovr",
+      "raw_model_metrics": {
+        "records": 3345,
+        "classes": [
+          "donations_and_volunteering",
+          "food_and_medicine",
+          "infrastructure_and_utilities",
+          "other_useful_information",
+          "sympathy_and_support"
+        ],
+        "accuracy": 0.8878923766816144,
+        "macro_f1": 0.8719637350854079,
+        "log_loss": 0.35190764772520566,
+        "multiclass_brier": 0.15942473369139634,
+        "classification_report": {
+          "donations_and_volunteering": {
+            "precision": 0.8562962962962963,
+            "recall": 0.9059561128526645,
+            "f1-score": 0.8804265041888805,
+            "support": 638.0
+          },
+          "food_and_medicine": {
+            "precision": 0.822680412371134,
+            "recall": 0.8946188340807175,
+            "f1-score": 0.8571428571428571,
+            "support": 446.0
+          },
+          "infrastructure_and_utilities": {
+            "precision": 0.7368421052631579,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.8057553956834532,
+            "support": 189.0
+          },
+          "other_useful_information": {
+            "precision": 0.9438700147710487,
+            "recall": 0.86468200270636,
+            "f1-score": 0.902542372881356,
+            "support": 1478.0
+          },
+          "sympathy_and_support": {
+            "precision": 0.9071310116086235,
+            "recall": 0.9208754208754208,
+            "f1-score": 0.9139515455304928,
+            "support": 594.0
+          },
+          "accuracy": 0.8878923766816144,
+          "macro avg": {
+            "precision": 0.8533639680620521,
+            "recall": 0.8950042518808103,
+            "f1-score": 0.8719637350854079,
+            "support": 3345.0
+          },
+          "weighted avg": {
+            "precision": 0.8927866551798003,
+            "recall": 0.8878923766816144,
+            "f1-score": 0.888828232856846,
+            "support": 3345.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            578,
+            17,
+            7,
+            27,
+            9
+          ],
+          [
+            5,
+            399,
+            10,
+            20,
+            12
+          ],
+          [
+            2,
+            3,
+            168,
+            8,
+            8
+          ],
+          [
+            79,
+            58,
+            36,
+            1278,
+            27
+          ],
+          [
+            11,
+            8,
+            7,
+            21,
+            547
+          ]
+        ]
+      },
+      "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+      "coverage_under_benchmark_domain_assumption": 0.6965620328849028,
+      "review_fraction": 0.3034379671150972,
+      "accepted_accuracy": 0.9862660944206009,
+      "operational_domain_policy": "Unknown/unconfirmed domain eligibility always requires review; benchmark coverage assumes dataset-domain eligibility only.",
+      "test_ids_labels_sha256": "64c7693497708d889db503dbad616ed477671ec38e23d814c4df247fce2da19b",
+      "accuracy_wilson_95": [
+        0.8767525743893249,
+        0.8981422756385525
+      ]
+    },
+    {
+      "records": 4145,
+      "classes": [
+        "informative",
+        "not_informative"
+      ],
+      "accuracy": 0.7835946924004825,
+      "macro_f1": 0.7428461755262035,
+      "log_loss": 0.428430089884564,
+      "multiclass_brier": 0.27259799787534894,
+      "classification_report": {
+        "informative": {
+          "precision": 0.8715302491103203,
+          "recall": 0.8204355108877722,
+          "f1-score": 0.8452113891285591,
+          "support": 2985.0
+        },
+        "not_informative": {
+          "precision": 0.598501872659176,
+          "recall": 0.6887931034482758,
+          "f1-score": 0.6404809619238477,
+          "support": 1160.0
+        },
+        "accuracy": 0.7835946924004825,
+        "macro avg": {
+          "precision": 0.7350160608847481,
+          "recall": 0.754614307168024,
+          "f1-score": 0.7428461755262035,
+          "support": 4145.0
+        },
+        "weighted avg": {
+          "precision": 0.7951218253025212,
+          "recall": 0.7835946924004825,
+          "f1-score": 0.7879165047962393,
+          "support": 4145.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2449,
+          536
+        ],
+        [
+          361,
+          799
+        ]
+      ],
+      "roc_auc": 0.8332975220932247,
+      "brier": 0.13629899893767447,
+      "decision_policy": "Raw-model class decisions; calibrated probabilities for confidence/review; calibration disagreement requires review",
+      "calibrated_argmax_disagreements": 499,
+      "partition": "final_test",
+      "test_evaluated": true,
+      "model_id": "crisismmd_screening",
+      "calibration_method": "sigmoid_ovr",
+      "raw_model_metrics": {
+        "records": 4145,
+        "classes": [
+          "informative",
+          "not_informative"
+        ],
+        "accuracy": 0.7835946924004825,
+        "macro_f1": 0.7428461755262035,
+        "log_loss": 0.48353977418737637,
+        "multiclass_brier": 0.31354380096192525,
+        "classification_report": {
+          "informative": {
+            "precision": 0.8715302491103203,
+            "recall": 0.8204355108877722,
+            "f1-score": 0.8452113891285591,
+            "support": 2985.0
+          },
+          "not_informative": {
+            "precision": 0.598501872659176,
+            "recall": 0.6887931034482758,
+            "f1-score": 0.6404809619238477,
+            "support": 1160.0
+          },
+          "accuracy": 0.7835946924004825,
+          "macro avg": {
+            "precision": 0.7350160608847481,
+            "recall": 0.754614307168024,
+            "f1-score": 0.7428461755262035,
+            "support": 4145.0
+          },
+          "weighted avg": {
+            "precision": 0.7951218253025212,
+            "recall": 0.7835946924004825,
+            "f1-score": 0.7879165047962393,
+            "support": 4145.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2449,
+            536
+          ],
+          [
+            361,
+            799
+          ]
+        ],
+        "roc_auc": 0.8332975220932247,
+        "brier": 0.1567719004809626
+      },
+      "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+      "coverage_under_benchmark_domain_assumption": 0.5968636911942099,
+      "review_fraction": 0.4031363088057901,
+      "accepted_accuracy": 0.9029911075181891,
+      "operational_domain_policy": "Unknown/unconfirmed domain eligibility always requires review; benchmark coverage assumes dataset-domain eligibility only.",
+      "test_ids_labels_sha256": "82e205e896c60552d73e6b9faaf03c1181b00d4033d915324f810a9f29357978",
+      "accuracy_wilson_95": [
+        0.7707989742295651,
+        0.7958652435610734
+      ]
+    },
+    {
+      "records": 4145,
+      "classes": [
+        "affected_individuals",
+        "infrastructure_and_utility_damage",
+        "injured_or_dead_people",
+        "missing_or_found_people",
+        "not_humanitarian",
+        "other_relevant_information",
+        "rescue_volunteering_or_donation_effort",
+        "vehicle_damage"
+      ],
+      "accuracy": 0.6079613992762364,
+      "macro_f1": 0.4722260392653764,
+      "log_loss": 0.9688197547393359,
+      "multiclass_brier": 0.49372145944154777,
+      "classification_report": {
+        "affected_individuals": {
+          "precision": 0.21352313167259787,
+          "recall": 0.47244094488188976,
+          "f1-score": 0.29411764705882354,
+          "support": 127.0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.38826185101580135,
+          "recall": 0.5657894736842105,
+          "f1-score": 0.4605087014725569,
+          "support": 304.0
+        },
+        "injured_or_dead_people": {
+          "precision": 0.6451612903225806,
+          "recall": 0.78125,
+          "f1-score": 0.7067137809187279,
+          "support": 128.0
+        },
+        "missing_or_found_people": {
+          "precision": 0.17647058823529413,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.23076923076923078,
+          "support": 9.0
+        },
+        "not_humanitarian": {
+          "precision": 0.6465201465201466,
+          "recall": 0.6086206896551725,
+          "f1-score": 0.6269982238010657,
+          "support": 1160.0
+        },
+        "other_relevant_information": {
+          "precision": 0.685214626391097,
+          "recall": 0.5586519766688269,
+          "f1-score": 0.6154944662620493,
+          "support": 1543.0
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.6957013574660633,
+          "recall": 0.7151162790697675,
+          "f1-score": 0.7052752293577982,
+          "support": 860.0
+        },
+        "vehicle_damage": {
+          "precision": 0.13333333333333333,
+          "recall": 0.14285714285714285,
+          "f1-score": 0.13793103448275862,
+          "support": 14.0
+        },
+        "accuracy": 0.6079613992762364,
+        "macro avg": {
+          "precision": 0.4480232906196142,
+          "recall": 0.5222574800187929,
+          "f1-score": 0.4722260392653764,
+          "support": 4145.0
+        },
+        "weighted avg": {
+          "precision": 0.6361247993869591,
+          "recall": 0.6079613992762364,
+          "f1-score": 0.6164963826877422,
+          "support": 4145.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          60,
+          16,
+          2,
+          2,
+          9,
+          19,
+          18,
+          1
+        ],
+        [
+          19,
+          172,
+          7,
+          0,
+          33,
+          56,
+          15,
+          2
+        ],
+        [
+          12,
+          3,
+          100,
+          1,
+          4,
+          5,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          46,
+          59,
+          11,
+          3,
+          706,
+          233,
+          98,
+          4
+        ],
+        [
+          92,
+          168,
+          31,
+          2,
+          250,
+          862,
+          132,
+          6
+        ],
+        [
+          49,
+          19,
+          3,
+          6,
+          87,
+          81,
+          615,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "decision_policy": "Raw-model class decisions; calibrated probabilities for confidence/review; calibration disagreement requires review",
+      "calibrated_argmax_disagreements": 704,
+      "partition": "final_test",
+      "test_evaluated": true,
+      "model_id": "crisismmd_humanitarian",
+      "calibration_method": "sigmoid_ovr",
+      "raw_model_metrics": {
+        "records": 4145,
+        "classes": [
+          "affected_individuals",
+          "infrastructure_and_utility_damage",
+          "injured_or_dead_people",
+          "missing_or_found_people",
+          "not_humanitarian",
+          "other_relevant_information",
+          "rescue_volunteering_or_donation_effort",
+          "vehicle_damage"
+        ],
+        "accuracy": 0.6079613992762364,
+        "macro_f1": 0.4722260392653764,
+        "log_loss": 1.2421842527709386,
+        "multiclass_brier": 0.5911052407334647,
+        "classification_report": {
+          "affected_individuals": {
+            "precision": 0.21352313167259787,
+            "recall": 0.47244094488188976,
+            "f1-score": 0.29411764705882354,
+            "support": 127.0
+          },
+          "infrastructure_and_utility_damage": {
+            "precision": 0.38826185101580135,
+            "recall": 0.5657894736842105,
+            "f1-score": 0.4605087014725569,
+            "support": 304.0
+          },
+          "injured_or_dead_people": {
+            "precision": 0.6451612903225806,
+            "recall": 0.78125,
+            "f1-score": 0.7067137809187279,
+            "support": 128.0
+          },
+          "missing_or_found_people": {
+            "precision": 0.17647058823529413,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.23076923076923078,
+            "support": 9.0
+          },
+          "not_humanitarian": {
+            "precision": 0.6465201465201466,
+            "recall": 0.6086206896551725,
+            "f1-score": 0.6269982238010657,
+            "support": 1160.0
+          },
+          "other_relevant_information": {
+            "precision": 0.685214626391097,
+            "recall": 0.5586519766688269,
+            "f1-score": 0.6154944662620493,
+            "support": 1543.0
+          },
+          "rescue_volunteering_or_donation_effort": {
+            "precision": 0.6957013574660633,
+            "recall": 0.7151162790697675,
+            "f1-score": 0.7052752293577982,
+            "support": 860.0
+          },
+          "vehicle_damage": {
+            "precision": 0.13333333333333333,
+            "recall": 0.14285714285714285,
+            "f1-score": 0.13793103448275862,
+            "support": 14.0
+          },
+          "accuracy": 0.6079613992762364,
+          "macro avg": {
+            "precision": 0.4480232906196142,
+            "recall": 0.5222574800187929,
+            "f1-score": 0.4722260392653764,
+            "support": 4145.0
+          },
+          "weighted avg": {
+            "precision": 0.6361247993869591,
+            "recall": 0.6079613992762364,
+            "f1-score": 0.6164963826877422,
+            "support": 4145.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            60,
+            16,
+            2,
+            2,
+            9,
+            19,
+            18,
+            1
+          ],
+          [
+            19,
+            172,
+            7,
+            0,
+            33,
+            56,
+            15,
+            2
+          ],
+          [
+            12,
+            3,
+            100,
+            1,
+            4,
+            5,
+            3,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            3,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            46,
+            59,
+            11,
+            3,
+            706,
+            233,
+            98,
+            4
+          ],
+          [
+            92,
+            168,
+            31,
+            2,
+            250,
+            862,
+            132,
+            6
+          ],
+          [
+            49,
+            19,
+            3,
+            6,
+            87,
+            81,
+            615,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0,
+            2,
+            1,
+            2,
+            2
+          ]
+        ]
+      },
+      "freeze_sha256": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+      "coverage_under_benchmark_domain_assumption": 0.15560916767189384,
+      "review_fraction": 0.8443908323281062,
+      "accepted_accuracy": 0.8930232558139535,
+      "operational_domain_policy": "Unknown/unconfirmed domain eligibility always requires review; benchmark coverage assumes dataset-domain eligibility only.",
+      "test_ids_labels_sha256": "3efb5898405ee71f5e1f1e3473469e476fac28700cd75d8153f1d48783c96d68",
+      "accuracy_wilson_95": [
+        0.5930056065844101,
+        0.6227172666281041
+      ]
+    }
+  ],
+  "evidence_sha256": {
+    "final-test\\dataco_risk\\metrics.json": "8cb4f52fa851681aabf6d6f3243a625779fb39d8b2a5b7a7c2f62031ac8f3c44",
+    "final-test\\dataco_risk\\predictions.csv": "e21a8935cff575adf0bc1512af00329235b3ce68f19916a68334b0c078595aec",
+    "final-test\\india_nepal_relevance\\metrics.json": "c42fb5f547669c148962e3cc298756dd220f5f7f62703a7bef1663c59c6b1f2b",
+    "final-test\\india_nepal_relevance\\predictions.csv": "162e4a97c354ffa91b10735a5268323b81a806026f53aa56b8981ecfdb1eb898",
+    "final-test\\india_nepal_type\\metrics.json": "5d96baf00f235242a3fb598f7b527e8a2c05d0c9a60d795e08e7aa8833fc9b18",
+    "final-test\\india_nepal_type\\predictions.csv": "c1d350e0eaae1da4076d023bee5bd51579db2d788a875f2de44add2cb4d30f7d",
+    "final-test\\india_nepal_humanitarian\\metrics.json": "05866a61ef92b702bb5a1e533b5837bec294f8adb50c703210f9c23bc8806bbc",
+    "final-test\\india_nepal_humanitarian\\predictions.csv": "721d9494ffcacd11ddf49d8a0aca7cbff9ea19dc40edf8aac1b833c4e2778896",
+    "final-test\\crisismmd_screening\\metrics.json": "c88bb5e3ee6b7ea683ddc84ffe3b5a7feb9020a041d38ac03ad21daa44636501",
+    "final-test\\crisismmd_screening\\predictions.csv": "08d0af6c8c3feed848cf2c35725099f1c5beb403ac44cf91e81ca4a053082b09",
+    "final-test\\crisismmd_humanitarian\\metrics.json": "c6c97bba3ccc7b33a14b71eb7ff9c0ce66dabdf60cff468f701eaf3f3c5594c7",
+    "final-test\\crisismmd_humanitarian\\predictions.csv": "6a2c06c2947b982bda840c0683c66c484c5c9fee89747c7695f8f6a741b4a4e1"
+  },
+  "test_evaluated": true,
+  "policy": "Final results are reported once; no changes selected using final scores"
+}

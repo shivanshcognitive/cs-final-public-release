@@ -1,0 +1,16 @@
+{
+  "candidate": {
+    "id": "reduced_redundancy_lr_1.0",
+    "group": "reduced_redundancy",
+    "kind": "logistic_regression",
+    "C": 1.0
+  },
+  "status": "success",
+  "macro_f1": 0.6829784929957818,
+  "balanced_accuracy": 0.6910885505914028,
+  "log_loss": 0.577730702454716,
+  "dimension": 15,
+  "fit_seconds": 0.8673100000014529,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

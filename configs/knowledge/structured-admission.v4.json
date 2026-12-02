@@ -1,0 +1,1155 @@
+{
+  "schema_version": 4,
+  "mode": "research_admission_and_chunk_candidates_only",
+  "source_id": "IFRC-02",
+  "source_version": "PAPE key messages 2018",
+  "input_rows": "artifacts/knowledge/structured-corpus-v3/rows.jsonl",
+  "input_pages": "artifacts/knowledge/structured-corpus-v3/pages.jsonl",
+  "source_path": "knowledge/sources/public/ifrc/pape-key-messages-2018.pdf",
+  "input_sha256": {
+    "artifacts/knowledge/structured-corpus-v3/rows.jsonl": "c3bbfe4f625e22ee9f2827f6a0a0c5018c0c2be61187d3a4a9efb2a0dfb840ac",
+    "artifacts/knowledge/structured-corpus-v3/pages.jsonl": "de693ec05c5f9958a489cdb2b660fa483659044f7353cf09d9a6a290c3b00f18",
+    "artifacts/knowledge/structured-corpus-v3/completion.json": "c788f51fa20ab77738bd601c7060d5d5ed8895b6eb73d92365b30a3d92e04815",
+    "artifacts/knowledge/structured-corpus-v3/verification.json": "c4b0aa250a0b5884eb52e3ebd9637d44f9a73ac21ea667514461acafb9d5dd84",
+    "knowledge/sources/public/ifrc/pape-key-messages-2018.pdf": "8b90348da213787dbefeaf328944fd9448700c482ac42ed3b742e9d373e25a1f",
+    "configs/knowledge/source-acquisition.v1.json": "df54918557664f57e64365bde25670ffe777c993a8fdac38233034cada138352"
+  },
+  "protected_sha256": {
+    "artifacts/research-v2/closeout/freeze.json": "f0c18be53fdaef76112ffcb9d7796614ed5277be228c01ec3691d1e9ddd6c606",
+    "artifacts/knowledge/retrieval-v1/release.json": "58ee0e558b16dd48b3bb94a4bafc3808632290e44e0a3f8893e584617be3c47c",
+    "artifacts/knowledge/evaluation-v2/results.json": "18e81c5c0b34abd23d61bfd89b4dcafd55e5db84bbd8ea3db895fbd50ae774b6",
+    "knowledge/evaluation/questions.draft.json": "3dca6e27320cb506fbdde711fb5dfae5862ef5108a203e51f97d779c1df4c597",
+    "knowledge/evaluation/protocol.v2.json": "f41b64adbde6814f0d4eaa69b5b5344037b9f2c0333cd27a1237c3a3f2950bb7",
+    "knowledge/evaluation/annotations.v2.json": "415b6b19d2386b844cc80dff303922831f447732dc3ed1216e77f59c2b1a5a9c"
+  },
+  "output_directory": "artifacts/knowledge/admission-v4",
+  "expected_rows": 96,
+  "expected_admitted": 23,
+  "decisions": [
+    {
+      "row_id": "IFRC-02:row:7d7b539efc38b6fb5f6bd29c",
+      "pdf_page": 26,
+      "row_ordinal": 1,
+      "row_sha256": "1ff0f1ec45cf24b3dea4bd2baee4cec43115341da266d22bc8189f2ae5acf459",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:9c48e6143c37e756c371cb1e",
+      "pdf_page": 26,
+      "row_ordinal": 2,
+      "row_sha256": "6d29bfc7804a39626c783874611d043ad95980c4750a67872d7271dd6532f4ae",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:3f511298b45098422c969104",
+      "pdf_page": 26,
+      "row_ordinal": 3,
+      "row_sha256": "b3018c3158a97a351d0e0b8087b44b558340d7c09407807f4cfd3ffcc5f13468",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:9287c3676db40039b4c1b260",
+      "pdf_page": 26,
+      "row_ordinal": 4,
+      "row_sha256": "129340de3c1dc6dcbfb070292eef42717775d0601ddf3b4a0d3db2fa26765c3c",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:01318f5307c3f1c1aacfbc6b",
+      "pdf_page": 26,
+      "row_ordinal": 5,
+      "row_sha256": "709a9bb8bbf5c5ad58d56bb38b6945e4a1cc9bee3f8abf8433a6cede025b6134",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:c22b30b3f2e546175a14419c",
+      "pdf_page": 26,
+      "row_ordinal": 6,
+      "row_sha256": "995b026f77863b2e1a90dc7addb01569df7095cd8b4b9f6afd6c9ab908f8f2d7",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:fe81fabe3a7c35069b0d3bc6",
+      "pdf_page": 26,
+      "row_ordinal": 7,
+      "row_sha256": "fb6c5bd0e69bc8dd872166db92881b421b6c18690ab5aade77de706b9b97670f",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:002ead7472056f2d8b9db200",
+      "pdf_page": 27,
+      "row_ordinal": 1,
+      "row_sha256": "2ccb374d7811fd3bd85b365cd3369f032b5c9f177e192f7599e8451eca2a8f99",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:444aa62adbb53b803106183b",
+      "pdf_page": 27,
+      "row_ordinal": 2,
+      "row_sha256": "9d50f9aefabfcadeb1cd951bed7311b7b9e3f96b6b057b7b4aaa4910f68217b8",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:f173821aee3fb9dccb85771b",
+      "pdf_page": 27,
+      "row_ordinal": 3,
+      "row_sha256": "8ab68aca1030c789359e38730a14a96ff659ede9dff21bdafc60fc60fc09fed5",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:00dc98a9030e53e852c27dac",
+      "pdf_page": 27,
+      "row_ordinal": 4,
+      "row_sha256": "6332211fa37be6fc8ce33ad8b7f66c846ab5b4cb044b0d0fc77afea7baa57d2b",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:36a04ae493f001ad05c18cda",
+      "pdf_page": 27,
+      "row_ordinal": 5,
+      "row_sha256": "9e89ef45ac771d41a506fc5965014312e38aa90ecdcfb509b005ec7cd326757c",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:3a1cd99d29bbd564e133d173",
+      "pdf_page": 27,
+      "row_ordinal": 6,
+      "row_sha256": "13505c3990fc04cc25fe5d10c06d260620d9acca8d304bfc850f1be1f823122e",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:4570a69ecc40a0251a5e6735",
+      "pdf_page": 27,
+      "row_ordinal": 7,
+      "row_sha256": "43f3aaa5f86472779e7fcebffdebd73be0d744a813a5e583d08c1577778f9935",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:7a726a5734fd403a683bfda8",
+      "pdf_page": 27,
+      "row_ordinal": 8,
+      "row_sha256": "83b1c4d5b8db68f893d5bbd117be37d0fa2485748adb06eed7bfbc9354f151cb",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:81ed94fb4caf2721757e60d0",
+      "pdf_page": 28,
+      "row_ordinal": 1,
+      "row_sha256": "7792f152602a2483a4508e969b53c602c522cb7f0b42f2a495149ee02eb6ed39",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:0d45f642cea82ed3f8bc9a41",
+      "pdf_page": 28,
+      "row_ordinal": 2,
+      "row_sha256": "5ffe01a6e15dbab7ef5b0abf319cebc42338d4d4a1ef6bc69da0dd334b50c698",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:11bafe2dbd856f083e7882d1",
+      "pdf_page": 28,
+      "row_ordinal": 3,
+      "row_sha256": "95a36ca02813853850310afc2a5c88529e470d5a70904c5b52a6d87d45382213",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:8e12ec21011426ab2d5abea0",
+      "pdf_page": 28,
+      "row_ordinal": 4,
+      "row_sha256": "3bcce9c4949a80e384995283281c4c858ab99f661e4124a08eb48445dc2c4f5b",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:6520ef899d7a9716c47887a2",
+      "pdf_page": 28,
+      "row_ordinal": 5,
+      "row_sha256": "3f28518fc5aae48cec94268d0f83e633110d4562e1c57ab1939251665cd16a85",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:639e1e091db979830e4673ef",
+      "pdf_page": 28,
+      "row_ordinal": 6,
+      "row_sha256": "02d158950f55193209ebb0c0312c4d01dee5ef30f620529640455d3f332329cb",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:99f0a05a0d3e0d13fea80622",
+      "pdf_page": 29,
+      "row_ordinal": 1,
+      "row_sha256": "62d4683a4f0a247e3ee13913ff50cde9b98426090b5b80896e85675d982e14f7",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:b466a17dce54c54bae486092",
+      "pdf_page": 29,
+      "row_ordinal": 2,
+      "row_sha256": "cd16c5f9b5fc50f026c8b903ca8aa4d65f3bba71667219ad57167d37004a72f2",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:8d9d3389f0baaad5ca2ca776",
+      "pdf_page": 29,
+      "row_ordinal": 3,
+      "row_sha256": "f7aa441b530b4b0689fac63d4bdd75ce69f7b7543f7cca59860943719b3c8a76",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:0162c1f456775c9868c13878",
+      "pdf_page": 29,
+      "row_ordinal": 4,
+      "row_sha256": "d5922150721437e1205c5037ea2654aba3a0b52e8ee41c6a232a19e1315475be",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:2d6812f3543d4e2a9c732dae",
+      "pdf_page": 29,
+      "row_ordinal": 5,
+      "row_sha256": "b6ce0e8192012e37fbd2b91601b1027de0cea3132734fdeaaf5137848966380d",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:659d9ab018bc8b67dd096457",
+      "pdf_page": 29,
+      "row_ordinal": 6,
+      "row_sha256": "548255b0a7136469aa6349bd439b44e082e60f040f5409b12316c6fb6718aa42",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:bb46759516bf7b93fd0417b9",
+      "pdf_page": 29,
+      "row_ordinal": 7,
+      "row_sha256": "223322b1353716d14dfb205bae149697983786d4a5260b440894a838dca7d061",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:37a61cb232d33ed8b93a3127",
+      "pdf_page": 30,
+      "row_ordinal": 1,
+      "row_sha256": "22a7bae8b8b656e9ed58676b0c4b76f9181d6765d36482bc09f2ca20bde1af34",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:7a738eb61a55c4d1ad95b7b7",
+      "pdf_page": 30,
+      "row_ordinal": 2,
+      "row_sha256": "4015fbf66d3a59f1a0848ad238aaa0509ba04901903e2aed2eba1176ef1c19df",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:80531a394573fd0ae8e9e8d0",
+      "pdf_page": 30,
+      "row_ordinal": 3,
+      "row_sha256": "73691b00fd7575000f03f2ce8951d8710fe990b2090c090f4384493e8eb5a4d2",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:e37a777a3ebf7b5b747d8580",
+      "pdf_page": 30,
+      "row_ordinal": 4,
+      "row_sha256": "3e731554b01d01e37c4938bff76aa450d7f8b0222111ab1b555d9d1e7a23f479",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:0177236d83b4ec30a0dde62f",
+      "pdf_page": 30,
+      "row_ordinal": 5,
+      "row_sha256": "62d9c27a56ca02dab458e0fa7f9543c395a4ded9e6768b6ea0b60288c1111adf",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:f0ad30070ddd95a90fb173a2",
+      "pdf_page": 30,
+      "row_ordinal": 6,
+      "row_sha256": "371a99289b418e5a02f52426f008f9f220b73e70333d54692c06936ab22e9b13",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:73ef8cd1eb518639fd37466d",
+      "pdf_page": 30,
+      "row_ordinal": 7,
+      "row_sha256": "f58d2c65ec0c8fcaccc0deae3c6b9eabdf103365e5d329557833fcb06f617af7",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:7bf0288d1ec8158de72421ba",
+      "pdf_page": 30,
+      "row_ordinal": 8,
+      "row_sha256": "2a81b00f466a13f06fdff721a75828192d46eee8536f36eab76be6f91c737912",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:d00b91e0ed6318ab42b9a436",
+      "pdf_page": 31,
+      "row_ordinal": 1,
+      "row_sha256": "017bcf2ffc16dfa11e0ec9110dfe10c7f4a74e1756c30a6d0f4655b02bddcc45",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:069aeba2f1506faa75976af2",
+      "pdf_page": 31,
+      "row_ordinal": 2,
+      "row_sha256": "d5565719aa7bb810954bfca3696e53f0cfc93047f8dfc4ff83e1c1329badc106",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:cbbbbaff4824e95cf99d2983",
+      "pdf_page": 31,
+      "row_ordinal": 3,
+      "row_sha256": "0bb4ae2c1c4d95ce99fcd67edd269b31e1dd36bd9e93e44c4333d633de6f010d",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:888d99945bf6867c651420e8",
+      "pdf_page": 31,
+      "row_ordinal": 4,
+      "row_sha256": "9db5381614229d6f2a45d1189fb926ec36e62424a25a262babebf56208d56e5a",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:b7bdcea8d3990e813b9543ab",
+      "pdf_page": 32,
+      "row_ordinal": 1,
+      "row_sha256": "d4945ca4fdd6a95e526ccd8450fa3e51a43d8f8006dd53b13665fe7f32981165",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:9069f34d38d5b207575fea25",
+      "pdf_page": 32,
+      "row_ordinal": 2,
+      "row_sha256": "227bfc24563d8563946ad38879edb102353f42c61be1987eb8bcc5d076d07025",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:24e1d70378e2175c52a1ecee",
+      "pdf_page": 33,
+      "row_ordinal": 1,
+      "row_sha256": "f588be03e51b632421cd9b93752e5ffad7872d6a9989fd140ab8876e8b7f350a",
+      "decision": "retain_hold",
+      "reason": "Dated technology-specific landline recommendation; retain for applicability review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:c0ed5f2e6db11bdfacb426df",
+      "pdf_page": 33,
+      "row_ordinal": 2,
+      "row_sha256": "b8eebab97cfd1e124b00ae1d9488276ae5bd7061617722aedabb0188df93d58b",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:fb0821543c9cc17c983f7dad",
+      "pdf_page": 33,
+      "row_ordinal": 3,
+      "row_sha256": "cfa70b3e250accf5850943a8460bb8f03b3bb9037f6cc22144cdcb67f7676518",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:586f84929709b510b7c1ff90",
+      "pdf_page": 34,
+      "row_ordinal": 1,
+      "row_sha256": "a8adeaea1aa1d5dc707e04d60bbbcecc1196e2dd9a025b2235d5020803ea1a34",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:b9072d28d70b1770de708550",
+      "pdf_page": 34,
+      "row_ordinal": 2,
+      "row_sha256": "bc591164fdd039c8c6d3aa9a5d207774b61610eba0e35e580ee479f8d19d95e8",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:b08b4960fbc6886060787717",
+      "pdf_page": 34,
+      "row_ordinal": 3,
+      "row_sha256": "c05f6cf4270729d5c5c5df9bc952238be32e222313bc822e99cbd27834f62638",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:2583532bd2096f6585a61b41",
+      "pdf_page": 69,
+      "row_ordinal": 1,
+      "row_sha256": "47a3a9c42200dbbc5a77268fa502c976adde9b7fedbed2cac65d11bbbd3e345d",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a912b8bc353c06eac230b88c",
+      "pdf_page": 69,
+      "row_ordinal": 2,
+      "row_sha256": "fa5c8008d1d0b12e886e702851e419c9d5b55163b05b189a92d87d8019210876",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:c1d51dea3828a18ee85eb907",
+      "pdf_page": 69,
+      "row_ordinal": 3,
+      "row_sha256": "bf47a60b8025b181340be63b3f06035508b9340528ab481269dd4f9df0a2387c",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:42039bb705b3368ac9f5044e",
+      "pdf_page": 70,
+      "row_ordinal": 1,
+      "row_sha256": "b6733387a8e72b283ce0d6138e8a1682a056798614ac61fa6bdadc77995740b9",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a136f654d0f1967bc6405220",
+      "pdf_page": 70,
+      "row_ordinal": 2,
+      "row_sha256": "9bafe8c5d9fe62e4df900316c1228ca5a439b1d945b256936748db702ff117ef",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:32915e99bd29c43561e0558e",
+      "pdf_page": 71,
+      "row_ordinal": 1,
+      "row_sha256": "8cb785375a614428b6a4da98e741db0f36a9894329da06b162543056ed93deec",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:47fdc43fc6329da25636c4e8",
+      "pdf_page": 71,
+      "row_ordinal": 2,
+      "row_sha256": "54c3929897212ee5630cf40eabc6d57175de775fdcced4873c4c313f300040fa",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:3eb9b47f81bb18ea26bdb466",
+      "pdf_page": 71,
+      "row_ordinal": 3,
+      "row_sha256": "4f5ec529855b6baa743312a584dd839ddf103140abb94d16ce593354dddb31db",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:f97c811deeb5f6668ebf576e",
+      "pdf_page": 72,
+      "row_ordinal": 1,
+      "row_sha256": "bdc8819d759fd76f7ab93d5bb87c2110a0519719ea3fcde97db373e9d1d2a7fb",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a0acd3b890cd71b5dd56f696",
+      "pdf_page": 72,
+      "row_ordinal": 2,
+      "row_sha256": "d31b0d36b57f32c0ddb2b63c3543a7bc232be74a69139da40100b76e9b75f27c",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:3377e56720d6a9550af41ff3",
+      "pdf_page": 73,
+      "row_ordinal": 1,
+      "row_sha256": "95cd5759b0c77ae9358e5f2cc640f6ef8e298410d9286f87409675ed1297ee58",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:3f56b8c0e8717f362424bd3e",
+      "pdf_page": 73,
+      "row_ordinal": 2,
+      "row_sha256": "cfa3c52873bc2b0f99ae4bda8c1eeebeb93da88f223a5deb91beaea1c91c9f83",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:f8205e334d65d13b9ee773b5",
+      "pdf_page": 73,
+      "row_ordinal": 3,
+      "row_sha256": "06e146fce28333718459e1c11d520cf9e6fe8635dbc6ba192cf7847788ee1a8a",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:bac91140885070ab00f907f3",
+      "pdf_page": 73,
+      "row_ordinal": 4,
+      "row_sha256": "b5523a14a8cd59e5e5620b2526262a000ca1093a37df02cc2306d2a901c63f07",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:98460e39cdada0957f13e9ed",
+      "pdf_page": 73,
+      "row_ordinal": 5,
+      "row_sha256": "ff19c88c8a20b52eb70c4c97ef7449b3178a216339b14c34cdfc7c64d1e32f1f",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:595c695a75f6f55e37ee6a52",
+      "pdf_page": 73,
+      "row_ordinal": 6,
+      "row_sha256": "7dcb3e373ef82cbbbf60b00f5ea70a99127254a00bdda70ef14dc448af4e149f",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:8ab038568f4f9d2a1843258e",
+      "pdf_page": 73,
+      "row_ordinal": 7,
+      "row_sha256": "02da5070ae27d11574eee4477b519c3226355958392a39f19ece5172f5f22271",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:5b29b71f50378ab7b4c1efe3",
+      "pdf_page": 74,
+      "row_ordinal": 1,
+      "row_sha256": "a5de0c398ec1ecda31540d6ef829a00342bffaa198637af2e8d3b4443e0de134",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a07be9813c2c7b782e9be6fe",
+      "pdf_page": 74,
+      "row_ordinal": 2,
+      "row_sha256": "3e1b64dc6f90763efbd19e569bdcc15625c31262ed85bbee9ed2cbaae58eade0",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:f3f7a39e53cdd5f014a74e9d",
+      "pdf_page": 74,
+      "row_ordinal": 3,
+      "row_sha256": "888c709dab26e47edc7ab11caa6b37eb3db9f4b467a628bf29d2b03750dd18f3",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:dd72e23c52ce63761e40f0cf",
+      "pdf_page": 74,
+      "row_ordinal": 4,
+      "row_sha256": "1790a410dca062b29dfc73377740fb1d6e0c6755c82b6b3429e09b3eda99cf7f",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:6582ebf0ecc8e6cee857fbdf",
+      "pdf_page": 75,
+      "row_ordinal": 1,
+      "row_sha256": "5c9428a73d2f651763b1a7c3a64558504dc377724ce4755759e44cd3af8cfee4",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a6c829cd8d337034063dcf0a",
+      "pdf_page": 75,
+      "row_ordinal": 2,
+      "row_sha256": "e8b4f20c1dd9743439556ca3440db5e559e1d4003263e49d43fcfe7effc41edb",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:fb4007ffd3e2f1904110d155",
+      "pdf_page": 75,
+      "row_ordinal": 3,
+      "row_sha256": "b8747365567edd4ea1ceb893c1475f997f1ad6580d3b3780d103a7ebeaeddbaf",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:8526904b5640fd3b3565a5f4",
+      "pdf_page": 101,
+      "row_ordinal": 1,
+      "row_sha256": "467ed49f7d81afd62aff3a4689402e954946060043b1c2047d7e1d030c05c38e",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:daad7c047c66d6336993b082",
+      "pdf_page": 101,
+      "row_ordinal": 2,
+      "row_sha256": "88fc37b64f5011a53a5379ed842adb1690f933ace8f84501f8bf5c4858ac085b",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:0f16a640070c5cc050af75d0",
+      "pdf_page": 101,
+      "row_ordinal": 3,
+      "row_sha256": "2ffead8972087d061e52400af904e3f46f71d54491340d7cbe94d4e9c9ef327f",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:4fe550c05bd4053cde6487f4",
+      "pdf_page": 101,
+      "row_ordinal": 4,
+      "row_sha256": "dca60f788b5c1338086ea5917e957c19f0c206f5914ad094c2a4bce96c51cd34",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:6286d3bc3c5530e14a474b34",
+      "pdf_page": 101,
+      "row_ordinal": 5,
+      "row_sha256": "9aeb6ab6584c15beec22fedb186dff980bc5058ee2db64a28ec4f350b2dd962f",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:114225bba50b1bf5a5a6e9f4",
+      "pdf_page": 102,
+      "row_ordinal": 1,
+      "row_sha256": "87adc7fc24d050d0dbfbe965cef8c973704dd4bedec435434002cb385238711e",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:8567d41562675083468ccdec",
+      "pdf_page": 102,
+      "row_ordinal": 2,
+      "row_sha256": "b2dfd871a0d73d530a149e94d5451b2198af9786c3879581b8a773ebe0f271f1",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a178a0f30a9a085bbf1f5ea5",
+      "pdf_page": 102,
+      "row_ordinal": 3,
+      "row_sha256": "754f3b7c43b4c2cb63ccdc81cd3c7fe7d76b3e5d1fe2e625c79d2ef7f21fdd00",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:28c1db67289f9ecb54292990",
+      "pdf_page": 102,
+      "row_ordinal": 4,
+      "row_sha256": "e1cc2e49b09f015c6c1ee373e095ff5b7522cb8ef9281964e8bccb0aadc7fbd6",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:d93d1e98fa1a7e7b7e759b04",
+      "pdf_page": 102,
+      "row_ordinal": 5,
+      "row_sha256": "e114cd0ce9c83b2f219ada36951d5f686fca55e868a7223ca4009cfc4040dd61",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:c1405fad0827c81ca7207e6d",
+      "pdf_page": 103,
+      "row_ordinal": 1,
+      "row_sha256": "c4f388cabea3914a6a5a370b34d8ee763c2b05cad5af8e37ec600e7e1adb857a",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:48e5f188cf794ec53fa5e945",
+      "pdf_page": 103,
+      "row_ordinal": 2,
+      "row_sha256": "b700c2767e6fef0002a4ac2b9271ebba87b04d6931c082c1c79eca76fcf98bda",
+      "decision": "retain_hold",
+      "reason": "Contains warning terminology and utility-disconnection instructions requiring local applicability and specialist review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:7bc32cfdc9add2e851b9f312",
+      "pdf_page": 103,
+      "row_ordinal": 3,
+      "row_sha256": "2e19827702181abed96822cc1f9d6ebeb0f2d4dc426082457e4218250b52125f",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:a998d0b4b6192732959df478",
+      "pdf_page": 103,
+      "row_ordinal": 4,
+      "row_sha256": "12f61b9acc5dbd46a920601569b0a893cc304282cc22acb5e5fb37069336f3e8",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:ca295a4b680fe77f3563e904",
+      "pdf_page": 103,
+      "row_ordinal": 5,
+      "row_sha256": "0397a5e61f63b1b7e15f6df0f2c3e466b633f62c29b32d61274fc373660e764f",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:8742af457e1c35ca17a1af8e",
+      "pdf_page": 103,
+      "row_ordinal": 6,
+      "row_sha256": "013933c557d86019109bbde03dac87048364264785efe8373ddc54ace4946426",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:e560ea81b8473bbab27f9b91",
+      "pdf_page": 104,
+      "row_ordinal": 1,
+      "row_sha256": "22f15b73e530c8fc20951307f2f8fc9863e25f8ef37474428d47b12c60e68001",
+      "decision": "research_admitted",
+      "reason": "General preparedness/communication/planning excerpt. Source row and adjacent boundaries compared visually; research use only, not a complete hazard procedure.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:5cde0bd1e6f3a97b1bd7242d",
+      "pdf_page": 104,
+      "row_ordinal": 2,
+      "row_sha256": "3338b79e891f30cdb34097e03614702d5826d38076b563c77d3464933bfd74b1",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:90f7940727e86ae3fd5a1ad8",
+      "pdf_page": 104,
+      "row_ordinal": 3,
+      "row_sha256": "d823eb445e5982fb33b4b47196ab1857030c05d0d0b52c73c2ea28c25b458171",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:96f36831a96d66cc2e456c0e",
+      "pdf_page": 104,
+      "row_ordinal": 4,
+      "row_sha256": "185a685046c1abcdb59e2f31fb20575edace04ace966c6048ad6b947de22e94b",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:c145febe81dd33dde492d766",
+      "pdf_page": 104,
+      "row_ordinal": 5,
+      "row_sha256": "870fe6f0b0c7b5cc174fff1504bec2752818a76f71e2756120e6f9b37b0c0442",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:6c9e27db2a0f46e8e5d02450",
+      "pdf_page": 104,
+      "row_ordinal": 6,
+      "row_sha256": "15428f2f66de380515b8144ea5b05b792ea207fcebd616255b4d701784ed0987",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:4585dd2a95077af970978009",
+      "pdf_page": 105,
+      "row_ordinal": 1,
+      "row_sha256": "21341beef417e2b16252817550a3618442ada2c9ef196bbf8047a3d5a6c8909c",
+      "decision": "retain_hold",
+      "reason": "Not selected for this bounded preparedness subset: specialist procedures, structural/utility/fire/health treatment content, financial advice or narrower relevance require separate review.",
+      "source_flags": [],
+      "independent_expert_review": false,
+      "production_approved": false
+    },
+    {
+      "row_id": "IFRC-02:row:764a71709d14d8d3d38a2b78",
+      "pdf_page": 105,
+      "row_ordinal": 2,
+      "row_sha256": "e32227e906b40f7df4156dfa6e2926f3037bb7493f4ae21d9f0007552e03ef40",
+      "decision": "retain_hold",
+      "reason": "Unresolved conservative page-end/continuation flag; retain hold.",
+      "source_flags": [
+        "LAST_ROW_CONTINUATION_NOT_RESOLVED"
+      ],
+      "independent_expert_review": false,
+      "production_approved": false
+    }
+  ],
+  "reviewer": "Codex AI engineering source-text and full-resolution row-layout inspection; not independent expert gold",
+  "visual_row_comparison_pdf_pages": [
+    26,
+    27,
+    30,
+    69,
+    72,
+    101,
+    103,
+    104
+  ],
+  "chunking": {
+    "budgets": [
+      160,
+      220
+    ],
+    "runtime_max_tokens": 256,
+    "strategy": "Entire key-message/detail row per chunk; no splitting, overlap, normalization or truncation. Reject oversized rows separately per budget.",
+    "prefix": "IFRC PAPE 2018. General international household preparedness; local applicability unverified. Selected excerpt, not a complete procedure.",
+    "include_special_tokens": true
+  },
+  "context_policy": "Preserve source contextualization and all-hazards dependency page references as metadata. Do not claim these references are fully indexed, validated or a complete procedure.",
+  "rights_basis": "Existing pinned source-acquisition IFRC-02 rights record; noncommercial academic attribution, third-party content excluded. No additional rights adjudication inferred.",
+  "production_approved": false,
+  "new_index_admissions": false,
+  "generation_enabled": false,
+  "network_allowed": false
+}

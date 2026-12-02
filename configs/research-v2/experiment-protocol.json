@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "experiment_id": "research-v2-protocol-1",
+  "status": "predeclared_not_executed",
+  "seed": 42,
+  "device": "cpu",
+  "threads": 2,
+  "prepared_root": "data/processed/research-v2/paired_v2",
+  "validation": {
+    "dataco": "Eligible training orders sorted by whole order_date; last 20 percent of distinct dates form inner validation; no order or date crosses boundary.",
+    "text": "Eligible training groups only; SHA256 of seed 42 and group_id, first 8 bytes modulo 100 <20 form inner validation. Same groups across CrisisMMD variants/tasks.",
+    "coverage_gate": "Every training label must occur in inner fit and validation. If not, stop and amend protocol before fitting; never silently move rare records or reuse outer development.",
+    "fit_boundary": "Fit imputation/scaling/encoding/vectorizers/vocabulary/class weights only on current fit records; validation transforms only.",
+    "outer_dev": "Untouched during classical candidate search. After configuration lock, refit on full train and report outer dev. Neural primary epoch selection on outer dev is explicitly selection, not unbiased final evaluation.",
+    "test": "No scoring, prediction export or decision-making until final model/calibration/protocol freeze."
+  },
+  "dataco_search": {
+    "feature_groups": [
+      "full",
+      "shipping_only",
+      "non_shipping",
+      "reduced_redundancy"
+    ],
+    "logistic_C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "xgboost_candidates": [
+      {
+        "n_estimators": 100,
+        "max_depth": 3
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 4
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 4
+      }
+    ],
+    "xgboost_fixed": {
+      "learning_rate": 0.05,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 1,
+      "tree_method": "hist",
+      "eval_metric": "logloss"
+    },
+    "threshold": 0.5,
+    "maximum_candidate_fits": 24,
+    "controls": [
+      "majority",
+      "shipping_mode_smoothing_10"
+    ]
+  },
+  "text_search": {
+    "india_nepal_variants": [
+      "control"
+    ],
+    "crisismmd_variants": [
+      "control",
+      "url_mentions"
+    ],
+    "representations": [
+      {
+        "id": "bow_unigram",
+        "kind": "count",
+        "ngram_range": [
+          1,
+          1
+        ]
+      },
+      {
+        "id": "bow_unigram_bigram",
+        "kind": "count",
+        "ngram_range": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "tfidf_unigram",
+        "kind": "tfidf",
+        "ngram_range": [
+          1,
+          1
+        ]
+      },
+      {
+        "id": "tfidf_unigram_bigram",
+        "kind": "tfidf",
+        "ngram_range": [
+          1,
+          2
+        ]
+      }
+    ],
+    "max_features": 30000,
+    "min_df": 2,
+    "tfidf_sublinear_tf": true,
+    "strip_accents": "unicode",
+    "logistic_C": [
+      0.5,
+      1.0
+    ],
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "maximum_candidate_fits": 56,
+    "decision_rule": "Choose preprocessing/representation independently per task; never compare variants on different validation records."
+  },
+  "selection": {
+    "primary": "macro_f1",
+    "secondary": [
+      "per_class_precision_recall_f1",
+      "balanced_accuracy",
+      "log_loss",
+      "fit_seconds",
+      "inference_latency",
+      "artifact_bytes"
+    ],
+    "practical_tie_macro_f1": 0.002,
+    "tie_break_order": [
+      "retain control preprocessing",
+      "smaller vocabulary/feature count",
+      "linear over tree",
+      "lower C",
+      "stable candidate identifier"
+    ],
+    "no_convergence": "Mark failed/nonconverged ineligible; log warnings; no hidden parameter retries.",
+    "metrics": "Use identical label ordering; report zero-support labels explicitly; accuracy alone cannot select models."
+  },
+  "neural": {
+    "maximum_length": 128,
+    "primary_models": [
+      "bilstm_screening",
+      "distilbert_disaster_type",
+      "distilbert_humanitarian"
+    ],
+    "architecture_settings": "Inherit configs/neural.json fixed CPU settings; no neural hyperparameter grid in this batch.",
+    "preprocessing": "Use task-selected classical preprocessing as a declared transfer hypothesis; do not claim it is neural-optimal.",
+    "selection": "Primary: best outer-development macro-F1; ties choose earlier epoch. Domain stress: last fixed epoch, no held-domain tuning.",
+    "instrumentation": [
+      "epoch_train_loss_with_definition",
+      "epoch_validation_loss_with_definition",
+      "epoch_dev_macro_f1_primary_only",
+      "trainable_parameter_count",
+      "optimizer_steps",
+      "selected_epoch",
+      "CPU_process_time",
+      "wall_time",
+      "peak_process_RAM",
+      "queue_status",
+      "code_data_config_hashes"
+    ],
+    "history_policy": "Record new measurements prospectively; do not reconstruct missing historical validation loss."
+  },
+  "domain_stress": {
+    "classical_models": 20,
+    "neural_models": 16,
+    "hyperparameters": "Use predeclared original baseline settings and control preprocessing, fit each fold from scratch. Do not import pooled-domain search winners or primary selected epochs.",
+    "scope": "Eligible outer train/dev only according to original domain plans; final tests excluded.",
+    "report": "Separate fixed-control transfer study from selected primary models. New selected-preprocessing transfer studies require an amended protocol and additional explicitly counted runs."
+  },
+  "budget": {
+    "maximum_classical_search_fits": 80,
+    "planned_primary_and_domain_instances": 48,
+    "search_additional_to_48": true,
+    "parallel_training_jobs": 1,
+    "cpu_threads_per_job": 2,
+    "no_automatic_search_expansion": true,
+    "neural_architecture_grid": 0,
+    "resource_gate": "Log queue and peak RAM; pause safely on disk/resource failures; no invented completion ETA.",
+    "selected_full_train_refits": 6,
+    "planned_upper_bound_fit_instances": 134,
+    "interpretation": "80 search fits + 48 fixed-control/primary/domain instances + 6 selected classical refits. Distinct final selected-model choice is among DataCo supervised candidates, plus one per five text tasks."
+  },
+  "uncertainty": "Paired group bootstrap of outer-dev predictions (1000 replicates, seed 42); DataCo resample whole order-date blocks, text resample groups. Descriptive intervals after selection, not independent confirmatory evidence.",
+  "calibration": "Separate later protocol using training-side out-of-fold predictions; freeze calibration and thresholds before final test. Never fit calibration on final test.",
+  "delivery_gates": [
+    "enhanced_colab_package_delivered",
+    "training_environment_verified",
+    "training_execution_approved"
+  ],
+  "created_at_utc": "2026-11-14T11:21:18.955316+00:00"
+}

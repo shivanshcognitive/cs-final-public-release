@@ -1,0 +1,89 @@
+<html lang="en"><meta charset="utf-8"><title>ChainShield release Batch 1</title><style>body{max-width:1050px;margin:40px auto;font:17px/1.6 system-ui;padding:20px;color:#17324f}pre{white-space:pre-wrap;background:#f0f5f9;padding:25px}a{color:#176b87}</style><h1>Authenticated release: Batch 1</h1><p>531 passing regressions. Actual models/index and mocked generation verified. No paid calls; public deployment pending.</p><p><a href="../../../docs/deployment/access-and-guidance.md">Account setup and execution guide</a> | <a href="verification.json">Verification</a></p><pre># Authenticated release candidate: access and live guidance
+
+Batch 1 adds the separate `app_release.py` entry point. Versions 1-4 are unchanged. This is a local-tested release candidate, not yet a published or hosted-accepted application. It uses the existing saved models, shared services and evaluated Luna adapter.
+
+## What is implemented
+
+- Login before model-resource creation and investigation-board initialization.
+- Six fixed business account IDs; trusted account configuration assigns roles. An ID does not grant its similarly named role automatically.
+- PBKDF2-SHA256 password hashing: 600,000 iterations, independent random 16-byte salts, constant-time derived-key comparison. Plaintext/default passwords are not accepted as account configuration.
+- Server-side permissions on analysis, comparison, each mission tool category, evidence pins, review changes, retrieval and generation. Forging a button submission does not bypass the check.
+- Idle expiry after 30 minutes; absolute expiry after four hours. A 60-second fragment checks expiry/revocation while the client connection is active without refreshing idle activity. Every protected action independently checks the session. A disconnected/suspended session may be cleared on its next interaction rather than at an exact wall-clock instant.
+- Logout/expiry/revocation clears application session state, closes the provider and drops key references. This does not guarantee physical erasure of every memory copy.
+- Process-local login throttling: five failed attempts per fixed account (unknown IDs share a bounded bucket) within 15 minutes. It resets on process restart, is not a distributed identity/rate-limit service, and repeated failures can temporarily deny legitimate login. Password recovery/MFA/public self-registration are not implemented.
+- Public-guidance retrieval without an API key; explicit one-request Luna generation with consent and a private session key. Model/scenario numbers and entire case records are never sent to the provider.
+
+## Business accounts and permissions
+
+| Fixed account ID | Recommended configured role | Capabilities |
+|---|---|---|
+| shipment_analyst_01 | shipment_analyst | Read/source analysis, shipping comparisons, shipment-only missions, prediction audit, guidance and evidence pins. |
+| incident_analyst_01 | incident_analyst | Read/source analysis, signal triage, prediction audit, guidance and evidence pins. |
+| operations_planner_01 | operations_planner | Analysis, combined investigations, planning, audits, guidance and pins; no review handover authority. |
+| operations_supervisor_01 | operations_supervisor | Planner capabilities plus review handovers. |
+| academic_reviewer_01 | academic_reviewer | Read source/research views and retrieve public guidance; cannot run analysis/missions, generate drafts or change reviews. |
+| app_admin_01 | app_admin | All implemented analysis/review capabilities. Account changes still require admin-managed Secrets configuration, not an account-management UI. |
+
+Only configured and enabled entries can sign in. Unconfigured IDs do not have a default password. For mixed missions, every requested tool category needs permission: a shipment analyst cannot add incident or planning work to bypass role restrictions. The broad source-analysis action analyzes the public demonstration bundle for analyst/planner/supervisor/admin roles; it does not provide access to private operational data.
+
+## Configure passwords locally
+
+Do not send passwords, hashes or OpenRouter keys into chat. Do not commit a Secrets file. No real password or secret file has been created by this batch.
+
+1. In PowerShell, enter the project:
+
+```powershell
+Set-Location -LiteralPath &#x27;C:\DevTools\Codex\workspace\project-2&#x27;
+```
+
+2. Run the helper once for each account you want to enable:
+
+```powershell
+.\.venv-rag\Scripts\python.exe -B scripts/create_account_hash.py
+```
+
+It asks for the account ID, a role from the table, and a hidden password twice. Use a unique password between 12 and 256 characters. The helper only prints a TOML block with the salted hash; it never writes a file. Treat hashes as sensitive because they permit offline password guessing.
+
+3. Create or edit `project-2/.streamlit/secrets.toml` privately. Paste the printed blocks there. For example, the structure is:
+
+```toml
+[accounts.operations_supervisor_01]
+password_hash = &quot;PASTE_THE_HELPER_OUTPUT_HASH_HERE&quot;
+role = &quot;operations_supervisor&quot;
+enabled = true
+```
+
+The placeholder is intentionally invalid. Replace it with the helper output. Do not use the password/hash fixtures in tests as real account credentials. Invalid/absent account configuration fails closed. This batch did not create or modify `.streamlit/secrets.toml` or Git settings; secret exclusions and publication scanning are part of the next release-preparation batch before any commit/push.
+
+4. Restart the app after making trusted account changes. On Community Cloud, these same blocks belong in the application&#x27;s Secrets settings, not in the public repository. A configuration change visible to the process invalidates affected sessions on their next check.
+
+## Start the release candidate
+
+Stop the previous Streamlit process with Ctrl+C in its terminal, then run:
+
+```powershell
+Set-Location -LiteralPath &#x27;C:\DevTools\Codex\workspace\project-2&#x27;
+.\.venv-rag\Scripts\python.exe -B -m streamlit run app_release.py --server.address 127.0.0.1 --server.headless true
+```
+
+Open http://127.0.0.1:8501. This entry point requires login and has no `--local-review` authentication bypass. Versions 1-4 retain their original local-review behavior. Deployment configuration, verified runtime packaging and public hosting remain pending; do not use an older unauthenticated local-review entry point for hosting.
+
+## Review login, models and guidance
+
+1. Sign in as a configured operations supervisor.
+2. Select Dataset replay; confirm source scope; analyze the source mode.
+3. Run an approved agent mission. Existing predictions, scenarios and evidence remain their own numerical/source records.
+4. Open Live guidance. Click Retrieve without generation to confirm the retrieval-only path without a provider key.
+5. Enter a dedicated OpenRouter key into the password-style key field and click Use key in this session. The input clears; only a configured-state indicator remains. The key is kept inside a session-owned provider, never a shared resource/cache, environment variable, file or report.
+6. Confirm the question is public/synthetic. Click Request one Luna draft for a single billed request. No call is made merely by entering a key or opening the page. The existing adapter checks the key budget before inference, requires a non-resetting key cap at most USD 0.50 with at least USD 0.01 remaining, and does not retry automatically. At most 12 generation attempts are reserved in a signed-in session, including failures; replacing or clearing a key does not reset that counter. Logging in again creates a new session allowance; the provider-side key cap remains the external spending control.
+7. Inspect generation state, evidence, quotations, citations and diagnostics. A valid draft still requires semantic/applicability review. Abstentions, quote rejections and upstream failures are explicit. Prior model/investigation findings are not rewritten when generation fails.
+8. Clear session key or Sign out. Logout also removes investigation state, so preserve needed information through the future continuity feature once Batch 2 is delivered.
+
+Provider output is untrusted text; generated answers are rendered as text, not executable HTML. Only public guidance source scope is supported for live generation. A public/synthetic-input confirmation is a user assertion, not automated data-loss prevention. Keys exist in server memory during use; HTTPS on the final host and session isolation are required, with hosted checks still pending.
+
+## Verification and remaining work
+
+See `artifacts/dashboard/release-batch-1/verification.json` for final counts and source hashes. Offline HTTP mocks exercised successful drafts, provider errors, key budget limits, consent and cross-session isolation. The actual saved-model/index UI journey produced 24 shipment and 12 text results, an actual agent mission and a validated mocked draft with five public excerpts. It verified that only question/evidence enter the provider packet and that logout removes the provider and board. There were zero paid calls, zero installations and no retraining.
+
+These tests do not establish production security certification or hosted capacity. Pending work: investigation export/import/revisions and application reports; secret/publication scanning and runtime dependency closure; public GitHub/Community Cloud deployment; hosted HTTPS/concurrency/expiry acceptance; human browser and generated-content review. Existing semantic/source-quality limitations remain visible. Do not claim bug-free operation or that citations establish event truth, shipment exposure or intervention benefit.
+</pre></html>

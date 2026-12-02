@@ -1,0 +1,24 @@
+{
+  "updated_files": [
+    "scripts/build_runtime_release.py",
+    "scripts/verify_runtime_release.py",
+    "tests/test_runtime_release.py",
+    "docs/deployment/streamlit-release.md",
+    "configs/deployment/runtime-release.v1.json",
+    "configs/research-v2/work-register.json",
+    "docs/research-v2/work-register.md",
+    "artifacts/deployment/release-v1/documentation-archive-audit.json",
+    "artifacts/deployment/release-v1/github-action-metadata.json",
+    "artifacts/deployment/release-v1/linux-dependency-closure.json",
+    "artifacts/deployment/release-v1/linux-package-metadata.json",
+    "artifacts/deployment/release-v1/packaging-tests.json",
+    "artifacts/deployment/release-v1/publication-scan.json",
+    "artifacts/deployment/release-v1/pytorch-cpu-metadata.json",
+    "artifacts/deployment/release-v1/scanner-image-diagnostics.json",
+    "artifacts/deployment/release-v1/source-runtime-probe.json"
+  ],
+  "manifest_sha256": "a7f1549611f700e050ee7b238af5f2985cfe86b4466f170c46426ffad9ee8b72",
+  "source_application_files_changed": false,
+  "workflow_executed": false,
+  "git_configuration_modified": false
+}

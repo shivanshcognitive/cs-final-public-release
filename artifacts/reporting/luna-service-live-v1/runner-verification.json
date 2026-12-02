@@ -1,0 +1,11 @@
+{
+  "tests_run": 25,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 30.48,
+  "live_requests": 0,
+  "network_blocked": true,
+  "cost_usd": 0,
+  "mock_real_upstream_evidence": "mock/summary.json",
+  "live_run_pending": true
+}

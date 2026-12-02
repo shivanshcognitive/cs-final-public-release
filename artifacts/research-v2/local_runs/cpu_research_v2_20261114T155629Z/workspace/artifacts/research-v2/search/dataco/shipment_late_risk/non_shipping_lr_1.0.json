@@ -1,0 +1,16 @@
+{
+  "candidate": {
+    "id": "non_shipping_lr_1.0",
+    "group": "non_shipping",
+    "kind": "logistic_regression",
+    "C": 1.0
+  },
+  "status": "success",
+  "macro_f1": 0.5041227850399201,
+  "balanced_accuracy": 0.5140608836196199,
+  "log_loss": 0.7065481691024255,
+  "dimension": 16,
+  "fit_seconds": 1.100939100026153,
+  "selection_partition": "inner_training_validation",
+  "test_evaluated": false
+}

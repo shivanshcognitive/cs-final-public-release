@@ -1,6 +1,6 @@
 ## Admin chat and runtime policy update - 2 December 2026
 
-Admin-only **Ask ChainShield** has isolated synthetic-demo selections/history and separate model/key controls. Existing investigations retain their context. Application request-count and USD testing caps have been removed for authorized AI users. Provider limits, consent, role controls and bounded tool execution remain.
+Admin-only **Ask ChainShield** opens from a floating bottom-right chat bubble across existing workspaces, with isolated synthetic-demo selections/history and separate model/key controls. There is no chat sidebar item. Existing investigations retain their context. Application request-count and USD testing caps have been removed for authorized AI users. Provider limits, consent, role controls and bounded tool execution remain.
 
 See [admin setup, usage and isolation checks](docs/deployment/admin-chat-v1/README.md). Submitted Final v6 report files are preserved; this note supersedes their previous runtime testing-cap descriptions.
 

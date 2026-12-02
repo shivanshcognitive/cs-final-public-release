@@ -1,0 +1,15 @@
+{
+  "generated_utc": "2026-12-02T13:45:12.633116+00:00",
+  "feature_revision": "admin-chat-bubble-v1",
+  "presentation": "Admin-only native floating popover; no sidebar chat entry",
+  "packaged_regression_tests": 216,
+  "failures": 0,
+  "errors": 0,
+  "actual_admin_entry_and_demo_prediction": true,
+  "main_context_unchanged": true,
+  "backend_provider_model_files_changed": false,
+  "original_user_commit_preserved": "d52da0d",
+  "git_mutations_performed": false,
+  "live_provider_calls": 0,
+  "hosted_browser_css_acceptance": false
+}

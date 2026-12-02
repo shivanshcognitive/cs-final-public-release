@@ -53,8 +53,8 @@
       "origin": "verified reviewer package"
     },
     "README.md": {
-      "bytes": 15235,
-      "sha256": "2a9a126d1540001dc1f94c0d1d7a96dc406c939383d392fcbb0efb2ff5771d56",
+      "bytes": 15342,
+      "sha256": "89052999111418c76adf345b7f96502ef1a2c6162d3f69a8d4a2a3ae64c237a4",
       "origin": "final-public handover and verification documentation"
     },
     "THIRD_PARTY_NOTICES.md": {
@@ -2083,8 +2083,8 @@
       "origin": "verified reviewer package"
     },
     "src/chainshield/dashboard/value_release/app.py": {
-      "bytes": 50246,
-      "sha256": "80a0494d3762893c48880d91ca255dce300793adab7793e671be850a3f717702",
+      "bytes": 50194,
+      "sha256": "a79ce8509a4a44a4eaea094c1a3678ec026df1f82b67124fa288f5a183432ec9",
       "origin": "verified reviewer package"
     },
     "src/chainshield/dashboard/value_release/catalog.py": {
@@ -2746,8 +2746,8 @@
       "sha256": "ad92cf3b153849a4ac26388ba177cc512c205210efe3acf6e2d444c2ac79d03b"
     },
     "src/chainshield/chat/page.py": {
-      "bytes": 9076,
-      "sha256": "e3bf6c799280437105ba07dd6ff71702c57d1d3329dc7f48cd5bc90e1f7c516e"
+      "bytes": 11356,
+      "sha256": "eeb3bdf448cdea0e2729f6bea933f3ea7f3d5b17dfa7d3dc99af7f60534ae797"
     },
     "tests/test_value_release_chat_routes.py": {
       "bytes": 8109,
@@ -2758,12 +2758,12 @@
       "sha256": "a0dd067e1b49147ac4705c73d6f4176311c8c936d871b39de4d702120deceb51"
     },
     "tests/test_value_release_chat_isolation.py": {
-      "bytes": 8103,
-      "sha256": "d2a5194f1bf43e6ae9d3eefbc338cd9db6c75280c37d4b9eac58ad80571045e2"
+      "bytes": 9136,
+      "sha256": "74770ad136605e2863b1318ada65b17028c929a8d91730c47f7693c8c0c5f622"
     },
     "docs/deployment/admin-chat-v1/README.md": {
-      "bytes": 5270,
-      "sha256": "f06f33ade3df853311d96e5d026abf5cf98912078bceeea10fd70d1a71fe0993"
+      "bytes": 5333,
+      "sha256": "9551d8b534779d7a89e25a006dd376a706d9f039e652c351503d31f1ee93d7e6"
     },
     "docs/verification/admin-chat-v1/real-service-probe.json": {
       "bytes": 2230,
@@ -2796,8 +2796,24 @@
     "docs/verification/admin-chat-v1/runtime-probe.json": {
       "bytes": 13859,
       "sha256": "19fdaae3456311e1621a7c5193d866805331dc87bdb6e5f60769d006367ba30a"
+    },
+    "docs/verification/admin-chat-bubble-v1/focused-tests.json": {
+      "bytes": 153,
+      "sha256": "7c2f0c4a6ee1681d273bd97490fe869a4ea6348da8f7ed6a29f3dd9039b2faa5"
+    },
+    "docs/verification/admin-chat-bubble-v1/entrypoint-verification.json": {
+      "bytes": 772,
+      "sha256": "25977c75ab7b1a07e981ee8b8d478bfa4bdf5038817e2751f8eb01be2c8818a4"
+    },
+    "docs/verification/admin-chat-bubble-v1/integration-summary.json": {
+      "bytes": 552,
+      "sha256": "849dbd6b8e3d7b36129222ea75a2a2ef003fca4d96a3b8cd7289c8a97d741df9"
+    },
+    "docs/verification/admin-chat-bubble-v1/regression-tests.json": {
+      "bytes": 403,
+      "sha256": "7d3ef977368d1ea75d2f2df731f2378835de0c8e4861da6c6aa2997d3ac09b1f"
     }
   },
-  "updated_at_utc": "2026-12-02T11:48:49.992323+00:00",
-  "feature_revision": "admin-chat-v1"
+  "updated_at_utc": "2026-12-02T13:45:12.645000+00:00",
+  "feature_revision": "admin-chat-bubble-v1"
 }

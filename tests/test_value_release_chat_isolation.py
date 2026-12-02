@@ -76,28 +76,44 @@ class AdminChatUI(unittest.TestCase):
   from chainshield.dashboard.value_release import app
   from chainshield.dashboard.value_release.catalog import Catalog
   state,config=setup() if admin else setup('operations_supervisor_01','operations_supervisor')
-  patches=[patch.object(app.legacy,'trusted_config',return_value=config),patch.object(app.legacy,'login_gate',lambda:None),patch.object(app,'watch',lambda:None),patch.object(app,'resources',return_value=(FakeRuntime(),Catalog(ROOT)))]
+  runtime=FakeRuntime();runtime.root=ROOT
+  patches=[patch.object(app.legacy,'trusted_config',return_value=config),patch.object(app.legacy,'login_gate',lambda:None),patch.object(app,'watch',lambda:None),patch.object(app,'resources',return_value=(runtime,Catalog(ROOT)))]
   for p in patches:p.start();self.addCleanup(p.stop)
   at=AppTest.from_file(str(ROOT/'app_value_release.py'),default_timeout=60);at.session_state[AUTH]=state[AUTH];return at.run()
  def clean(self,at):self.assertEqual([str(x.message) for x in at.exception],[]);self.assertEqual([x.value for x in at.error],[])
- def test_nonadmin_menu_omits_chat(self):
+ def test_nonadmin_has_no_chat_menu_or_bubble(self):
   at=self.create(False);self.clean(at);self.assertNotIn('Ask ChainShield',at.sidebar.radio(key='_reviewer_page').options)
- def test_admin_menu_chat_context_and_switching(self):
-  at=self.create();self.clean(at);self.assertIn('Ask ChainShield',at.sidebar.radio(key='_reviewer_page').options)
-  main=deepcopy(at.session_state['_reviewer_case']);at.sidebar.radio(key='_reviewer_page').set_value('Ask ChainShield').run();self.clean(at)
+  self.assertEqual(len(at.chat_input),0)
+ def test_admin_bubble_context_and_switching(self):
+  at=self.create();self.clean(at);self.assertNotIn('Ask ChainShield',at.sidebar.radio(key='_reviewer_page').options)
+  self.assertEqual(len(at.chat_input),1);self.assertGreaterEqual(len(at.get('popover')),1)
+  main=deepcopy(at.session_state['_reviewer_case'])
   at.chat_input(key='_admin_chat_input').set_value('add order 1006 and SIG-01').run();self.clean(at)
   self.assertEqual(at.session_state[page.STATE]['selection'],['CS-DEMO-1006']);self.assertEqual(at.session_state['_reviewer_case'],main)
   at.sidebar.radio(key='_reviewer_page').set_value('Investigation room').run();self.clean(at)
   self.assertEqual(at.session_state[page.STATE]['selection'],['CS-DEMO-1006'])
-  at.sidebar.radio(key='_reviewer_page').set_value('Ask ChainShield').run();self.clean(at)
+  at.sidebar.radio(key='_reviewer_page').set_value('Operations overview').run();self.clean(at)
   next(x for x in at.button if x.label=='Clear chat history and selections').click().run();self.clean(at)
   self.assertEqual(at.session_state[page.STATE]['selection'],[]);self.assertEqual(at.session_state['_reviewer_case'],main)
  def test_configure_chat_key_does_not_configure_investigation(self):
-  at=self.create();at.sidebar.radio(key='_reviewer_page').set_value('Ask ChainShield').run();self.clean(at)
+  at=self.create();self.clean(at)
   at.text_input(key='_admin_chat_model').set_value('test/another-model');at.text_input(key='_admin_chat_key_entry').set_value('private-chat-unit-key')
   next(x for x in at.button if x.label=='Use this model and key for chat only').click().run();self.clean(at)
   self.assertEqual(at.session_state[page.PROVIDER].model,'test/another-model');self.assertEqual(at.session_state[page.PROVIDER].calls,0)
   self.assertNotIn('_reviewer_provider',at.session_state);self.assertEqual(at.text_input(key='_admin_chat_key_entry').value,'')
   p=at.session_state[page.PROVIDER];next(x for x in at.sidebar.button if x.label=='Sign out').click().run()
   self.assertTrue(p.closed);self.assertNotIn(page.PROVIDER,at.session_state)
+ def test_admin_bubble_on_every_existing_workspace(self):
+  from chainshield.dashboard.value_release.app import PAGES
+  at=self.create();self.clean(at)
+  for name in PAGES:
+   at.sidebar.radio(key='_reviewer_page').set_value(name).run();self.clean(at)
+   self.assertEqual(len(at.chat_input),1);self.assertNotIn('Ask ChainShield',at.sidebar.radio(key='_reviewer_page').options)
+ def test_opening_or_switching_does_not_call_chat_provider(self):
+  at=self.create();self.clean(at)
+  at.text_input(key='_admin_chat_key_entry').set_value('private-chat-unit-key')
+  next(x for x in at.button if x.label=='Use this model and key for chat only').click().run();self.clean(at)
+  provider=at.session_state[page.PROVIDER]
+  at.sidebar.radio(key='_reviewer_page').set_value('Knowledge library').run();self.clean(at)
+  self.assertIs(at.session_state[page.PROVIDER],provider);self.assertEqual(provider.calls,0)
 if __name__=='__main__':unittest.main()

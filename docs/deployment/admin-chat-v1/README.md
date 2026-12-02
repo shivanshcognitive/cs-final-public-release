@@ -1,13 +1,13 @@
 # Ask ChainShield - admin chat addition (2 December 2026)
 
 ## Scope and isolation
-A new dedicated sidebar workspace **Ask ChainShield** appears only for account `app_admin_01` configured with role `app_admin`. Both account ID and role are checked before chat processing. Other users retain their existing workspaces and permissions. If the app has only the supervisor account configured, add the admin account privately before expecting this menu.
+A floating bottom-right chat bubble **Ask ChainShield** appears only for account `app_admin_01` configured with role `app_admin`. Both account ID and role are checked before chat processing. Other users retain their existing workspaces and permissions. There is no chat sidebar item. If only the supervisor account is configured, add the admin account privately before expecting this bubble.
 
 The page uses the older **24 synthetic demo orders** and synthetic demo messages, not the full historical catalog or CASE-02/31/40. Their order IDs are CS-DEMO-1001 through CS-DEMO-1024, displayed using short IDs where appropriate. These are demonstration records, not additional observed DataCo shipments or evidence of shipment-disaster exposure.
 
 Chat selections, conversation history, follow-up memory, model/key and usage counters use separate `_admin_chat_*` session keys. Switching pages retains both contexts. Clearing chat does not reset the main investigation. The chat calls the key-free frozen service layer; synthetic orders use the two-feature shipping-profile model. Historical source-bound XGBoost remains unchanged in the main application. Scenario planning and main reports remain separate from chat.
 
-The contributor files in reference-files/contributor were reviewed and left unchanged. brain.py, agent.py and llm.py were adapted; the old floating widget/Version 3 entry was replaced by the dedicated page. Adaptations add account/role enforcement, isolated lifecycle, current limits policy and integration tests. No extra dependency or model training was required.
+The contributor files in reference-files/contributor were reviewed and left unchanged. brain.py, agent.py and llm.py were adapted; the old Version 3 entry was replaced by a guarded native floating popover. Adaptations add account/role enforcement, isolated lifecycle, current limits policy and integration tests. No extra dependency or model training was required.
 
 ## Provider and runtime policy update
 The application no longer imposes a per-session request-count limit, maximum key spending cap, minimum remaining-dollar threshold, per-request cost ceiling or provider max_price ceiling. This applies to authorized existing investigation/guidance users as well as admin chat. Usage remains visible. Provider account credit/rate limits, request timeouts, payload sizes, per-interaction tool-step limits, role permissions, consent and validation still apply. There are no automatic retries.
@@ -27,7 +27,7 @@ Enter account `app_admin_01`, role `app_admin`, a private password and its confi
 
 ## Review steps
 1. Sign in as operations_supervisor_01: Ask ChainShield must not appear; existing CASE-02 flow remains available.
-2. Sign out and sign in as app_admin_01. Open Ask ChainShield. Confirm the synthetic-demo warning and independent selections.
+2. Sign out and sign in as app_admin_01. Click the bottom-right chat bubble to open Ask ChainShield. Confirm the synthetic-demo warning and independent selections.
 3. Without AI enabled, send `Analyze all orders`, then `Why is order 1006 risky?`. Inspect real saved-model results and explanation.
 4. Send `Add order 1006 and SIG-01 to my case`, then `Investigate my case`. Inspect chat case, model findings, guidance and tool/workflow trace.
 5. Switch to Investigation room: its selected historical orders/messages must remain unchanged. Switch back: chat selections/history must remain.

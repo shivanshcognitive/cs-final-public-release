@@ -486,17 +486,17 @@ def main(root):
   st.markdown('<style>'+(Path(__file__).parents[1]/'v4/theme.css').read_text(encoding='utf-8')+'</style>',unsafe_allow_html=True)
   runtime,catalog=resources(str(root),(root/'data/reviewer/manifest.json').stat().st_mtime_ns)
   st.sidebar.title('ChainShield');st.sidebar.caption('Operations & investigation');st.sidebar.write(identity.account+' ? '+identity.role.replace('_',' '));st.sidebar.button('Sign out',on_click=signout)
-  pages=PAGES+('Ask ChainShield',) if identity.account=='app_admin_01' and identity.role=='app_admin' else PAGES
+  pages=PAGES
   if st.session_state.get('_reviewer_page') not in pages:st.session_state['_reviewer_page']=pages[0]
   page=st.sidebar.radio('Workspace',pages,key='_reviewer_page');st.sidebar.divider();st.sidebar.write('Current investigation');st.sidebar.caption(str(len(case()['orders']))+' orders ? '+str(len(case()['incidents']))+' messages ? '+case()['stage']);st.sidebar.caption('Session memory only. Download reports and the archive before leaving.')
   if st.sidebar.button('Start a new investigation',disabled=not allowed('analyze')):
    permission('analyze');store(fresh());st.session_state.pop('_reviewer_objective',None);st.rerun()
   from .evidence import render as render_evidence
   import sys
-  if page=='Ask ChainShield':
-   from chainshield.chat.page import render
-   render(runtime,root,legacy.trusted_config())
-  else:dispatch(page,runtime,catalog,render_evidence,sys)
+  dispatch(page,runtime,catalog,render_evidence,sys)
+  if identity.account=='app_admin_01' and identity.role=='app_admin':
+   from chainshield.chat.page import render_bubble
+   render_bubble(runtime,root,legacy.trusted_config)
   st.session_state[COUNT]=max(st.session_state.get(COUNT,0),ledger['attempts'])
  except ServiceFault as error:st.error(error.code+': '+error.message)
  except FileNotFoundError:st.error('Required reviewer assets are missing. Complete the catalog build and deployment checks before running this candidate.')

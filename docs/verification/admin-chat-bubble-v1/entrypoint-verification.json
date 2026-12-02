@@ -1,0 +1,19 @@
+{
+  "verified_utc": "2026-12-02T13:43:20.362116+00:00",
+  "manifest_sha256": "37f0fd57974504b6acb0867df034837202e8b82fd1c6d37dd1290c8f13cb352b",
+  "actual_integrity_bound_entry": true,
+  "real_admin_login_form": true,
+  "no_chat_sidebar_entry": true,
+  "native_popover_present": true,
+  "actual_demo_model_prediction": true,
+  "main_context_unchanged": true,
+  "chat_survives_page_switch": true,
+  "chat_key_configuration_without_network_request": true,
+  "logout_closes_chat_provider": true,
+  "external_network_blocked": true,
+  "development_assets_blocked": true,
+  "live_provider_calls": 0,
+  "seconds": 4.46136779995868,
+  "hosted_browser_css_acceptance": false,
+  "accounts": "Synthetic test account in AppTest memory only; no owner secrets read"
+}

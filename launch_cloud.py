@@ -3,7 +3,7 @@ from pathlib import Path
 import sys,json,hashlib
 import streamlit as st
 ROOT=Path(__file__).resolve().parent
-EXPECTED_MANIFEST='95b774cb956ea3bbae97626a9781de07c061ecc669d8aadc489e011d3b1f1858'
+EXPECTED_MANIFEST='2d386e33036b4742168033c93639306aa27ab5547807fe98d83d158d22aedf10'
 @st.cache_resource(show_spinner=False)
 def verified(signatures):
  from importlib.util import spec_from_file_location,module_from_spec

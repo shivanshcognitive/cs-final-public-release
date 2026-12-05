@@ -93,10 +93,11 @@ class AdminChatUI(unittest.TestCase):
   at.sidebar.radio(key='_reviewer_page').set_value('Investigation room').run();self.clean(at)
   self.assertEqual(at.session_state[page.STATE]['selection'],['CS-DEMO-1006'])
   at.sidebar.radio(key='_reviewer_page').set_value('Operations overview').run();self.clean(at)
-  next(x for x in at.button if x.label=='Clear chat history and selections').click().run();self.clean(at)
+  next(x for x in at.button if x.label=='New chat').click().run();self.clean(at)
   self.assertEqual(at.session_state[page.STATE]['selection'],[]);self.assertEqual(at.session_state['_reviewer_case'],main)
  def test_configure_chat_key_does_not_configure_investigation(self):
   at=self.create();self.clean(at)
+  at.button(key='_admin_chat_show_settings').click().run();self.clean(at)
   at.text_input(key='_admin_chat_model').set_value('test/another-model');at.text_input(key='_admin_chat_key_entry').set_value('private-chat-unit-key')
   next(x for x in at.button if x.label=='Use this model and key for chat only').click().run();self.clean(at)
   self.assertEqual(at.session_state[page.PROVIDER].model,'test/another-model');self.assertEqual(at.session_state[page.PROVIDER].calls,0)
@@ -111,6 +112,7 @@ class AdminChatUI(unittest.TestCase):
    self.assertEqual(len(at.chat_input),1);self.assertNotIn('Ask ChainShield',at.sidebar.radio(key='_reviewer_page').options)
  def test_opening_or_switching_does_not_call_chat_provider(self):
   at=self.create();self.clean(at)
+  at.button(key='_admin_chat_show_settings').click().run();self.clean(at)
   at.text_input(key='_admin_chat_key_entry').set_value('private-chat-unit-key')
   next(x for x in at.button if x.label=='Use this model and key for chat only').click().run();self.clean(at)
   provider=at.session_state[page.PROVIDER]

@@ -1,0 +1,101 @@
+{
+  "change_id": "chat-ui-v2",
+  "created_utc": "2026-12-05T20:42:34.528509+00:00",
+  "scope": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12
+  ],
+  "status": "verified_local_not_deployed",
+  "before_sha256": {
+    "src/chainshield/chat/page.py": "eeb3bdf448cdea0e2729f6bea933f3ea7f3d5b17dfa7d3dc99af7f60534ae797",
+    "src/chainshield/chat/brain.py": "23471e44d3c0e63e8260f3251b0f44f3b40b149449afce6da506644f5ce03225",
+    "src/chainshield/chat/agent.py": "df55390dbd388a78b05a8e27b8ff4b6262d7122a3a22898e5b5eb0eb2a3127cd",
+    "src/chainshield/chat/llm.py": "ad92cf3b153849a4ac26388ba177cc512c205210efe3acf6e2d444c2ac79d03b",
+    "deployment/final-public-release/runtime-manifest.json": "0846e6e80c0cd3caa23746f8dd8747fe4c75e3215085d351984a93423964f3f0",
+    "deployment/final-public-release/launch_cloud.py": "33578714359068fa576f9273ed90c9aebe75b211c2a9e32d3b36174f129efd0f",
+    "src/chainshield/dashboard/value_release/app.py": "03343bd42b184546689a51a705fae7a4c4afe43ec4c4a05920ea70b8bf4abac5"
+  },
+  "backend_modules_unchanged": true,
+  "live_provider_calls": 0,
+  "git_actions": 0,
+  "deployed": false,
+  "verified_utc": "2026-12-05T21:19:28.635699+00:00",
+  "tests": {
+    "verified_utc": "2026-12-05T20:51:33.078590+00:00",
+    "modules": [
+      "test_dashboard_auth",
+      "test_value_release_chat_agent",
+      "test_value_release_chat_routes",
+      "test_value_release_chat_isolation",
+      "test_value_release_chat_presentation",
+      "test_value_release_interface"
+    ],
+    "tests_run": 95,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "external_network_blocked": true,
+    "external_network_attempts": 0,
+    "live_provider_calls": 0,
+    "seconds": 60.533,
+    "test_log": "...............................................................................................\n----------------------------------------------------------------------\nRan 95 tests in 59.444s\n\nOK\n"
+  },
+  "browser": {
+    "passed": true,
+    "checks_passed": 24,
+    "checks": [
+      "desktop circular launcher",
+      "desktop popup in viewport",
+      "desktop header unobstructed",
+      "desktop input outside transcript",
+      "desktop footer visible",
+      "desktop transcript fits width",
+      "desktop single transcript scroll",
+      "message HTML escaped",
+      "three evidence sections",
+      "unsafe source links omitted",
+      "new chat available in settings",
+      "mobile popup in viewport",
+      "mobile header unobstructed",
+      "mobile input outside transcript",
+      "mobile footer visible",
+      "mobile transcript fits width",
+      "mobile single transcript scroll",
+      "small-mobile popup in viewport",
+      "small-mobile header unobstructed",
+      "small-mobile input outside transcript",
+      "small-mobile footer visible",
+      "small-mobile transcript fits width",
+      "small-mobile single transcript scroll",
+      "new chat clears conversation"
+    ],
+    "viewports": [
+      "desktop",
+      "mobile",
+      "small-mobile"
+    ],
+    "fixture": "Isolated synthetic local browser fixture; no new model evaluation"
+  },
+  "after_sha256": {
+    "src/chainshield/chat/page.py": "1d1b35fbf3dce65a507e0301d043644c6aad0eae65bd7bfab3f17e37ccfd7d46",
+    "src/chainshield/chat/presentation.py": "7ed3b5dd966d62d6be6c4b398430355cfbc3ed8df16a2ef0cb608a5cca35150f",
+    "tests/test_value_release_chat_isolation.py": "b63efdae8a0f45af7b1e534d65ec5a88da0c366dc184c3fa1d473881086237e7",
+    "tests/test_value_release_chat_presentation.py": "0c0eeb4ad4c5e92888a6e0650debeb743728c256c3611f8714d33e27ee1c1a97"
+  },
+  "deferred": [
+    "AI-mode policy",
+    "Order-list routing",
+    "Main-case chips",
+    "Progress feedback",
+    "Full-dataset chat expansion"
+  ],
+  "release_files_expected": 577
+}

@@ -2746,8 +2746,8 @@
       "sha256": "ad92cf3b153849a4ac26388ba177cc512c205210efe3acf6e2d444c2ac79d03b"
     },
     "src/chainshield/chat/page.py": {
-      "bytes": 11356,
-      "sha256": "eeb3bdf448cdea0e2729f6bea933f3ea7f3d5b17dfa7d3dc99af7f60534ae797"
+      "bytes": 10000,
+      "sha256": "1d1b35fbf3dce65a507e0301d043644c6aad0eae65bd7bfab3f17e37ccfd7d46"
     },
     "tests/test_value_release_chat_routes.py": {
       "bytes": 8109,
@@ -2758,8 +2758,8 @@
       "sha256": "a0dd067e1b49147ac4705c73d6f4176311c8c936d871b39de4d702120deceb51"
     },
     "tests/test_value_release_chat_isolation.py": {
-      "bytes": 9136,
-      "sha256": "74770ad136605e2863b1318ada65b17028c929a8d91730c47f7693c8c0c5f622"
+      "bytes": 9141,
+      "sha256": "b63efdae8a0f45af7b1e534d65ec5a88da0c366dc184c3fa1d473881086237e7"
     },
     "docs/deployment/admin-chat-v1/README.md": {
       "bytes": 5333,
@@ -2849,6 +2849,21 @@
       "bytes": 4306,
       "sha256": "502c4cba1fa9a61e69332caa3ce50b231c58858d1c56ee22c5c6a30fbcc873a4",
       "origin": "admin-toolbar-v1 verification"
+    },
+    "src/chainshield/chat/presentation.py": {
+      "origin": "chat-ui-v2 verified local update",
+      "bytes": 13207,
+      "sha256": "7ed3b5dd966d62d6be6c4b398430355cfbc3ed8df16a2ef0cb608a5cca35150f"
+    },
+    "tests/test_value_release_chat_presentation.py": {
+      "origin": "chat-ui-v2 verified local update",
+      "bytes": 5717,
+      "sha256": "0c0eeb4ad4c5e92888a6e0650debeb743728c256c3611f8714d33e27ee1c1a97"
+    },
+    "docs/verification/chat-ui-v2/verification.json": {
+      "origin": "chat-ui-v2 verified local update",
+      "bytes": 3892,
+      "sha256": "a8f2857f1ee2daaca64df177444e2661ae752505bbad7fd305ff530d0c9fd0d2"
     }
   },
   "updated_at_utc": "2026-12-02T15:06:44.815457+00:00",

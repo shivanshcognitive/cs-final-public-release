@@ -1,3 +1,7 @@
+## Current documentation - Final v7
+
+Chat-scoped contribution additions are included for Muthu and Gokul. The architect/lead and other descriptions remain unchanged. [Report and presentation](docs/submission/final-v7/README.md). V6 files are preserved.
+
 ## Admin chat and runtime policy update - 2 December 2026
 
 Admin-only **Ask ChainShield** opens from a floating bottom-right chat bubble across existing workspaces, with isolated synthetic-demo selections/history and separate model/key controls. There is no chat sidebar item. Existing investigations retain their context. Application request-count and USD testing caps have been removed for authorized AI users. Provider limits, consent, role controls and bounded tool execution remain.
@@ -14,10 +18,10 @@ Application: https://chainshield.streamlit.app/
 
 Login: **operations_supervisor_01**. Password: **owner sets and shares privately**.
 
-- [Publication, private accounts and deployment](docs/submission/final-v6/README_DEPLOYMENT.md)
-- [CASE-02 live journey and local tests](docs/submission/final-v6/README_TESTING.md)
-- [Report PDF](docs/submission/final-v6/ChainShield_Project_Report_Final_v6.pdf) | [Word](docs/submission/final-v6/ChainShield_Project_Report_Final_v6.docx) | [HTML](docs/submission/final-v6/ChainShield_Project_Report_Final_v6.html)
-- [Presentation](docs/submission/final-v6/ChainShield_Presentation_Final_v6.pptx)
+- [Publication, private accounts and deployment](docs/submission/final-v7/README_DEPLOYMENT.md)
+- [CASE-02 live journey and local tests](docs/submission/final-v7/README_TESTING.md)
+- [Report PDF](docs/submission/final-v7/ChainShield_Project_Report_Final_v7.pdf) | [Word](docs/submission/final-v7/ChainShield_Project_Report_Final_v7.docx) | [HTML](docs/submission/final-v7/ChainShield_Project_Report_Final_v7.html)
+- [Presentation](docs/submission/final-v7/ChainShield_Presentation_Final_v7.pptx)
 
 These are owner-supplied destinations. No push or remote endpoint verification was performed by document generation.
 
@@ -32,7 +36,7 @@ Deploy **launch_cloud.py**, branch **main**, Python **3.13**. This is a reduced 
 - [Local package verification](docs/verification/final-public-v1/packaging.json)
 - [Dataset sources and terms](docs/DATASETS.md)
 - [Submission document status](docs/submission/STATUS.md)
-- [Final report and presentation](docs/submission/final-v6/README.md)
+- [Final report and presentation](docs/submission/final-v7/README.md)
 - [Package contents and limits](docs/RELEASE_CONTENTS.md)
 - Four self-contained research HTML dossiers remain under `docs/research-v2/illustrated-research-reports/` and in the application's research library.
 

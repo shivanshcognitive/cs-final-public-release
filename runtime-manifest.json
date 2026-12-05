@@ -53,8 +53,8 @@
       "origin": "verified reviewer package"
     },
     "README.md": {
-      "bytes": 15342,
-      "sha256": "89052999111418c76adf345b7f96502ef1a2c6162d3f69a8d4a2a3ae64c237a4",
+      "bytes": 15600,
+      "sha256": "caafa6f6a00bf005706d4100cdaeeb2dadedbc62b9e9fc1cfb89a59935c59bbe",
       "origin": "final-public handover and verification documentation"
     },
     "THIRD_PARTY_NOTICES.md": {
@@ -1348,8 +1348,8 @@
       "origin": "current submission source"
     },
     "docs/submission/STATUS.md": {
-      "bytes": 717,
-      "sha256": "b03fcc56a8b4882049262c40677726c1e78c1a07698fbeeb6681b2b8e3de03f6",
+      "bytes": 700,
+      "sha256": "713be33b3bca1995ba169d80cf740f7b69e96db3caf2533ffc0e458bd24fd5cd",
       "origin": "generated public handover documentation"
     },
     "knowledge/models/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json": {
@@ -2083,8 +2083,8 @@
       "origin": "verified reviewer package"
     },
     "src/chainshield/dashboard/value_release/app.py": {
-      "bytes": 50194,
-      "sha256": "a79ce8509a4a44a4eaea094c1a3678ec026df1f82b67124fa288f5a183432ec9",
+      "bytes": 50485,
+      "sha256": "03343bd42b184546689a51a705fae7a4c4afe43ec4c4a05920ea70b8bf4abac5",
       "origin": "verified reviewer package"
     },
     "src/chainshield/dashboard/value_release/catalog.py": {
@@ -2812,8 +2812,46 @@
     "docs/verification/admin-chat-bubble-v1/regression-tests.json": {
       "bytes": 403,
       "sha256": "7d3ef977368d1ea75d2f2df731f2378835de0c8e4861da6c6aa2997d3ac09b1f"
+    },
+    "docs/submission/final-v7/ChainShield_Presentation_Final_v7.pptx": {
+      "bytes": 464281,
+      "sha256": "9cb36cc84d238896ec9aa9ba2ce261005e52c5519bfe5d43f0fa9fc980e21aa3"
+    },
+    "docs/submission/final-v7/ChainShield_Project_Report_Final_v7.docx": {
+      "bytes": 419178,
+      "sha256": "f8f6a7e46c052110fde88d04c0424c6911c0bf4e0c8b36971e523ed3530bcf22"
+    },
+    "docs/submission/final-v7/ChainShield_Project_Report_Final_v7.html": {
+      "bytes": 666851,
+      "sha256": "eea71c8ff19bb99ac459f3d95a13ae7f17fb9051b8e6281010c1e2a9dc063100"
+    },
+    "docs/submission/final-v7/ChainShield_Project_Report_Final_v7.pdf": {
+      "bytes": 401935,
+      "sha256": "a09bb4eb6959917179005ede22b89d8c3f841c11716ace04d61958dffe2321ce"
+    },
+    "docs/submission/final-v7/document-validation.json": {
+      "bytes": 2311,
+      "sha256": "d2ced84deb352f145dccad6109571d5bcaba2f00c5cbec0886e799bde66170a0"
+    },
+    "docs/submission/final-v7/README.md": {
+      "bytes": 832,
+      "sha256": "6e6b646142b38ac410af2d84325e4e656d46a87d7fcf2327e8c7dad6932716ba"
+    },
+    "docs/submission/final-v7/README_DEPLOYMENT.md": {
+      "bytes": 5428,
+      "sha256": "d028bbfc7f098c2dc5225edc0911fbfc53c81ad43625550e4c81fa6f47870adb"
+    },
+    "docs/submission/final-v7/README_TESTING.md": {
+      "bytes": 5824,
+      "sha256": "dded6e0f8799bac2322a4a9aaf7fa7c342dfdd2467ebd49f3f8cea1599cc6a1b"
+    },
+    "docs/verification/admin-toolbar-v1/verification.json": {
+      "bytes": 4306,
+      "sha256": "502c4cba1fa9a61e69332caa3ce50b231c58858d1c56ee22c5c6a30fbcc873a4",
+      "origin": "admin-toolbar-v1 verification"
     }
   },
-  "updated_at_utc": "2026-12-02T13:45:12.645000+00:00",
-  "feature_revision": "admin-chat-bubble-v1"
+  "updated_at_utc": "2026-12-02T15:06:44.815457+00:00",
+  "feature_revision": "admin-chat-bubble-v1",
+  "documentation_revision": "final-v7"
 }

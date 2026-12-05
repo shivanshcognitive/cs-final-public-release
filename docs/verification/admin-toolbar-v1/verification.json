@@ -1,0 +1,90 @@
+{
+  "change_id": "admin-toolbar-v1",
+  "updated_utc": "2026-12-05T18:23:26.490828+00:00",
+  "status": "verified_locally_with_known_legacy_test_failure",
+  "scope": "Hide Streamlit toolbar for app_admin_01 with app_admin role after authentication",
+  "selectors": [
+    "stAppToolbar",
+    "stToolbar",
+    "stMainMenu"
+  ],
+  "before_sha256": {
+    "src/chainshield/dashboard/value_release/app.py": "a79ce8509a4a44a4eaea094c1a3678ec026df1f82b67124fa288f5a183432ec9",
+    "deployment/final-public-release/src/chainshield/dashboard/value_release/app.py": "a79ce8509a4a44a4eaea094c1a3678ec026df1f82b67124fa288f5a183432ec9",
+    "deployment/final-public-release/runtime-manifest.json": "5c4c755fbfcc09541fa09b77fba13871af3de02d738d6f6f66a913d7c185caf5",
+    "deployment/final-public-release/launch_cloud.py": "ec95c7e590d0ab7c5548d09df4e1ed22bdd6892e8489786a5235c2a5f283e92e",
+    "docs/deployment/deferred-ui-changes.json": "0feaf94ac2349155b2737448002daf42ec65121f42ce991b8a80d403d708aaa2"
+  },
+  "source_app_sha256": "03343bd42b184546689a51a705fae7a4c4afe43ec4c4a05920ea70b8bf4abac5",
+  "sidebar_and_chat_selectors_unchanged": true,
+  "live_provider_calls": 0,
+  "git_actions": 0,
+  "deployed": false,
+  "regression": {
+    "modules": [
+      "test_dashboard_auth",
+      "test_dashboard_session",
+      "test_value_release_chat_isolation",
+      "test_value_release_interface"
+    ],
+    "tests_run": 65,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "passed": false
+  },
+  "controlled_ui_checks": {
+    "app_admin_01 / app_admin": {
+      "toolbar_hide_style": true,
+      "sidebar_available": true,
+      "chat_bubble": true,
+      "style_persists_across_workspace_switch": true,
+      "style_removed_on_logout": true
+    },
+    "operations_supervisor_01 / operations_supervisor": {
+      "toolbar_hide_style": false,
+      "sidebar_available": true,
+      "chat_bubble": false
+    },
+    "operations_supervisor_01 / app_admin": {
+      "toolbar_hide_style": false,
+      "sidebar_available": true,
+      "chat_bubble": false
+    },
+    "app_admin_01 / academic_reviewer": {
+      "toolbar_hide_style": false,
+      "sidebar_available": true,
+      "chat_bubble": false
+    }
+  },
+  "external_network_blocked": true,
+  "external_network_attempts": 0,
+  "seconds": 87.417,
+  "test_log": ".............................F...................................\n======================================================================\nFAIL: test_replacing_key_does_not_reset_allowance (test_dashboard_session.SessionTests.test_replacing_key_does_not_reset_allowance)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\DevTools\\Codex\\workspace\\project-2\\tests\\test_dashboard_session.py\", line 31, in test_replacing_key_does_not_reset_allowance\n    with self.assertRaises(ServiceFault):guidance(state,config(),ROOT,'q',Knowledge(),generate=True,confirmed=True,now=102)\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: ServiceFault not raised\n\n----------------------------------------------------------------------\nRan 65 tests in 86.931s\n\nFAILED (failures=1)\n",
+  "browser_pixel_verification": false,
+  "hosted_verification": false,
+  "known_preexisting_test_failure": {
+    "test": "test_dashboard_session.SessionTests.test_replacing_key_does_not_reset_allowance",
+    "reason": "Test expects a twelve-request cap removed by the previously approved application policy.",
+    "reproduced_using_unchanged_packaged_session_and_test": true,
+    "unchanged_files_match_original_manifest": true,
+    "session_source_sha256": "efd1cbcef42690b6daac61aab513cfb85dcd49432bda7de5918a4abf1c563778",
+    "toolbar_independent": true,
+    "unrelated_files_modified": false
+  },
+  "toolbar_ui_checks_passed": true,
+  "regression_passed": 64,
+  "regression_known_preexisting_failures": 1,
+  "ready_for_manual_publication": true,
+  "changes": [
+    "Exact admin account/role toolbar CSS after authentication",
+    "Source and packaged app kept identical",
+    "Packaged manifest and launcher binding refreshed",
+    "Deferred toolbar item marked implemented locally"
+  ],
+  "release_integrity": {
+    "files_verified": 574,
+    "full_hash_verification": true,
+    "application": "chainshield.dashboard.value_release.app"
+  }
+}

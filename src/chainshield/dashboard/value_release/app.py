@@ -479,6 +479,16 @@ def main(root):
  st.set_page_config(page_title='ChainShield | Value release',page_icon=':material/local_shipping:',layout='wide');root=Path(root).resolve()
  try:
   load_release_policy(root);legacy.login_gate();watch();identity=permission('read')
+  if identity.account == "app_admin_01" and identity.role == "app_admin":
+   st.markdown("""
+   <style>
+   [data-testid="stAppToolbar"],
+   [data-testid="stToolbar"],
+   [data-testid="stMainMenu"] {
+       display: none !important;
+   }
+   </style>
+   """, unsafe_allow_html=True)
   if '_reviewer_case' not in st.session_state:st.session_state['_reviewer_case']=fresh()
   for key,default in [('_reviewer_orders',{}),('_reviewer_incidents',{}),('_reviewer_ledger',{'attempts':0,'reported_cost_usd':0.})]:
    if key not in st.session_state:st.session_state[key]=default

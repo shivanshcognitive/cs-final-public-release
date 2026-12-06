@@ -1,179 +1,267 @@
+# ChainShield AI - Project Submission Help File
 
-# Final publication and reviewer access
+A guide for : application access, code structure, execution, dataset sources and a guided demonstration.
 
-Repository: https://github.com/shivanshcognitive/cs-final-public-release
+This file is self-contained. Internal development notes and earlier document versions are not required to follow this guide.
 
-Application: https://chainshield.streamlit.app/
+## 1. Submission and access details
 
-Login: **owner sets and shares privately**. Password: **owner sets and shares privately**.
+Project: ChainShield AI
+Purpose: Supply-chain risk and disaster-information investigation support.
 
-- [Publication, private accounts and deployment](Refer Shared Report and Presentation)
-- [CASE-02 live journey and local tests](Refer Shared Report and Presentation)
-- [Report PDF](Refer Shared Report and Presentation)
-- [Presentation](Refer Shared Report and Presentation)
----
+Hosted Streamlit application:
+https://chainshield.streamlit.app/
 
-# ChainShield AI - public runtime and academic handover
+Public source-code repository:
+https://github.com/shivanshcognitive/cs-final-public-release
 
-Deploy **launch_cloud.py**, branch **main**, Python **3.13**. This is a public distribution of the tested value-release application: full historical catalog, selected trained services, local retrieval, bounded agent investigations, scenarios, roles, reports and continuation remain available.
+Recommended login for the business review flow:
+    User ID: operations_supervisor_01
+    Password: Supplied privately to the Institute by the project owner.
 
-## Start here
+Administrator login, including the separate AskChainShield chat demonstration:
+    User ID: app_admin_01
+    Password: Supplied privately to the Institute by the project owner.
 
-- [Local package verification](docs/verification/final-public-v1/packaging.json)
-- [Dataset sources and terms](docs/DATASETS.md)
-- [Submission document status](docs/submission/STATUS.md)
-- [Final report and presentation](docs/submission/final-v7/README.md)
-- [Package contents and limits](docs/RELEASE_CONTENTS.md)
-- Four self-contained research HTML dossiers remain under `docs/research-v2/illustrated-research-reports/` and in the application's research library.
 
-## Current execution guide
+## 2. Final project report and presentation
 
-# ChainShield AI - Code flow and execution guide
+Final project report (PDF):
+    ChainShield_Project_Report_Institute_v10.docx.pdf
 
-Current handover guide for the authenticated value release. This guide supplements earlier README snapshots without changing them. It describes execution of saved models and indexes, not a fresh research training run.
+Final presentation (PowerPoint):
+    ChainShield_AI_Premium_Repository_Enhanced_v7.pptx
 
-## 1. Choose the correct project root
 
-- **Published runtime:** its root contains `launch_cloud.py`, `requirements.txt`, `runtime-manifest.json`, `src/`, `scripts/`, `data/`, `knowledge/` and selected `artifacts/`.
-- **Existing developer workspace:** `project-2` contains `app_value_release.py` and the established Windows `.venv-rag` environment; the independent runtime is `deployment/final-public-release/`.
-- Use the authenticated value release for review. Earlier `app.py`, `app_v2.py`, `app_v3.py` and `app_v4.py` are preserved historical interfaces.
+Repository document folder:
+https://github.com/shivanshcognitive/cs-final-public-release/tree/main/docs/submission-final/final
 
-## 2. Prerequisites and dependencies
 
-1. Clean installation: **CPython 3.13 with venv/pip, Linux x86_64** (also the Community Cloud/GitHub verification target).
-2. CPU execution: no NVIDIA GPU or CUDA setup is required for the selected runtime.
-3. Install the pinned `requirements.txt` for the published runtime. It includes a Linux CPU PyTorch wheel and is **not a native Windows installation file**.
-4. Main libraries: Streamlit/Plotly, pandas/NumPy, scikit-learn/joblib, XGBoost, PyTorch/Transformers, FAISS, LangChain core/LangGraph, httpx, python-docx and ReportLab. Exact pins are in the release requirements.
-5. Keep the distributed catalog, models, feature/preprocessing objects, calibration maps, MiniLM assets and FAISS/index files in their packaged paths. Runtime startup does not require retraining or fetching replacement assets.
-6. The runtime root must be writable for verified catalog expansion and local verification outputs. Investigations remain in session memory until downloaded.
-7. Configure at least one enabled business account with a valid password hash in private Streamlit Secrets. There are no default passwords.
-8. Internet is needed to install dependencies and for optional OpenRouter requests. Packaged prediction and retrieval can run locally without an OpenRouter key; synthesis cannot.
-9. Optional live generation requires a compatible model and OpenRouter key with provider credit; no application-imposed USD or request-count cap. The tested model ID is `openai/gpt-6-luna`; compatibility/availability is provider-dependent.
+## 3. What the application demonstrates
 
-## 3. Code flow
+- Predictive value: historical shipment late-delivery estimates, model comparisons, class confidence, review reasons and feature explanations.
+- Investigation value: dataset-specific message classification, retrieval of logistics guidance and an agent that selects and calls actual tools.
+- Operational usability: connected shipment/message selections, explicit association hypotheses, hypothetical response constraints, operator review,
+  readable reports and portable investigation history.
 
-1. `launch_cloud.py` verifies the manifest binding and packaged file hashes before importing the authenticated application.
-2. Login validates a configured account and role. Resource loading/catalog creation occurs through the application after authentication.
-3. The dashboard stores selected orders, incident messages, explicit association hypotheses and declared scenario constraints.
-4. Direct buttons call shared services: shipment, incident classification, knowledge retrieval and scenario evaluation.
-5. Optional LangGraph investigation sends the objective and bounded summaries to the session provider; the provider returns one named tool decision.
-6. The application checks schema/permissions, runs the actual service and returns evidence to the graph; the next step may be another tool, clarification or finish.
-7. Citations, numeric surfaces and limited protected-claim checks validate the draft. Tool findings survive a rejected/unfinished narrative.
-8. Operator review, HTML/PDF/Word reports and a separate archive preserve the investigation. Uploaded history is revalidated and continued as a fresh revision, not restored as current authorization.
-9. Admin chat and runtime policy update - 2 December 2026
+The main workspaces are Operations overview, Value evidence & guided cases, Shipment portfolio, Incident desk, Investigation room, Response planning,
+Knowledge library, and Reports & research. Earlier preview capabilities are retained separately.
 
-Admin-only **Ask ChainShield** opens from a floating bottom-right chat bubble across existing workspaces, with isolated synthetic-demo selections/history and separate model/key controls. There is no chat sidebar item. Existing investigations retain their context. Application request-count and USD testing caps have been removed for authorized AI users. Provider limits, consent, role controls and bounded tool execution remain.
+AskChainShield is a separate administrator-only chat demonstration. It maintains its own conversation, selections and model/key settings. Its 24 synthetic demo orders must not be confused with the main application's historical catalog.
 
----
+## 4. Code flow - from startup to a reviewed result
 
-## 4. Important modules and files
+1. launch_cloud.py checks the release manifest and packaged file hashes. If an asset is missing or has changed unexpectedly, startup stops with an integrity
+   error rather than downloading a replacement model or silently changing data.
+2. The login layer validates the configured account and assigns its permissions.
+3. The application loads the verified historical catalog and saved model/index assets. The user selects shipments and messages, or supplies supported inputs.
+4. Direct assessment buttons invoke shipment and incident services. The knowledge service retrieves source passages; the scenario service checks declared
+   hypothetical costs, prerequisites and budget constraints.
+5. Optionally, the Investigation room uses a session OpenRouter key and compatible model. A LangGraph workflow obtains one structured decision at a time, validates it, executes the selected permitted tool and returns the actual tool findings for the next decision. The agent can finish or ask for missing information.
+6. Draft validation checks structure, references, numeric surfaces and limited claim patterns. These checks do not prove complete semantic support. Completed
+   tool findings remain available if a final narrative is rejected or incomplete.
+7. An operator reviews findings and unresolved questions. The application exports HTML, PDF and Word reports, plus a separate JSON investigation archive.
+8. An uploaded archive is validated and inspected as historical information. Continuing creates a fresh revision that requires new assessments and review;
+   imported predictions and approvals do not become current authorization.
 
-| Path | Purpose |
-|---|---|
-| `launch_cloud.py` | Integrity-bound entry point for the independent runtime and Community Cloud. |
-| `app_value_release.py` | Authenticated entry point in the full development workspace. |
-| `src/chainshield/dashboard/value_release/app.py` | Business workspaces, guided cases, selections, session controls and investigation display. |
-| `src/chainshield/dashboard/value_release/catalog.py` | Verified historical catalog loading and order/message browsing. |
-| `src/chainshield/dashboard/value_release/workspace.py` | Investigation state, manual inputs, archives and fresh continuation. |
-| `src/chainshield/dashboard/value_release/reports.py` | Readable investigation export content and HTML/PDF/Word generation. |
-| `src/chainshield/services/value_release/runtime.py` | Source-bound full-feature shipment estimation and explicit incomplete-input fallback. |
-| `src/chainshield/services/models.py`, `incidents.py`, `scenarios.py` | Frozen model access, task routing and deterministic hypothetical constraints. |
-| `src/chainshield/agents/reviewer/engine.py` | LangGraph workflow, actual tool execution, evidence reuse and finding validation. |
-| `src/chainshield/agents/reviewer/provider.py` | Session OpenRouter adapter, native-function schema, budget/attempt limits and safe diagnostics. |
-| `src/chainshield/knowledge/reviewer/research.py`, `knowledge/embeddings.py` | Scoped hybrid retrieval and pinned local sentence embeddings. |
-| `src/chainshield/dashboard/release/auth.py`, `session.py` | Account hashes, roles, protected actions, expiry and logout. |
-| `scripts/create_account_hash.py` | Hidden-password helper that prints a TOML account block; it does not save credentials. |
-| `scripts/value_release/build_release.py` | Package verification, offline service probe, regression tests and authenticated entry checks. |
-| `runtime-manifest.json`, `requirements.txt`, `.github/workflows/verify-release.yml` | Asset inventory, pinned Linux dependencies and repeatable verification workflow. |
+## 5. Repository structure and important files
 
-## 5. Fresh Linux installation - published runtime
+Repository root:
+- README.md: repository overview and additional internal execution guidance.
+- launch_cloud.py: supported integrity-checked deployment entry point.
+- runtime-manifest.json: packaged asset inventory, sizes and hashes.
+- requirements.txt: pinned CPU runtime dependencies for Python 3.13 / Linux x86_64.
+- pyproject.toml: source-package metadata and research/development configuration.
+- THIRD_PARTY_NOTICES.md and LICENSES/: third-party attribution and licence records.
 
-Open a terminal at the published repository root. These commands create an isolated environment and install its dependencies; they do not train models.
+Application source under src/chainshield/:
+- dashboard/value_release/app.py: the integrated Streamlit workspaces and controls.
+- dashboard/value_release/catalog.py: historical catalog access.
+- dashboard/value_release/workspace.py: case state, inputs, archive validation and fresh investigation continuation.
+- dashboard/value_release/reports.py: readable HTML, PDF and Word exports.
+- dashboard/release/auth.py and session.py: account verification, role permissions and session controls shared by the integrated application.
+- services/value_release/runtime.py: source-bound, full-feature shipment estimator and the separate fallback for incomplete operator-supplied shipment inputs.
+- services/models.py and incidents.py: saved model access and incident task routing.
+- services/scenarios.py: deterministic hypothetical response-constraint checks.
+- agents/reviewer/engine.py: investigation workflow, tool execution and validation.
+- agents/reviewer/provider.py: session provider adapter and structured decisions.
+- knowledge/: ingestion, embeddings, dense/lexical retrieval and evidence handling.
+- chat/: the separate administrator chat interface and adapters to existing services.
+- data/, ml/, nlp/ and research/: dataset preparation, modelling and evaluation code.
 
-```bash
-python3.13 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python -B scripts/value_release/build_release.py --verify --root .
-.venv/bin/python -B scripts/create_account_hash.py
-```
+Supporting folders:
+- configs/: dataset, model, knowledge, scenario and runtime configuration.
+- data/reviewer/: compressed historical catalog and its manifest.
+- data/value-release/: guided investigation cases.
+- data/manifests/: original dataset acquisition and provenance records.
+- artifacts/: selected model files, calibrations, retrieval indexes and evaluation evidence. Some files with historical-looking paths are active runtime dependencies.
+- knowledge/models/: pinned local MiniLM embedding assets.
+- scripts/: acquisition, preparation, training, reporting and verification utilities.
+- tests/: automated checks for services, interfaces, agents, reports and continuity.
+- docs/: dataset notes, research evidence, final documents and verification records.
+- .streamlit/config.toml: interface settings; private secrets are configured separately.
+- .github/workflows/verify-release.yml: the Linux release-verification workflow.
 
-The account helper asks for a fixed business ID, role, password and confirmation. For a full review flow use `operations_supervisor_01` with role `operations_supervisor`. `academic_reviewer_01` is read/retrieval-only and cannot run the full investigation.
+Important executable helpers:
+- scripts/create_account_hash.py: prompts for a password privately and prints an
+  account configuration block. It does not save the password or account file.
+- scripts/value_release/build_release.py: verifies packaged assets and provides
+  offline service probes, regression checks and entry-point checks.
 
-Privately create `.streamlit/secrets.toml` in this runtime root and paste the helper's output. The structure below is illustrative; its placeholder is intentionally invalid:
+Keep the distributed structure intact. Do not remove model/index files or rename
+manifest-bound files just because their folder names refer to earlier experiments.
 
-```toml
-[accounts.operations_supervisor_01]
-password_hash = "PASTE_HASH_FROM_THE_HELPER"
-role = "operations_supervisor"
-enabled = true
-```
+## 6. Prerequisites and dependencies
 
-Start the application:
+Hosted use:
+- A modern web browser and an enabled application account.
+- A personal OpenRouter key with sufficient provider credit only for optional live agent generation. Direct saved-model assessments, guidance retrieval, scenario checks and report/continuation flows do not require that key.
 
-```bash
-.venv/bin/python -m streamlit run launch_cloud.py --server.address 127.0.0.1 --server.port 8501
-```
+Clean local installation:
+- CPython 3.13, pip and venv on Linux x86_64; Git to obtain the source repository.
+- CPU execution is supported; a GPU is not required for the selected runtime.
+- Internet access for installation and optional OpenRouter calls.
+- Write access to the project folder for catalog expansion and verification outputs.
+- The distributed catalog, models, calibrations, features and retrieval assets.
 
-Open `http://127.0.0.1:8501`. Keep the terminal running; press **Ctrl+C** there to stop. Restart after account configuration changes.
+The pinned requirements include Streamlit, Plotly, pandas, NumPy, scikit-learn, XGBoost, PyTorch, Transformers, sentence-transformers, FAISS, LangChain core,
+LangGraph, httpx, python-docx and ReportLab. requirements.txt supplies the exact versions, including a Linux CPU PyTorch wheel. It is not a native Windows
+installation file. Installing only pyproject.toml does not install the runtime.
 
-## 6. Existing Windows developer environment
+Startup uses saved models and indexes; it does not retrain them. Research reruns need the original datasets and an appropriate training environment. Some historical research utilities reference development inputs outside this reduced runtime; they are not prerequisites for the supported application startup below.
 
-These commands reuse the established `.venv-rag`; they do not install the Linux dependency file on Windows. Configure private account hashes in the release folder's `.streamlit/secrets.toml` before login.
+## 7. Run the published code locally - clean Linux setup
 
-```powershell
-Set-Location "C:\DevTools\Codex\workspace\project-2\deployment\final-public-release"
-& "..\..\.venv-rag\Scripts\python.exe" -B scripts/create_account_hash.py
-& "..\..\.venv-rag\Scripts\python.exe" -B scripts/value_release/build_release.py --verify --root .
-& "..\..\.venv-rag\Scripts\python.exe" -m streamlit run launch_cloud.py --server.address 127.0.0.1 --server.port 8501
-```
+Run the following commands in a terminal:
 
-`Set-Location` changes the working folder; `&` runs the quoted Python executable; `-B` avoids Python bytecode files. Open the local URL and use Ctrl+C to stop.
+    git clone https://github.com/shivanshcognitive/cs-final-public-release.git
+    cd cs-final-public-release
+    python3.13 -m venv .venv
+    .venv/bin/python -m pip install -r requirements.txt
+    .venv/bin/python -B scripts/value_release/build_release.py --verify --root .
+    .venv/bin/python -B scripts/create_account_hash.py
 
-Alternatively, from the full `project-2` root with its private account setup:
+For a full business review account, enter operations_supervisor_01 as the account
+ID and operations_supervisor as the role. Choose your own password. The helper
+prints a TOML block containing its password hash.
 
-```powershell
-.\.venv-rag\Scripts\python.exe -m streamlit run app_value_release.py --server.address 127.0.0.1 --server.port 8501
-```
+Create .streamlit/secrets.toml privately and paste that generated block into it.
+For an administrator account, run the helper again using app_admin_01 and app_admin.
+Do not commit secrets.toml or replace the generated hash with a plain password.
 
-A fresh Windows clone without the established environment should use the documented Linux target, for example within an existing suitable WSL environment, rather than installing the Linux wheel list natively.
+Then start the application:
 
-## 7. Streamlit Application execution
+    .venv/bin/python -B -m streamlit run launch_cloud.py
 
-Publish the verified runtime as repository root, preserving `.gitattributes`. Run its Linux verification workflow. In Streamlit Community Cloud select branch `main`, entry `launch_cloud.py` and Python 3.13. Configure the private `[accounts]` blocks in the application's Secrets settings, not GitHub files. Community Cloud manages its own server address/port. No separate mutable remote database is required by this session/download design.
+Open http://localhost:8501 and log in using the local account you configured.
+Leave the terminal running. Press Ctrl+C in that terminal to stop the application.
 
-For live synthesis, enter the OpenRouter model ID and private key in **Investigation room > Investigation model and private session key**. Click **Use this model and key in my session**, approve the bounded public/synthetic investigation, then click **Start agent investigation** once. Merely configuring a key makes no inference request.
+For an existing Windows development environment only, the established project-2
+virtual environment can be reused from deployment/final-public-release/:
 
-## 8. Review workflow
+    ..\..\.venv-rag\Scripts\python.exe -B -m streamlit run launch_cloud.py
 
-1. Sign in with a role that permits the requested actions.
-2. Open **Value evidence & guided cases > Guided investigations**, choose a case and start it.
-3. Confirm order/message selections and keep the prefilled objective for the standard flow.
-4. Run direct assessments without generation, or configure the session model/key and start the agent once.
-5. Inspect the latest numbered run, actual tools, citations, uncertainties and scenario alternatives.
-6. Record operator review; prepare and download HTML/PDF/Word reports and the archive before leaving.
-7. Test upload/continuation only with public or synthetic records. Prior findings and approvals do not become current evidence.
+This Windows command assumes that .venv-rag already exists and is configured;
+it is not a clean Windows installation procedure. A new Windows reviewer should
+use the hosted application or the documented Linux setup in a suitable environment.
 
-Each investigation has bounded tool decisions, but there is no application session request-count or USD cap. Usage is tracked and provider limits still apply; no automatic retries.
+## 8. Streamlit Community Cloud deployment
 
-## 9. Offline verification - published runtime root
+1. Use the repository root as the deployment root.
+2. Select branch main, entry point launch_cloud.py and Python 3.13.
+3. Configure generated account blocks in the application's private Secrets settings.
+4. Keep runtime-manifest.json, its bound files and launch_cloud.py consistent.
+5. After deployment, open the application URL and test with an enabled account.
 
-```bash
-.venv/bin/python -B scripts/value_release/build_release.py --verify --root .
-.venv/bin/python -B scripts/value_release/build_release.py --probe --root .
-.venv/bin/python -B scripts/value_release/build_release.py --tests --root .
-.venv/bin/python -B scripts/value_release/build_release.py --entry-checks --root .
-```
+No separate external relational database is required for this packaged runtime.
+Investigation state is session-based; download work before signing out or restarting.
 
-`--verify` checks the release; the other checks may write local `.release-checks/` evidence and expand the catalog. Service/provider tests use offline mocks rather than paid inference. Use the Windows Python path above for the existing Windows environment. Documentation preparation did not execute installation, account setup or live requests.
+## 9. Guided demonstration - CASE-02
 
-## 10. Interpreting results and troubleshooting
+1. Log in to the hosted application as app_admin_01.
+2. Open Value evidence & guided cases, choose CASE-02 in the guided investigation controls and load/start that case. Confirm its selected shipment and messages.
+3. Open Investigation room. Click Assess investigation shipments now and then Classify investigation messages now. Wait for each assessment to complete.
+4. Inspect the shipment risk estimate, review state, feature explanations and message classifications. Low confidence can correctly require review.
+5. Open Knowledge library, enter a logistics question and click Find guidance. Inspect the retrieved source passages and their applicability limitations.
+6. Open Response planning. Inspect the hypothetical budget, action selections, contacts and approval assumptions. Click Check response feasibility.
+7. For an optional live agent demonstration, return to Investigation room, expand Investigation model and private session key, enter a compatible model ID and your private key, activate that session configuration, confirm the displayed consent and click Start agent investigation once. Keep the default case objective.
+8. Inspect the newest investigation run: actual tools called, evidence, draft or clarification state and unresolved questions. A review-required outcome is not automatically an application error. No external carrier action is executed.
+9. Open Reports & research and complete the reporting flow in the next section.
 
-- **RELEASE_INTEGRITY:** check the exact published files and manifest/launcher binding; do not replace missing assets ad hoc.
-- **Account configuration unavailable:** generate a real hash with the helper, check role/enabled fields and restart; there is no default password.
-- **Linux wheel error on Windows:** the published dependency list targets Linux x86_64; use the correct platform/environment.
-- **Port 8501 in use:** stop your previous Streamlit terminal with Ctrl+C, or choose another local port.
-- **Provider limit/credit/rate error:** inspect the explicit state and retained tool evidence; do not assume another request is free.
-- **Draft/review required:** a valid review outcome can retain uncertain model results. It is not incident verification or action authorization.
-- Download work before sign-out/restart. The runtime expands local catalog files; session investigations are not a durable order-management database.
+Live model availability depends on the provider and the structured tool-decision contract. There are no application-wide USD or request-count testing caps; provider limits, consent, role permissions and bounded tool execution still apply.
 
-The document and guide distinguish original frozen final-test scores from the later shipment temporal backtest. RAG citations and numeric checks are not semantic verification. Final publication and broader acceptance should retain the recorded limitations.
+## 10. Report download, upload and continuation demonstration
+
+This flow can be tested without an OpenRouter key.
+
+1. In Reports & research, open Operator review. Enter a note explaining what is confirmed and what remains unknown, select an outcome and Record operator review.
+2. Open Download reports. Download complete investigation archive, then click Prepare readable HTML, PDF and Word reports and download the desired formats.
+3. Open a readable report. Confirm the selected order, shipment estimate, message assessments, scenario results where present, review note and limitations match the investigation. Agent findings appear only when a run has produced them.
+4. Open Continue from history and upload the saved .reviewer.json archive. PDF, Word and HTML reports are for reading, not for investigation import.
+5. Click Validate and inspect history. Check the historical objective, revision and payload. The warning about user-supplied history is expected.
+6. Confirm that current work has been downloaded, then click Continue as fresh investigation. Confirm the fresh-revision message.
+7. Return to Investigation room and rerun shipment/message assessments. Prior findings and approvals must not silently become active current decisions.
+8. Download and inspect the new archive. Its revision should increase by one.
+
+The archive may be uploaded in the same session or after signing out and back in. Keys, login credentials and authenticated authorization are not restored from it. this is a focused acceptance check, not proof of every application flow or a guarantee of defect-free operation.
+
+## 11. Optional local verification commands
+
+From the Linux repository root, after installing the runtime dependencies:
+
+    .venv/bin/python -B scripts/value_release/build_release.py --verify --root .
+    .venv/bin/python -B scripts/value_release/build_release.py --probe --root .
+    .venv/bin/python -B scripts/value_release/build_release.py --tests --root .
+    .venv/bin/python -B scripts/value_release/build_release.py --entry-checks --root .
+
+The first command verifies packaged hashes. The remaining commands exercise saved
+services, the selected regression suite and authenticated entry points. They may
+expand the local catalog and write local verification outputs. Offline provider
+fixtures do not establish live compatibility with every OpenRouter model.
+
+## 12. Dataset sources and access
+
+DataCo Smart Supply Chain dataset - recorded acquisition version 5:
+https://data.mendeley.com/datasets/8gx2fvg2k6/5
+Recorded licence: Creative Commons Attribution 4.0 (CC BY 4.0).
+Use in this project: historical shipment features and late-delivery modelling.
+
+India-Nepal disaster-message dataset - recorded acquisition version 1:
+https://data.mendeley.com/datasets/psv6b4zy9f/1
+Recorded licence: Creative Commons Attribution 4.0 (CC BY 4.0).
+Use in this project: disaster relevance, flood/earthquake type and humanitarian
+information classification using the dataset's supported task scope.
+
+CrisisMMD - QCRI public dataset repository:
+https://huggingface.co/datasets/QCRI/CrisisMMD
+Recorded revision: 10a5626ba112ab9c50369c473a2062bcf205d708.
+Recorded licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+(CC BY-NC-SA 4.0).
+Use in this project: text-only informative and humanitarian classification.
+Images and multimodal inference are outside this implementation's runtime scope.
+
+These are the public source links recorded in the project's acquisition manifests.
+They were not rechecked over the network during this documentation update.
+No project-owner private dataset access invitation is required for the packaged
+runtime. Source hosts' download requirements and applicable licences still apply.
+
+The repository distributes a derived historical catalog and selected prepared
+features, not the complete raw tables/images. See data/manifests/ for acquisition
+provenance and docs/DATASETS.md plus THIRD_PARTY_NOTICES.md for source/rights notes.
+Do not treat guided shipment-message associations as verified real-world linkage.
+
+## 13. Boundaries and troubleshooting
+
+- Shipment scores are historical model estimates, not a live carrier feed.
+- Message classifications do not verify event truth, route exposure or disaster causality. Some results appropriately remain low-confidence/review-required.
+- Scenario costs and permissions are hypothetical demonstration assumptions; feasibility does not prove authorization, action execution or delay reduction.
+- Retrieval ranking, citations and numeric checks do not prove semantic support.
+- Guidance applicability and agent-generated drafts require operator review.
+- The separate administrator chat uses synthetic demonstration records; the main workspaces expose the prepared historical catalog.
+- RELEASE_INTEGRITY means a packaged asset or manifest binding is inconsistent. Restore the matched release; do not download or substitute arbitrary assets.
+- Login errors require an enabled private account with a generated valid hash. The project has no public default password.
+- If a local port is occupied, stop the earlier Streamlit process with Ctrl+C or start on another port using --server.port 8502.
+- Provider errors can retain tool findings without an accepted final narrative. Inspect the displayed trace before making another paid request.
+- Save reports and the archive before logout, browser-session loss or app restart.
+
+The complete executable application source, selected runtime assets and supporting verification code are provided in the public release. Additional research runs require separately acquired source inputs, as described above.

@@ -53,8 +53,8 @@
       "origin": "verified reviewer package"
     },
     "README.md": {
-      "bytes": 15600,
-      "sha256": "caafa6f6a00bf005706d4100cdaeeb2dadedbc62b9e9fc1cfb89a59935c59bbe",
+      "bytes": 17953,
+      "sha256": "1a16c87867eff6dd3151dc329063517024b5cb93b1263f81273bbe07a6f9cb1f",
       "origin": "final-public handover and verification documentation"
     },
     "THIRD_PARTY_NOTICES.md": {

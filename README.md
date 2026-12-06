@@ -1,14 +1,3 @@
-## Current documentation - Final v7
-
-Chat-scoped contribution additions are included for Muthu and Gokul. The architect/lead and other descriptions remain unchanged. [Report and presentation](docs/submission/final-v7/README.md). V6 files are preserved.
-
-## Admin chat and runtime policy update - 2 December 2026
-
-Admin-only **Ask ChainShield** opens from a floating bottom-right chat bubble across existing workspaces, with isolated synthetic-demo selections/history and separate model/key controls. There is no chat sidebar item. Existing investigations retain their context. Application request-count and USD testing caps have been removed for authorized AI users. Provider limits, consent, role controls and bounded tool execution remain.
-
-See [admin setup, usage and isolation checks](docs/deployment/admin-chat-v1/README.md). Submitted Final v6 report files are preserved; this note supersedes their previous runtime testing-cap descriptions.
-
----
 
 # Final publication and reviewer access
 
@@ -16,20 +5,17 @@ Repository: https://github.com/shivanshcognitive/cs-final-public-release
 
 Application: https://chainshield.streamlit.app/
 
-Login: **operations_supervisor_01**. Password: **owner sets and shares privately**.
+Login: **owner sets and shares privately**. Password: **owner sets and shares privately**.
 
-- [Publication, private accounts and deployment](docs/submission/final-v7/README_DEPLOYMENT.md)
-- [CASE-02 live journey and local tests](docs/submission/final-v7/README_TESTING.md)
-- [Report PDF](docs/submission/final-v7/ChainShield_Project_Report_Final_v7.pdf) | [Word](docs/submission/final-v7/ChainShield_Project_Report_Final_v7.docx) | [HTML](docs/submission/final-v7/ChainShield_Project_Report_Final_v7.html)
-- [Presentation](docs/submission/final-v7/ChainShield_Presentation_Final_v7.pptx)
-
-These are owner-supplied destinations. No push or remote endpoint verification was performed by document generation.
-
+- [Publication, private accounts and deployment](Refer Shared Report and Presentation)
+- [CASE-02 live journey and local tests](Refer Shared Report and Presentation)
+- [Report PDF](Refer Shared Report and Presentation)
+- [Presentation](Refer Shared Report and Presentation)
 ---
 
 # ChainShield AI - public runtime and academic handover
 
-Deploy **launch_cloud.py**, branch **main**, Python **3.13**. This is a reduced distribution of the tested value-release application: full historical catalog, selected trained services, local retrieval, bounded agent investigations, scenarios, roles, reports and continuation remain available.
+Deploy **launch_cloud.py**, branch **main**, Python **3.13**. This is a public distribution of the tested value-release application: full historical catalog, selected trained services, local retrieval, bounded agent investigations, scenarios, roles, reports and continuation remain available.
 
 ## Start here
 
@@ -40,15 +26,11 @@ Deploy **launch_cloud.py**, branch **main**, Python **3.13**. This is a reduced 
 - [Package contents and limits](docs/RELEASE_CONTENTS.md)
 - Four self-contained research HTML dossiers remain under `docs/research-v2/illustrated-research-reports/` and in the application's research library.
 
-Final v6 DOCX/PDF/HTML, PPTX and guides are under docs/submission/final-v6/. Team review and Institute acceptance of appendices remain owner checks. Independent Colab execution and broad hosted acceptance remain open. There is no default password. Configure private account hashes through Streamlit Secrets; enter OpenRouter keys only in the session UI.
-
-The source tree includes research/training code, but runtime startup uses saved assets. A full research rerun requires acquiring the source datasets and a suitable training environment; it is not performed by deployment. Legacy research/packaging scripts may reference omitted historical documents or notebooks. Use the supported runtime verification commands below, not an assumption that every historical script can run from this reduced distribution.
-
 ## Current execution guide
 
 # ChainShield AI - Code flow and execution guide
 
-Current standalone handover guide for the authenticated value release. This guide supplements earlier README snapshots without changing them. It describes execution of saved models and indexes, not a fresh research training run.
+Current handover guide for the authenticated value release. This guide supplements earlier README snapshots without changing them. It describes execution of saved models and indexes, not a fresh research training run.
 
 ## 1. Choose the correct project root
 
@@ -78,6 +60,11 @@ Current standalone handover guide for the authenticated value release. This guid
 6. The application checks schema/permissions, runs the actual service and returns evidence to the graph; the next step may be another tool, clarification or finish.
 7. Citations, numeric surfaces and limited protected-claim checks validate the draft. Tool findings survive a rejected/unfinished narrative.
 8. Operator review, HTML/PDF/Word reports and a separate archive preserve the investigation. Uploaded history is revalidated and continued as a fresh revision, not restored as current authorization.
+9. Admin chat and runtime policy update - 2 December 2026
+
+Admin-only **Ask ChainShield** opens from a floating bottom-right chat bubble across existing workspaces, with isolated synthetic-demo selections/history and separate model/key controls. There is no chat sidebar item. Existing investigations retain their context. Application request-count and USD testing caps have been removed for authorized AI users. Provider limits, consent, role controls and bounded tool execution remain.
+
+---
 
 ## 4. Important modules and files
 
@@ -91,7 +78,7 @@ Current standalone handover guide for the authenticated value release. This guid
 | `src/chainshield/dashboard/value_release/reports.py` | Readable investigation export content and HTML/PDF/Word generation. |
 | `src/chainshield/services/value_release/runtime.py` | Source-bound full-feature shipment estimation and explicit incomplete-input fallback. |
 | `src/chainshield/services/models.py`, `incidents.py`, `scenarios.py` | Frozen model access, task routing and deterministic hypothetical constraints. |
-| `src/chainshield/agents/reviewer/engine.py` | Conditional LangGraph workflow, actual tool execution, evidence reuse and finding validation. |
+| `src/chainshield/agents/reviewer/engine.py` | LangGraph workflow, actual tool execution, evidence reuse and finding validation. |
 | `src/chainshield/agents/reviewer/provider.py` | Session OpenRouter adapter, native-function schema, budget/attempt limits and safe diagnostics. |
 | `src/chainshield/knowledge/reviewer/research.py`, `knowledge/embeddings.py` | Scoped hybrid retrieval and pinned local sentence embeddings. |
 | `src/chainshield/dashboard/release/auth.py`, `session.py` | Account hashes, roles, protected actions, expiry and logout. |
@@ -120,8 +107,6 @@ password_hash = "PASTE_HASH_FROM_THE_HELPER"
 role = "operations_supervisor"
 enabled = true
 ```
-
-Never commit this file or share passwords/API keys in chat. Do not reuse test credentials.
 
 Start the application:
 
@@ -152,7 +137,7 @@ Alternatively, from the full `project-2` root with its private account setup:
 
 A fresh Windows clone without the established environment should use the documented Linux target, for example within an existing suitable WSL environment, rather than installing the Linux wheel list natively.
 
-## 7. Community Cloud execution
+## 7. Streamlit Application execution
 
 Publish the verified runtime as repository root, preserving `.gitattributes`. Run its Linux verification workflow. In Streamlit Community Cloud select branch `main`, entry `launch_cloud.py` and Python 3.13. Configure the private `[accounts]` blocks in the application's Secrets settings, not GitHub files. Community Cloud manages its own server address/port. No separate mutable remote database is required by this session/download design.
 

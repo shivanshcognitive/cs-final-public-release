@@ -165,18 +165,8 @@ This Windows command assumes that .venv-rag already exists and is configured;
 it is not a clean Windows installation procedure. A new Windows reviewer should
 use the hosted application or the documented Linux setup in a suitable environment.
 
-## 8. Streamlit Community Cloud deployment
-
-1. Use the repository root as the deployment root.
-2. Select branch main, entry point launch_cloud.py and Python 3.13.
-3. Configure generated account blocks in the application's private Secrets settings.
-4. Keep runtime-manifest.json, its bound files and launch_cloud.py consistent.
-5. After deployment, open the application URL and test with an enabled account.
-
-No separate external relational database is required for this packaged runtime.
-Investigation state is session-based; download work before signing out or restarting.
-
-## 9. Guided demonstration - CASE-02
+## 8. Streamlit Application Access
+### 8.1. Guided demonstration - CASE-02
 
 1. Log in to the hosted application as app_admin_01.
 2. Open Value evidence & guided cases, choose CASE-02 in the guided investigation controls and load/start that case. Confirm its selected shipment and messages.
@@ -190,7 +180,7 @@ Investigation state is session-based; download work before signing out or restar
 
 Live model availability depends on the provider and the structured tool-decision contract. There are no application-wide USD or request-count testing caps; provider limits, consent, role permissions and bounded tool execution still apply.
 
-## 10. Report download, upload and continuation demonstration
+### 8.2. Report download, upload and continuation demonstration
 
 This flow can be tested without an OpenRouter key.
 
@@ -205,7 +195,7 @@ This flow can be tested without an OpenRouter key.
 
 The archive may be uploaded in the same session or after signing out and back in. Keys, login credentials and authenticated authorization are not restored from it. this is a focused acceptance check, not proof of every application flow or a guarantee of defect-free operation.
 
-## 11. Optional local verification commands
+## 9. Optional local verification commands
 
 From the Linux repository root, after installing the runtime dependencies:
 
@@ -219,7 +209,7 @@ services, the selected regression suite and authenticated entry points. They may
 expand the local catalog and write local verification outputs. Offline provider
 fixtures do not establish live compatibility with every OpenRouter model.
 
-## 12. Dataset sources and access
+## 10. Dataset sources and access
 
 DataCo Smart Supply Chain dataset - recorded acquisition version 5:
 https://data.mendeley.com/datasets/8gx2fvg2k6/5
@@ -250,7 +240,7 @@ features, not the complete raw tables/images. See data/manifests/ for acquisitio
 provenance and docs/DATASETS.md plus THIRD_PARTY_NOTICES.md for source/rights notes.
 Do not treat guided shipment-message associations as verified real-world linkage.
 
-## 13. Boundaries and troubleshooting
+## 11. Boundaries and troubleshooting
 
 - Shipment scores are historical model estimates, not a live carrier feed.
 - Message classifications do not verify event truth, route exposure or disaster causality. Some results appropriately remain low-confidence/review-required.
